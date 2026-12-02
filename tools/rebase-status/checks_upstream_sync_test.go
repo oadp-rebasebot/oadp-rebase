@@ -42,3 +42,42 @@ func TestCheckUpstreamSync(t *testing.T) {
 		})
 	}
 }
+
+// A config may compute its upstream ref at runtime, which the static parser
+// cannot evaluate. Wave 1 is always selected, so the check is noise there and
+// must not trip the determinacy gate. Waves 2+ select on this check, so they
+// must keep warning until the dynamic ref can actually be resolved.
+func TestCheckUpstreamSyncDynamicRef(t *testing.T) {
+	tests := []struct {
+		name       string
+		wave       int
+		wantStatus Status
+	}{
+		{"wave 1 is always selected", 1, StatusNA},
+		{"wave 2+ must keep the gate closed", 2, StatusWarn},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+				t.Errorf("unexpected request: %s", r.URL.Path)
+			}))
+			defer server.Close()
+
+			client := &GitHubClient{httpClient: server.Client(), baseURL: server.URL, cache: make(map[string][]byte)}
+			result := checkUpstreamSync(client, &RepoSpec{
+				Org:      "migtools",
+				Repo:     "kopia",
+				Branch:   "oadp-dev",
+				Wave:     tt.wave,
+				Upstream: "https://github.com/project-velero/kopia:$UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
+			})
+			if result.Status != tt.wantStatus {
+				t.Errorf("status = %v, want %v", result.Status, tt.wantStatus)
+			}
+			if result.Summary != "dynamic" {
+				t.Errorf("summary = %q, want %q", result.Summary, "dynamic")
+			}
+		})
+	}
+}

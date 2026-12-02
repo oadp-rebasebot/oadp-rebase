@@ -140,6 +140,28 @@ func checkUpstreamSync(client *GitHubClient, spec *RepoSpec) *CheckResult {
 		return &CheckResult{StatusNA, "", "downstream-only repository"}
 	}
 
+	// Some configs compute the upstream ref at runtime (e.g. kopia-oadp-dev
+	// derives it from velero's go.mod pin). The static config parser cannot
+	// evaluate shell substitutions, so the ref is left as a literal "$VAR".
+	// Wave 1 is always selected regardless of sync state, so there this is
+	// only noise; report N/A. For waves 2+, selection depends on this check,
+	// so keep the warning: the gate must not release a wave whose upstream
+	// sync is unknown.
+	if strings.Contains(spec.Upstream, "$") {
+		if spec.Wave >= 2 {
+			return &CheckResult{
+				StatusWarn,
+				"dynamic",
+				fmt.Sprintf("upstream ref is resolved at runtime and cannot be checked statically: %s", spec.Upstream),
+			}
+		}
+		return &CheckResult{
+			StatusNA,
+			"dynamic",
+			fmt.Sprintf("upstream ref is resolved at runtime by the rebase config: %s", spec.Upstream),
+		}
+	}
+
 	upstreamOrg, upstreamRepo, upstreamRef, err := parseRepoRef(spec.Upstream)
 	if err != nil || upstreamRef == "" {
 		return &CheckResult{StatusWarn, "err", fmt.Sprintf("invalid upstream ref %q", spec.Upstream)}

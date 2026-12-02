@@ -168,16 +168,20 @@ jobs:
           # Per-selected-wave determinacy (global counts misjudged both
           # ways: warnings from unselected waves failed a synced decide,
           # and targets selected elsewhere released an indeterminate
-          # wave). The decision selects exactly the repos whose
+          # wave). Waves 2+ select exactly the repos whose
           # upstream_sync/dep_sync is FAIL; OK means synced. A repo in a
           # SELECTED wave with WARN status is neither -- its sync state
           # is unknown, and the wave's scan is not released on that.
+          # Wave 1 is always selected regardless of sync state
+          # (rebase-decision.sh), so an unknown check there cannot hide a
+          # target; gating on it would only block the base dependencies.
           undetermined=$(cat /tmp/status-*.json 2>/dev/null | jq -rs \
             --arg waves "$INPUT_WAVES" \
             '[ .[].repos[]
                | select(.skip != true)
                | (.wave | tostring) as $w
                | select($waves == "" or (("," + $waves + ",") | contains("," + $w + ",")))
+               | select(.wave >= 2)
                | select(.checks.upstream_sync.status? == "warn" or .checks.dep_sync.status? == "warn")
                | .repo + " (wave " + $w + ")"
              ] | unique')
