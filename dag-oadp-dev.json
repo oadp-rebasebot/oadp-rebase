@@ -7,9 +7,13 @@
       "skip": false,
       "upstream": "project-velero/kopia @ $UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
       "checks": {
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
         },
         "go_version": {
           "status": "warn",
@@ -19,27 +23,23 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
-        "konflux": {
+        "upstream_image": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "rebasebot": {
           "status": "fail",
           "summary": ""
         },
-        "dep_sync": {
+        "upstream_sync": {
           "status": "warn",
           "summary": "err"
         },
@@ -47,7 +47,7 @@
           "status": "warn",
           "summary": "err"
         },
-        "upstream_image": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
@@ -197,10 +197,6 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "skip",
           "summary": ""
@@ -209,15 +205,7 @@
           "status": "skip",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
         "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
           "status": "skip",
           "summary": ""
         },
@@ -225,7 +213,15 @@
           "status": "skip",
           "summary": ""
         },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
         "gomod_drift": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "skip",
           "summary": ""
         },
@@ -233,7 +229,7 @@
           "status": "skip",
           "summary": ""
         },
-        "rebasebot": {
+        "open_pr": {
           "status": "skip",
           "summary": ""
         },
@@ -242,6 +238,10 @@
           "summary": ""
         },
         "ci_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         }
@@ -347,9 +347,17 @@
       "skip": false,
       "upstream": "filebrowser/filebrowser @ master",
       "checks": {
-        "art_config": {
+        "productized": {
           "status": "na",
           "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
           "status": "warn",
@@ -359,15 +367,19 @@
           "status": "warn",
           "summary": "err"
         },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
         },
-        "konflux": {
-          "status": "na",
-          "summary": ""
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
         },
-        "productized": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -375,25 +387,13 @@
           "status": "warn",
           "summary": "err"
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
         },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
+        "konflux": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
@@ -492,6 +492,18 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -500,19 +512,15 @@
           "status": "fail",
           "summary": ""
         },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
         "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
           "status": "na",
           "summary": ""
         },
@@ -520,25 +528,17 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
+        "productized": {
+          "status": "na",
+          "summary": ""
         },
         "go_version": {
           "status": "warn",
           "summary": "err"
         },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         }
       },
       "issues": [
@@ -569,23 +569,15 @@
       "skip": false,
       "upstream": "migtools/kopia @ oadp-dev",
       "checks": {
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "5m ago"
         },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         },
         "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "upstream_sync": {
           "status": "warn",
           "summary": "err"
         },
@@ -605,9 +597,13 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
           "status": "warn",
@@ -616,6 +612,10 @@
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
@@ -679,21 +679,17 @@
       "skip": false,
       "upstream": "velero-io/velero @ main",
       "checks": {
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
           "status": "warn",
           "summary": "err"
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "warn",
@@ -703,29 +699,33 @@
           "status": "warn",
           "summary": "err"
         },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
         },
         "art_config": {
           "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
           "summary": ""
         },
         "go_version": {
           "status": "warn",
           "summary": "err"
         },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
+        "konflux": {
+          "status": "na",
+          "summary": ""
         },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
         }
       },
       "issues": [
@@ -908,31 +908,11 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ main",
       "checks": {
-        "gomod_drift": {
+        "upstream_sync": {
           "status": "warn",
           "summary": "err"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
         },
         "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -948,11 +928,31 @@
           "status": "fail",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
-        "dep_sync": {
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
           "status": "warn",
           "summary": "err"
         }
@@ -997,35 +997,11 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -1037,11 +1013,35 @@
           "status": "ok",
           "summary": ""
         },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
         "go_version": {
           "status": "warn",
           "summary": "err"
         },
         "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         }
@@ -1074,23 +1074,7 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_sync": {
+        "ci_config": {
           "status": "skip",
           "summary": ""
         },
@@ -1106,7 +1090,15 @@
           "status": "skip",
           "summary": ""
         },
-        "ci_config": {
+        "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -1114,11 +1106,19 @@
           "status": "skip",
           "summary": ""
         },
-        "art_config": {
+        "productized": {
           "status": "skip",
           "summary": ""
         },
-        "productized": {
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
           "status": "skip",
           "summary": ""
         }
@@ -1371,13 +1371,13 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
           "status": "warn",
           "summary": "err"
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
         },
         "upstream_sync": {
           "status": "na",
@@ -1387,21 +1387,17 @@
           "status": "warn",
           "summary": "err"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "art_config": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": ""
+          "summary": "5m ago"
         },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         },
         "ci_config": {
           "status": "warn",
@@ -1411,13 +1407,17 @@
           "status": "na",
           "summary": ""
         },
-        "konflux": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
         "productized": {
           "status": "na",
           "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         }
       },
       "issues": [
@@ -1515,6 +1515,10 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ main",
       "checks": {
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
@@ -1522,14 +1526,6 @@
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
         },
         "productized": {
           "status": "na",
@@ -1539,27 +1535,31 @@
           "status": "warn",
           "summary": "err"
         },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "warn",
           "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
         },
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "ci_config": {
           "status": "warn",
           "summary": "err"
         }
@@ -1682,22 +1682,6 @@
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
@@ -1705,6 +1689,10 @@
         "go_version": {
           "status": "warn",
           "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
         "dep_sync": {
           "status": "warn",
@@ -1715,6 +1703,18 @@
           "summary": ""
         },
         "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -1853,23 +1853,7 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ main",
       "checks": {
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
+        "open_pr": {
           "status": "warn",
           "summary": "err"
         },
@@ -1877,13 +1861,13 @@
           "status": "warn",
           "summary": "err"
         },
-        "dep_sync": {
+        "gomod_drift": {
           "status": "warn",
           "summary": "err"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "5m ago"
         },
         "art_config": {
           "status": "na",
@@ -1893,12 +1877,28 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
+        "config": {
+          "status": "ok",
+          "summary": ""
         },
         "rebasebot": {
           "status": "fail",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
           "summary": ""
         }
       },
@@ -2019,23 +2019,11 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ main",
       "checks": {
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "upstream_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
         },
         "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -2047,9 +2035,25 @@
           "status": "ok",
           "summary": ""
         },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
           "status": "warn",
@@ -2062,10 +2066,6 @@
         "konflux": {
           "status": "na",
           "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
         }
       },
       "issues": [
@@ -2185,37 +2185,13 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
-          "status": "ok",
+        "rebasebot": {
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
           "status": "warn",
           "summary": "err"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
         },
         "ci_config": {
           "status": "warn",
@@ -2225,11 +2201,35 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -2329,6 +2329,10 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -2345,6 +2349,22 @@
           "status": "na",
           "summary": ""
         },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
@@ -2356,26 +2376,6 @@
         "productized": {
           "status": "na",
           "summary": ""
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
         }
       },
       "issues": [
@@ -2459,17 +2459,9 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
@@ -2480,6 +2472,10 @@
           "summary": ""
         },
         "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
           "status": "warn",
           "summary": "err"
         },
@@ -2495,17 +2491,21 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
         },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
@@ -2610,19 +2610,11 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
-        },
         "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
           "status": "warn",
           "summary": "err"
         },
@@ -2630,19 +2622,31 @@
           "status": "warn",
           "summary": "err"
         },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "5m ago"
         },
         "art_config": {
           "status": "na",
           "summary": ""
         },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
           "status": "na",
           "summary": ""
         },
@@ -2653,10 +2657,6 @@
         "config": {
           "status": "ok",
           "summary": ""
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
         }
       },
       "issues": [
@@ -2786,6 +2786,26 @@
           "status": "warn",
           "summary": "err"
         },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
@@ -2794,37 +2814,17 @@
           "status": "warn",
           "summary": "err"
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
         "art_config": {
           "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
           "summary": ""
         },
         "rebasebot": {
           "status": "fail",
           "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
         },
         "go_version": {
           "status": "warn",
@@ -2933,12 +2933,28 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
         "config": {
           "status": "ok",
           "summary": ""
         },
         "rebasebot": {
           "status": "fail",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "go_version": {
@@ -2949,37 +2965,21 @@
           "status": "warn",
           "summary": "err"
         },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
         },
         "konflux": {
           "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
-        },
         "art_config": {
           "status": "na",
           "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
         }
       },
       "issues": [
@@ -3098,11 +3098,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "art_config": {
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "ci_config": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "5m ago"
+        },
+        "go_version": {
           "status": "warn",
           "summary": "err"
         },
@@ -3110,11 +3118,11 @@
           "status": "na",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
         "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -3134,17 +3142,9 @@
           "status": "fail",
           "summary": ""
         },
-        "go_version": {
+        "ci_config": {
           "status": "warn",
           "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
         }
       },
       "issues": [
