@@ -242,15 +242,20 @@ jobs:
               --limit 100 --json databaseId --jq 'map(.databaseId|tostring)|join(",")'
           }
           snap() {
-            local tries=0 out
+            local tries=0 out backoff=20
             while :; do
-              if out=$(snap_one "$1"); then
+              if out=$(snap_one "$1" 2>/tmp/snap_err); then
                 printf '%s' "$out"
                 return 0
               fi
               tries=$((tries + 1))
-              [ "$tries" -ge 3 ] && return 1
-              sleep 20
+              if grep -qi "rate limit" /tmp/snap_err 2>/dev/null; then
+                echo "snap: rate-limited on try $tries (backoff ${backoff}s)" >&2
+              fi
+              [ "$tries" -ge 6 ] && return 1
+              sleep "$backoff"
+              backoff=$((backoff * 2))
+              [ "$backoff" -gt 120 ] && backoff=120
             done
           }
           ok=true
@@ -311,10 +316,12 @@ jobs:
           echo "Auto Rebase dispatched."
 
       - name: Mark started (rebase dispatched)
-        # Cosmetic: a transient failure posting the comment must not fail
+        # Cosmetic: a transient failure posting the reaction must not fail
         # the pipeline after a successful dispatch (the failure ack would
         # then claim a failure that did not happen, and a chai re-trigger
-        # would duplicate the run).
+        # would duplicate the run). The "started" comment with the run URL
+        # is posted by the wait loop (rebase_then_cve) or the final ack
+        # (rebase-only), avoiding a redundant gh run list here.
         continue-on-error: true
         if: >-
           steps.parse.outputs.valid == 'true' &&
@@ -324,39 +331,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           COMMENT_ID: ${{ github.event.comment.id }}
-          ISSUE: ${{ github.event.issue.number }}
-          TRIGGER: ${{ steps.parse.outputs.trigger }}
-          WAVES: ${{ steps.parse.outputs.waves }}
-          DRY_RUN: ${{ steps.parse.outputs.dry_run }}
-          REQUEST_ID: ${{ steps.parse.outputs.request_id }}
-          PLAN_ID: ${{ steps.parse.outputs.plan_id }}
-          SNAP_REBASE: ${{ steps.snap.outputs.rebase }}
         run: |
           # Rocket on the trigger comment: work started for THIS trigger --
           # visible to a human skimming the thread and to chai reading it
           # back. (confused = rejected; rocket = running.)
           gh api "repos/${GH_REPO}/issues/comments/${COMMENT_ID}/reactions" \
             -f content='rocket' > /dev/null || true
-          # Early run link, as soon as this request's run is listed: a
-          # person can watch it live instead of waiting for the final ack.
-          # Snapshot-filtered: a re-triggered plan shares its title with
-          # the earlier run, so pre-existing ids are excluded here too.
-          sleep 15
-          u=$(gh run list --workflow auto-rebase-v2.yaml --event workflow_dispatch \
-            --limit 100 --json databaseId,url,displayTitle \
-            | jq -r --arg t "Auto Rebase ${PLAN_ID:+$PLAN_ID · }$REQUEST_ID" --arg b "$SNAP_REBASE" \
-              'map(select(.displayTitle == $t))
-               | map(select((.databaseId|tostring) as $i | ($b|split(",")) | index($i) | not))
-               | .[0].url')
-          {
-            echo "Started \`$TRIGGER\` (wave $WAVES, dry_run=$DRY_RUN) -- request \`$REQUEST_ID\`."
-            if [ -n "$u" ] && [ "$u" != "null" ]; then
-              echo "- Auto Rebase: $u"
-            else
-              echo "- Auto Rebase: run is starting; the final summary below will link it."
-            fi
-          } > /tmp/started.md
-          gh issue comment "$ISSUE" --body-file /tmp/started.md
 
       - name: Wait for the Auto Rebase (the scan runs after it)
         id: wait
@@ -372,6 +352,12 @@ jobs:
           # request with the same plan_id must never be mistaken for ours.
           SNAP_REBASE: ${{ steps.snap.outputs.rebase }}
           DISPATCHED_AT: ${{ env.DISPATCHED_AT }}
+          # For the "started" comment posted on first match (replaces the
+          # former mark-started listing, saving a gh run list call).
+          ISSUE: ${{ github.event.issue.number }}
+          TRIGGER: ${{ steps.parse.outputs.trigger }}
+          WAVES: ${{ steps.parse.outputs.waves }}
+          DRY_RUN: ${{ steps.parse.outputs.dry_run }}
         run: |
           # The rebase runs first: its post hooks rewrite the replace
           # directives to the dependencies' new hashes, which already
@@ -409,21 +395,32 @@ jobs:
           deadline=$((SECONDS + WAIT_MINUTES * 60))
           RUN=""
           LIST_FAILS=0
+          LIST_BACKOFF=30
           while :; do
             if ! RUNS=$(gh run list --workflow auto-rebase-v2.yaml --event workflow_dispatch \
-              --limit 100 --json databaseId,status,conclusion,displayTitle,createdAt); then
+              --limit 100 --json databaseId,status,conclusion,displayTitle,createdAt,url 2>/tmp/list_err); then
               # A single transient API failure must not abort the gate
               # while the rebase is running -- only a persistent outage.
               LIST_FAILS=$((LIST_FAILS + 1))
-              if [ "$LIST_FAILS" -ge 5 ]; then
+              if [ "$LIST_FAILS" -ge 10 ]; then
                 echo "Cannot list Auto Rebase runs after $LIST_FAILS tries; not dispatching the scan." >&2
                 exit 1
               fi
-              echo "Run listing failed (try $LIST_FAILS/5); retrying." >&2
-              sleep 30
+              if grep -qi "rate limit" /tmp/list_err 2>/dev/null; then
+                echo "Run listing rate-limited (try $LIST_FAILS/10, backoff ${LIST_BACKOFF}s)." >&2
+              else
+                echo "Run listing failed (try $LIST_FAILS/10); retrying in ${LIST_BACKOFF}s." >&2
+              fi
+              [ "$SECONDS" -ge "$deadline" ] && { echo "Timed out waiting for our Auto Rebase run to appear." >&2; exit 1; }
+              delay=$LIST_BACKOFF
+              [ "$delay" -gt $((deadline - SECONDS)) ] && delay=$((deadline - SECONDS))
+              sleep "$delay"
+              LIST_BACKOFF=$((LIST_BACKOFF * 2))
+              [ "$LIST_BACKOFF" -gt 300 ] && LIST_BACKOFF=300
               continue
             fi
             LIST_FAILS=0
+            LIST_BACKOFF=30
             # Title + not-in-snapshot + created after our dispatch moment:
             # a same-plan competitor dispatched between the snapshot and
             # our dispatch is excluded by the timestamp, not just the ids.
@@ -439,19 +436,41 @@ jobs:
           done
 
           RUN_ID=$(jq -r .databaseId <<< "$RUN")
+          REBASE_URL=$(jq -r .url <<< "$RUN")
+          echo "rebase_url=$REBASE_URL" >> "$GITHUB_OUTPUT"
           echo "Watching Auto Rebase run $RUN_ID ($TITLE)"
+          # Post the "started" comment now that we have the run URL --
+          # this replaces the former mark-started listing and avoids a
+          # redundant gh run list call.
+          {
+            echo "Started \`$TRIGGER\` (wave $WAVES, dry_run=$DRY_RUN) -- request \`$REQUEST_ID\`."
+            echo "- Auto Rebase: $REBASE_URL"
+          } > /tmp/started.md
+          gh issue comment "$ISSUE" --body-file /tmp/started.md || true
           VIEW_FAILS=0
+          VIEW_BACKOFF=30
           while :; do
-            if ! RUN=$(gh run view "$RUN_ID" --json status,conclusion); then
+            if ! RUN=$(gh run view "$RUN_ID" --json status,conclusion 2>/tmp/view_err); then
               VIEW_FAILS=$((VIEW_FAILS + 1))
-              if [ "$VIEW_FAILS" -ge 5 ]; then
+              if [ "$VIEW_FAILS" -ge 10 ]; then
                 echo "Cannot read Auto Rebase run $RUN_ID after $VIEW_FAILS tries." >&2
                 exit 1
               fi
-              sleep 30
+              if grep -qi "rate limit" /tmp/view_err 2>/dev/null; then
+                echo "Run view rate-limited (try $VIEW_FAILS/10, backoff ${VIEW_BACKOFF}s)." >&2
+              else
+                echo "Run view failed (try $VIEW_FAILS/10); retrying in ${VIEW_BACKOFF}s." >&2
+              fi
+              [ "$SECONDS" -ge "$deadline" ] && { echo "Timed out waiting for the Auto Rebase." >&2; exit 1; }
+              delay=$VIEW_BACKOFF
+              [ "$delay" -gt $((deadline - SECONDS)) ] && delay=$((deadline - SECONDS))
+              sleep "$delay"
+              VIEW_BACKOFF=$((VIEW_BACKOFF * 2))
+              [ "$VIEW_BACKOFF" -gt 300 ] && VIEW_BACKOFF=300
               continue
             fi
             VIEW_FAILS=0
+            VIEW_BACKOFF=30
             STATUS=$(jq -r .status <<< "$RUN")
             if [ "$STATUS" != "completed" ]; then
               [ "$SECONDS" -gt "$deadline" ] && { echo "Timed out waiting for the Auto Rebase." >&2; exit 1; }
@@ -490,7 +509,6 @@ jobs:
           # a rebase_then_cve request waits up to timeout_minutes first, and
           # a stream input merged meanwhile (oadp_1_5/1_6 default true) would
           # otherwise be omitted and silently fall back to its default.
-          # Fail closed on an incomplete read, as at parse time.
           curl -sfL --max-time 30 \
             "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/oadp-dev/.github/workflows/cve-scan.yaml" \
             > /tmp/cve-scan.dispatch.yaml || { echo "Could not re-read cve-scan.yaml; not dispatching the scan." >&2; exit 1; }
@@ -574,6 +592,7 @@ jobs:
           WAVES: ${{ steps.parse.outputs.waves }}
           DRY_RUN: ${{ steps.parse.outputs.dry_run }}
           REBASE_RUNS: ${{ steps.wait.outputs.rebase_runs }}
+          REBASE_URL: ${{ steps.wait.outputs.rebase_url }}
           REQUEST_ID: ${{ steps.parse.outputs.request_id }}
           PLAN_ID: ${{ steps.parse.outputs.plan_id }}
           SNAP_REBASE: ${{ steps.snap.outputs.rebase }}
@@ -600,7 +619,10 @@ jobs:
           {
             echo "Triggered \`$TRIGGER\` (wave $WAVES, dry_run=$DRY_RUN)."
             if [ "$TRIGGER" != "cve_scan" ]; then
-              if [ -n "$REBASE_RUNS" ] && [ "$REBASE_RUNS" != "0" ]; then
+              if [ -n "$REBASE_URL" ] && [ "$REBASE_URL" != "null" ]; then
+                # URL already known from the wait step -- no API call needed.
+                echo "- Auto Rebase: $REBASE_URL"
+              elif [ -n "$REBASE_RUNS" ] && [ "$REBASE_RUNS" != "0" ]; then
                 for rid in ${REBASE_RUNS//,/ }; do
                   echo "- Auto Rebase: $(gh run view "$rid" --json url --jq .url)"
                 done
