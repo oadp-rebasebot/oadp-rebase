@@ -8,34 +8,18 @@
       "upstream": "project-velero/kopia @ v0.22.3-velero-patch",
       "checks": {
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
           "status": "na",
           "summary": ""
         },
         "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
@@ -54,16 +38,48 @@
         "productized": {
           "status": "na",
           "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         }
       },
       "issues": [
         {
           "severity": "warning",
-          "message": "API error loading .gitmodules: GitHub API /repos/migtools/kopia/contents/.gitmodules?ref=oadp-1.6 returned 403"
+          "message": "API error: GitHub API /repos/migtools/kopia/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
+          "severity": "error",
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/kopia"
         },
         {
           "severity": "warning",
-          "message": "fetch upstream go.mod: GitHub API /repos/project-velero/kopia/contents/go.mod?ref=v0.22.3-velero-patch returned 403"
+          "message": "API error: GitHub API /repos/migtools/kopia/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/project-velero/kopia:v0.22.3-velero-patch: GitHub API /repos/project-velero/kopia/compare/v0.22.3-velero-patch...migtools:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kopia/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/migtools/kopia/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -104,15 +120,7 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "rebasebot": {
+        "go_version": {
           "status": "skip",
           "summary": ""
         },
@@ -120,19 +128,19 @@
           "status": "skip",
           "summary": ""
         },
+        "gomod_drift": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
         "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "productized": {
-          "status": "skip",
-          "summary": ""
-        },
-        "go_version": {
           "status": "skip",
           "summary": ""
         },
@@ -140,15 +148,23 @@
           "status": "skip",
           "summary": ""
         },
-        "gomod_drift": {
-          "status": "skip",
-          "summary": ""
-        },
         "konflux": {
           "status": "skip",
           "summary": ""
         },
+        "upstream_image": {
+          "status": "skip",
+          "summary": ""
+        },
         "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "productized": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
           "status": "skip",
           "summary": ""
         }
@@ -191,37 +207,21 @@
       "skip": false,
       "upstream": "filebrowser/filebrowser @ v2.63.23",
       "checks": {
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
         },
         "konflux": {
           "status": "na",
@@ -229,21 +229,61 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
         },
-        "open_pr": {
+        "productized": {
           "status": "na",
           "summary": ""
         },
-        "go_version": {
+        "config": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
         {
           "severity": "warning",
-          "message": "fetch upstream go.mod: GitHub API /repos/filebrowser/filebrowser/contents/go.mod?ref=v2.63.23 returned 403"
+          "message": "API error: GitHub API /repos/migtools/filebrowser/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
+          "severity": "error",
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/filebrowser"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/filebrowser/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/filebrowser returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/filebrowser/filebrowser:v2.63.23: GitHub API /repos/filebrowser/filebrowser/compare/v2.63.23...migtools:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/filebrowser/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/migtools/filebrowser/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -270,55 +310,85 @@
       "skip": false,
       "upstream": "migtools/kopia @ oadp-1.6",
       "checks": {
-        "open_pr": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "15m ago"
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "konflux": {
           "status": "na",
           "summary": ""
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
         }
       },
+      "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vmdp/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
+          "severity": "error",
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-vmdp"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vmdp/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/oadp-vmdp returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/migtools/kopia:oadp-1.6: GitHub API /repos/migtools/kopia/compare/oadp-1.6...migtools:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vmdp/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/migtools/oadp-vmdp/contents/go.mod?ref=oadp-1.6 returned 403"
+        }
+      ],
       "cves": {
         "critical": 0,
         "high": 3,
@@ -357,6 +427,14 @@
       "skip": false,
       "upstream": "velero-io/velero @ v1.18.4",
       "checks": {
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
@@ -371,49 +449,61 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
         },
         "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         }
       },
       "issues": [
         {
           "severity": "warning",
-          "message": "API error loading submodule tree: GitHub API /repos/openshift/velero/git/trees/oadp-1.6 returned 403"
+          "message": "API error: GitHub API /repos/openshift/velero/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
+          "severity": "error",
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/velero"
         },
         {
           "severity": "warning",
-          "message": "fetch upstream go.mod: GitHub API /repos/velero-io/velero/contents/go.mod?ref=v1.18.4 returned 403"
+          "message": "API error: GitHub API /repos/openshift/velero/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/velero returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/velero-io/velero:v1.18.4: GitHub API /repos/velero-io/velero/compare/v1.18.4...openshift:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/openshift/velero/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -454,7 +544,15 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ v0.9.1",
       "checks": {
-        "open_pr": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "15m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -463,64 +561,66 @@
           "summary": ""
         },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "konflux": {
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-velero-plugin/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/kubevirt-velero-plugin"
         },
         {
           "severity": "warning",
-          "message": "fetch upstream go.mod: GitHub API /repos/kubevirt/kubevirt-velero-plugin/contents/go.mod?ref=v0.9.1 returned 403"
+          "message": "API error: GitHub API /repos/migtools/kubevirt-velero-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/kubevirt-velero-plugin returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/kubevirt/kubevirt-velero-plugin:v0.9.1: GitHub API /repos/kubevirt/kubevirt-velero-plugin/compare/v0.9.1...migtools:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-velero-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/migtools/kubevirt-velero-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -547,69 +647,71 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "konflux": {
           "status": "na",
           "summary": ""
+        },
+        "upstream_image": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
         "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "na",
+          "status": "fail",
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/hypershift-oadp-plugin/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/hypershift-oadp-plugin"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/hypershift-oadp-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/hypershift-oadp-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -636,33 +738,13 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
@@ -670,43 +752,61 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
         },
         "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "47fc4a34751a",
-          "head": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-operator/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-operator"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-operator/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/oadp-operator returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-operator/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -747,39 +847,23 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ v1.14.4",
       "checks": {
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
           "status": "warn",
           "summary": "err"
         },
@@ -789,21 +873,57 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
+          "status": "na",
           "summary": ""
         }
       },
       "issues": [
         {
           "severity": "warning",
-          "message": "API error loading .gitmodules: GitHub API /repos/openshift/velero-plugin-for-aws/contents/.gitmodules?ref=oadp-1.6 returned 403"
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-aws/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
+          "severity": "error",
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/velero-plugin-for-aws"
         },
         {
           "severity": "warning",
-          "message": "fetch upstream go.mod: GitHub API /repos/velero-io/velero-plugin-for-aws/contents/go.mod?ref=v1.14.4 returned 403"
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-aws/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/velero-plugin-for-aws returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/velero-io/velero-plugin-for-aws:v1.14.4: GitHub API /repos/velero-io/velero-plugin-for-aws/compare/v1.14.4...openshift:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-aws/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/openshift/velero-plugin-for-aws/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -830,17 +950,13 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
         },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
@@ -851,48 +967,58 @@
           "summary": ""
         },
         "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "status": "na",
+          "summary": ""
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
         },
-        "open_pr": {
+        "art_config": {
           "status": "na",
           "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "status": "warn",
+          "summary": "err"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-legacy-aws/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/velero-plugin-for-legacy-aws"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-legacy-aws/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/velero-plugin-for-legacy-aws returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-legacy-aws/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -919,29 +1045,29 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.14.4",
       "checks": {
-        "config": {
-          "status": "ok",
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "rebasebot": {
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "konflux": {
           "status": "na",
@@ -949,39 +1075,53 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": "15m ago"
         },
-        "open_pr": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
         "productized": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "na",
+          "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-microsoft-azure/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/velero-plugin-for-microsoft-azure"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-microsoft-azure/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/velero-plugin-for-microsoft-azure returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:v1.14.4: GitHub API /repos/velero-io/velero-plugin-for-microsoft-azure/compare/v1.14.4...openshift:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-microsoft-azure/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/openshift/velero-plugin-for-microsoft-azure/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1008,69 +1148,83 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ v1.14.4",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "ci_config": {
-          "status": "ok",
+        "rebasebot": {
+          "status": "fail",
           "summary": ""
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "konflux": {
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": "15m ago"
         },
-        "open_pr": {
+        "productized": {
           "status": "na",
           "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-gcp/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/velero-plugin-for-gcp"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-gcp/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/velero-plugin-for-gcp returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "could not compare upstream https://github.com/velero-io/velero-plugin-for-gcp:v1.14.4: GitHub API /repos/velero-io/velero-plugin-for-gcp/compare/v1.14.4...openshift:oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-gcp/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "fetch downstream go.mod: GitHub API /repos/openshift/velero-plugin-for-gcp/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1104,19 +1258,31 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
         },
         "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
           "status": "na",
           "summary": ""
         },
@@ -1124,57 +1290,43 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
-        },
-        "konflux": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "15m ago"
         },
-        "gomod_drift": {
+        "art_config": {
           "status": "na",
           "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/oadp-operator",
-          "org": "openshift",
-          "repo": "oadp-operator",
-          "have": "2d9a5c464972",
-          "head": "6e285898ccac281c1b211e960d59c626fb2f1add",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-non-admin/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-non-admin"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-non-admin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/oadp-non-admin returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-non-admin/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1201,77 +1353,75 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "ci_config": {
-          "status": "ok",
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+        "art_config": {
+          "status": "na",
+          "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "15m ago"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/oadp-operator",
-          "org": "openshift",
-          "repo": "oadp-operator",
-          "have": "2d9a5c464972",
-          "head": "6e285898ccac281c1b211e960d59c626fb2f1add",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/openshift-velero-plugin/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/openshift-velero-plugin"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/openshift-velero-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/openshift-velero-plugin returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/openshift-velero-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1326,69 +1476,75 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
-          "status": "ok",
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": "15m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
         },
         "productized": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "na",
+          "summary": ""
         },
-        "ci_config": {
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
           "status": "ok",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-controller/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/kubevirt-datamover-controller"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-controller/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/kubevirt-datamover-controller returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-controller/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1422,69 +1578,75 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_image": {
+        "config": {
           "status": "ok",
-          "summary": "59m ago"
+          "summary": ""
         },
-        "art_config": {
-          "status": "ok",
-          "summary": "3 cfgs"
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "warn",
+          "summary": "err"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
         "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "3/3"
-        },
-        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": ""
+          "summary": "15m ago"
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
+        "art_config": {
           "status": "na",
           "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vm-file-restore/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-vm-file-restore"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vm-file-restore/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/oadp-vm-file-restore returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vm-file-restore/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1512,36 +1674,16 @@
       "upstream": "",
       "checks": {
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "1/6"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
@@ -1551,69 +1693,55 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "15m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/migtools/oadp-non-admin",
-          "org": "migtools",
-          "repo": "oadp-non-admin",
-          "have": "2367e0fd45af",
-          "head": "2367e0fd45af64340ae6ccf9178431f23c8cbec7",
-          "in_sync": true
-        },
-        {
-          "module": "github.com/openshift/oadp-operator",
-          "org": "openshift",
-          "repo": "oadp-operator",
-          "have": "2d9a5c464972",
-          "head": "6e285898ccac281c1b211e960d59c626fb2f1add",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        },
-        {
-          "module": "https://github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        },
-        {
-          "module": "https://github.com/openshift/restic.git",
-          "org": "openshift",
-          "repo": "restic",
-          "have": "616512f2dee8",
-          "head": "e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a",
-          "in_sync": false
-        },
-        {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "47fc4a34751a",
-          "head": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-must-gather/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "5 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-must-gather"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-must-gather/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/openshift/oadp-must-gather returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-must-gather/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1640,93 +1768,75 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "59m ago"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "1/4"
+          "summary": "15m ago"
         },
         "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "status": "na",
+          "summary": ""
         },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/migtools/oadp-non-admin",
-          "org": "migtools",
-          "repo": "oadp-non-admin",
-          "have": "2367e0fd45af",
-          "head": "2367e0fd45af64340ae6ccf9178431f23c8cbec7",
-          "in_sync": true
-        },
-        {
-          "module": "github.com/openshift/oadp-operator",
-          "org": "openshift",
-          "repo": "oadp-operator",
-          "have": "2d9a5c464972",
-          "head": "6e285898ccac281c1b211e960d59c626fb2f1add",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        },
-        {
-          "module": "github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "47fc4a34751a",
-          "head": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-cli/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "3 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/oadp-cli"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-cli/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/oadp-cli returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-cli/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
@@ -1753,77 +1863,75 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": ""
+          "summary": "15m ago"
         },
         "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
         "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "59m ago"
+          "status": "na",
+          "summary": ""
         },
         "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "1/2"
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         }
       },
-      "dep_syncs": [
-        {
-          "module": "github.com/migtools/kubevirt-datamover-controller",
-          "org": "migtools",
-          "repo": "kubevirt-datamover-controller",
-          "have": "80e27eca886d",
-          "head": "80e27eca886d28ba84f8a14aa91909b511b59c41",
-          "in_sync": true
-        },
-        {
-          "module": "github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "c15f70524d0e",
-          "head": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-          "in_sync": false
-        }
-      ],
       "issues": [
         {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-plugin/pulls?state=open&base=oadp-1.6&per_page=100 returned 403"
+        },
+        {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "branch rebase-bot-oadp-1.6 not found in oadp-rebasebot/kubevirt-datamover-plugin"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/release/contents/ci-operator/config/migtools/kubevirt-datamover-plugin returned 403"
+        },
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-datamover-plugin/contents/go.mod?ref=oadp-1.6 returned 403"
         }
       ],
       "cves": {
