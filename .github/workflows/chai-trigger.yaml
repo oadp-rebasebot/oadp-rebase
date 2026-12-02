@@ -185,6 +185,16 @@ jobs:
             exit 0
           fi
           chmod +x /tmp/validate-payload.sh
+          # The polling loops prefer an app installation token (its own
+          # 15k/hour budget) over this workflow's 1k/hour GITHUB_TOKEN;
+          # concurrent triggers polling gh run list exhausted the latter
+          # (2026-12-02, run 46829029609). Fail soft: without the script,
+          # polling stays on GITHUB_TOKEN exactly as before.
+          curl -sfL --max-time 30 \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/oadp-dev/tools/chai-trigger/app-token.sh" \
+            -o /tmp/app-token.sh \
+            || echo "Could not fetch app-token.sh; polling stays on GITHUB_TOKEN." >&2
+          [ -f /tmp/app-token.sh ] && chmod +x /tmp/app-token.sh || true
           /tmp/validate-payload.sh "$PAYLOAD" "$ALLOWED_BRANCHES" || {
             echo "Comment did not parse as a valid trigger." >&2
             echo "valid=false" >> "$GITHUB_OUTPUT"
@@ -227,6 +237,8 @@ jobs:
         id: snap
         if: steps.parse.outputs.valid == 'true'
         env:
+          OADP_REBASEBOT_APP_ID: ${{ vars.OADP_REBASEBOT_APP_ID }}
+          OADP_REBASEBOT_APP_KEY: ${{ secrets.OADP_REBASEBOT_APP_KEY }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
@@ -253,7 +265,7 @@ jobs:
           }
           snap_one() {
             local resp headers body http_code
-            resp=$(gh api --include "/repos/${GITHUB_REPOSITORY}/actions/workflows/$1/runs?event=workflow_dispatch&per_page=100" 2>/tmp/snap_err) || true
+            resp=$(poll_gh api --include "/repos/${GITHUB_REPOSITORY}/actions/workflows/$1/runs?event=workflow_dispatch&per_page=100" 2>/tmp/snap_err) || true
             headers=$(sed '/^\r\?$/q' <<< "$resp")
             body=$(sed '1,/^\r\?$/d' <<< "$resp")
             http_code=$(head -1 <<< "$headers" | grep -oE '[0-9]{3}' | head -1)
@@ -264,6 +276,76 @@ jobs:
             printf '%s\n' "$headers" > /tmp/snap_headers
             printf '%s\n' "$body" > /tmp/snap_body
             return 1
+          }
+          # Run listing/viewing through the app token when one can be
+          # minted, else GITHUB_TOKEN: the loops are what exhaust the
+          # per-repository budget, so only they switch tokens.
+          # Once per job: can a minted token actually read this repository's
+          # Actions? A token the app's permissions reject (no actions:read)
+          # must not wedge polling: mark it rejected once and stay on
+          # GITHUB_TOKEN for the rest of the job.
+          app_token_usable() {
+            [ -f /tmp/app-token-rejected ] && return 1
+            [ -f /tmp/app-token-ok ] && return 0
+            local probe err
+            probe=$(bash /tmp/app-token.sh 2>/dev/null || true)
+            [ -n "$probe" ] || return 1
+            err=$(mktemp)
+            if GH_TOKEN="$probe" gh api "/repos/${GITHUB_REPOSITORY}/actions/workflows" \
+                --jq .totalCount >/dev/null 2>"$err"; then
+              : > /tmp/app-token-ok
+              rm -f "$err"
+              return 0
+            fi
+            # Only a permission denial rejects the token for the rest of the
+            # job. A transient failure (5xx, network, a rate limit on the
+            # app's own budget) leaves it undecided: this call uses
+            # GITHUB_TOKEN and a later call probes again.
+            if grep -qE 'HTTP 40[13]' "$err" && ! grep -qi 'rate limit' "$err"; then
+              : > /tmp/app-token-rejected
+              echo "App token cannot read Actions on ${GITHUB_REPOSITORY} (denied); polling stays on GITHUB_TOKEN." >&2
+            else
+              echo "App token probe failed transiently; polling uses GITHUB_TOKEN this call and re-probes later." >&2
+            fi
+            rm -f "$err"
+            return 1
+          }
+          poll_gh() {
+            local tok="" err out rc
+            if [ -f /tmp/app-token.sh ] && app_token_usable; then
+              tok=$(bash /tmp/app-token.sh 2>/dev/null || true)
+            fi
+            if [ -z "$tok" ]; then
+              gh "$@"
+              return
+            fi
+            err=$(mktemp)
+            out=$(mktemp)
+            if GH_TOKEN="$tok" gh "$@" >"$out" 2>"$err"; then
+              cat "$out"
+              rm -f "$out" "$err"
+              return 0
+            fi
+            rc=$?
+            # A permission denial on a token whose probe passed (permissions
+            # changed mid-job) must not stop the trigger: reject the app
+            # token for the rest of the job, discard the failed response and
+            # stderr, and retry this call once on GITHUB_TOKEN.
+            if grep -qE 'HTTP 40[13]' "$err" && ! grep -qi 'rate limit' "$err"; then
+              rm -f /tmp/app-token-ok
+              : > /tmp/app-token-rejected
+              echo "App token lost Actions read mid-job; polling stays on GITHUB_TOKEN." >&2
+              rm -f "$out" "$err"
+              gh "$@"
+              return
+            fi
+            # Any other failure: pass the response and the error through
+            # untouched, so the caller's header parsing and retry logic see
+            # exactly what gh produced.
+            cat "$out"
+            cat "$err" >&2
+            rm -f "$out" "$err"
+            return "$rc"
           }
           snap() {
             local tries=0 out backoff=20
@@ -378,6 +460,8 @@ jobs:
           steps.parse.outputs.valid == 'true' &&
           steps.parse.outputs.trigger == 'rebase_then_cve'
         env:
+          OADP_REBASEBOT_APP_ID: ${{ vars.OADP_REBASEBOT_APP_ID }}
+          OADP_REBASEBOT_APP_KEY: ${{ secrets.OADP_REBASEBOT_APP_KEY }}
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           REQUEST_ID: ${{ steps.parse.outputs.request_id }}
@@ -426,6 +510,73 @@ jobs:
           esac
           [ "$WAIT_MINUTES" -gt 330 ] && WAIT_MINUTES=330
           [ "$WAIT_MINUTES" -lt 10 ] && WAIT_MINUTES=10
+          # Once per job: can a minted token actually read this repository's
+          # Actions? A token the app's permissions reject (no actions:read)
+          # must not wedge polling: mark it rejected once and stay on
+          # GITHUB_TOKEN for the rest of the job.
+          app_token_usable() {
+            [ -f /tmp/app-token-rejected ] && return 1
+            [ -f /tmp/app-token-ok ] && return 0
+            local probe err
+            probe=$(bash /tmp/app-token.sh 2>/dev/null || true)
+            [ -n "$probe" ] || return 1
+            err=$(mktemp)
+            if GH_TOKEN="$probe" gh api "/repos/${GITHUB_REPOSITORY}/actions/workflows" \
+                --jq .totalCount >/dev/null 2>"$err"; then
+              : > /tmp/app-token-ok
+              rm -f "$err"
+              return 0
+            fi
+            # Only a permission denial rejects the token for the rest of the
+            # job. A transient failure (5xx, network, a rate limit on the
+            # app's own budget) leaves it undecided: this call uses
+            # GITHUB_TOKEN and a later call probes again.
+            if grep -qE 'HTTP 40[13]' "$err" && ! grep -qi 'rate limit' "$err"; then
+              : > /tmp/app-token-rejected
+              echo "App token cannot read Actions on ${GITHUB_REPOSITORY} (denied); polling stays on GITHUB_TOKEN." >&2
+            else
+              echo "App token probe failed transiently; polling uses GITHUB_TOKEN this call and re-probes later." >&2
+            fi
+            rm -f "$err"
+            return 1
+          }
+          poll_gh() {
+            local tok="" err out rc
+            if [ -f /tmp/app-token.sh ] && app_token_usable; then
+              tok=$(bash /tmp/app-token.sh 2>/dev/null || true)
+            fi
+            if [ -z "$tok" ]; then
+              gh "$@"
+              return
+            fi
+            err=$(mktemp)
+            out=$(mktemp)
+            if GH_TOKEN="$tok" gh "$@" >"$out" 2>"$err"; then
+              cat "$out"
+              rm -f "$out" "$err"
+              return 0
+            fi
+            rc=$?
+            # A permission denial on a token whose probe passed (permissions
+            # changed mid-job) must not stop the trigger: reject the app
+            # token for the rest of the job, discard the failed response and
+            # stderr, and retry this call once on GITHUB_TOKEN.
+            if grep -qE 'HTTP 40[13]' "$err" && ! grep -qi 'rate limit' "$err"; then
+              rm -f /tmp/app-token-ok
+              : > /tmp/app-token-rejected
+              echo "App token lost Actions read mid-job; polling stays on GITHUB_TOKEN." >&2
+              rm -f "$out" "$err"
+              gh "$@"
+              return
+            fi
+            # Any other failure: pass the response and the error through
+            # untouched, so the caller's header parsing and retry logic see
+            # exactly what gh produced.
+            cat "$out"
+            cat "$err" >&2
+            rm -f "$out" "$err"
+            return "$rc"
+          }
           deadline=$((SECONDS + WAIT_MINUTES * 60))
 
           # Helper: parse rate-limit sleep from response headers.
@@ -446,7 +597,7 @@ jobs:
           LIST_FAILS=0
           LIST_BACKOFF=30
           while :; do
-            list_resp=$(gh api --include "/repos/${GITHUB_REPOSITORY}/actions/workflows/auto-rebase-v2.yaml/runs?event=workflow_dispatch&per_page=100" 2>/tmp/list_err) || true
+            list_resp=$(poll_gh api --include "/repos/${GITHUB_REPOSITORY}/actions/workflows/auto-rebase-v2.yaml/runs?event=workflow_dispatch&per_page=100" 2>/tmp/list_err) || true
             list_headers=$(sed '/^\r\?$/q' <<< "$list_resp")
             list_body=$(sed '1,/^\r\?$/d' <<< "$list_resp")
             list_http=$(head -1 <<< "$list_headers" | grep -oE '[0-9]{3}' | head -1)
@@ -510,7 +661,7 @@ jobs:
           VIEW_FAILS=0
           VIEW_BACKOFF=30
           while :; do
-            view_resp=$(gh api --include "/repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}" 2>/tmp/view_err) || true
+            view_resp=$(poll_gh api --include "/repos/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}" 2>/tmp/view_err) || true
             view_headers=$(sed '/^\r\?$/q' <<< "$view_resp")
             view_body=$(sed '1,/^\r\?$/d' <<< "$view_resp")
             view_http=$(head -1 <<< "$view_headers" | grep -oE '[0-9]{3}' | head -1)
