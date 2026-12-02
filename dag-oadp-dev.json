@@ -7,13 +7,17 @@
       "skip": false,
       "upstream": "project-velero/kopia @ $UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
       "checks": {
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
-        },
-        "ci_config": {
+        "art_config": {
           "status": "na",
           "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
           "status": "warn",
@@ -31,32 +35,32 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         },
-        "upstream_sync": {
-          "status": "warn",
-          "summary": "err"
+        "ci_config": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kopia/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/kopia"
@@ -193,11 +197,39 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "rebasebot": {
+        "config": {
           "status": "skip",
           "summary": ""
         },
         "upstream_sync": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "skip",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "productized": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "skip",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "skip",
           "summary": ""
         },
@@ -210,34 +242,6 @@
           "summary": ""
         },
         "konflux": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "skip",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "productized": {
           "status": "skip",
           "summary": ""
         }
@@ -347,31 +351,11 @@
           "status": "warn",
           "summary": "err"
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
         },
         "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
           "status": "warn",
           "summary": "err"
         },
@@ -387,9 +371,29 @@
           "status": "warn",
           "summary": "err"
         },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
         }
       },
       "issues": [
@@ -488,33 +492,17 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
+        "rebasebot": {
+          "status": "fail",
           "summary": ""
         },
         "go_version": {
           "status": "warn",
           "summary": "err"
         },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
@@ -524,9 +512,21 @@
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "fail",
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
+          "status": "ok",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_image": {
           "status": "na",
@@ -535,9 +535,17 @@
         "art_config": {
           "status": "na",
           "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/udistribution/pulls?state=open&base=main&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-main not found in oadp-rebasebot/udistribution"
@@ -562,6 +570,22 @@
       "upstream": "migtools/kopia @ oadp-dev",
       "checks": {
         "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -573,31 +597,11 @@
           "status": "fail",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
         "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
@@ -607,10 +611,18 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vmdp/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/oadp-vmdp"
@@ -667,27 +679,11 @@
       "skip": false,
       "upstream": "velero-io/velero @ main",
       "checks": {
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "go_version": {
           "status": "warn",
           "summary": "err"
         },
@@ -695,28 +691,48 @@
           "status": "warn",
           "summary": "err"
         },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
         "gomod_drift": {
           "status": "warn",
           "summary": "err"
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
         },
-        "productized": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "err"
         },
         "rebasebot": {
           "status": "fail",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/velero"
@@ -892,25 +908,41 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ main",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         },
-        "art_config": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "fail",
           "summary": ""
-        },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
         },
         "ci_config": {
           "status": "warn",
@@ -920,28 +952,16 @@
           "status": "warn",
           "summary": "err"
         },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "na",
           "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/kubevirt-velero-plugin/pulls?state=open&base=main&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-main not found in oadp-rebasebot/kubevirt-velero-plugin"
@@ -977,23 +997,15 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
         "konflux": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
-        },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
@@ -1012,6 +1024,14 @@
         "open_pr": {
           "status": "warn",
           "summary": "err"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         },
         "go_version": {
           "status": "warn",
@@ -1054,23 +1074,19 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "konflux": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
         "productized": {
           "status": "skip",
           "summary": ""
         },
         "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "skip",
           "summary": ""
         },
@@ -1082,7 +1098,7 @@
           "status": "skip",
           "summary": ""
         },
-        "gomod_drift": {
+        "art_config": {
           "status": "skip",
           "summary": ""
         },
@@ -1090,15 +1106,19 @@
           "status": "skip",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
         "go_version": {
           "status": "skip",
           "summary": ""
         },
-        "ci_config": {
+        "gomod_drift": {
+          "status": "skip",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "skip",
           "summary": ""
         }
@@ -1351,12 +1371,8 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "na",
+        "config": {
+          "status": "ok",
           "summary": ""
         },
         "rebasebot": {
@@ -1364,10 +1380,6 @@
           "summary": ""
         },
         "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "ci_config": {
           "status": "warn",
           "summary": "err"
         },
@@ -1379,28 +1391,40 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
           "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/oadp-operator/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/oadp-operator"
@@ -1491,22 +1515,6 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ main",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
@@ -1515,11 +1523,35 @@
           "status": "warn",
           "summary": "err"
         },
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
         "upstream_sync": {
           "status": "warn",
           "summary": "err"
         },
-        "gomod_drift": {
+        "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
@@ -1527,20 +1559,16 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-aws/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/velero-plugin-for-aws"
@@ -1646,18 +1674,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#68"
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -1670,19 +1686,7 @@
           "status": "warn",
           "summary": "err"
         },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
           "status": "na",
           "summary": ""
         },
@@ -1690,12 +1694,40 @@
           "status": "warn",
           "summary": "err"
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-legacy-aws/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/velero-plugin-for-legacy-aws"
@@ -1821,23 +1853,19 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ main",
       "checks": {
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
+        "gomod_drift": {
+          "status": "warn",
+          "summary": "err"
         },
-        "art_config": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -1849,9 +1877,9 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
           "status": "warn",
@@ -1861,12 +1889,16 @@
           "status": "warn",
           "summary": "err"
         },
-        "gomod_drift": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         },
-        "konflux": {
+        "productized": {
           "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
           "summary": ""
         }
       },
@@ -1987,13 +2019,17 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ main",
       "checks": {
-        "config": {
-          "status": "ok",
+        "productized": {
+          "status": "na",
           "summary": ""
         },
-        "go_version": {
+        "open_pr": {
           "status": "warn",
           "summary": "err"
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
         },
         "upstream_sync": {
           "status": "warn",
@@ -2007,13 +2043,17 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "config": {
+          "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
         },
         "ci_config": {
           "status": "warn",
@@ -2023,20 +2063,16 @@
           "status": "warn",
           "summary": "err"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
         "art_config": {
           "status": "na",
           "summary": ""
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#163"
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/openshift/velero-plugin-for-gcp/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/velero-plugin-for-gcp"
@@ -2149,6 +2185,30 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
         "open_pr": {
           "status": "warn",
           "summary": "err"
@@ -2172,30 +2232,6 @@
         "gomod_drift": {
           "status": "na",
           "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
         }
       },
       "issues": [
@@ -2293,17 +2329,21 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "go_version": {
           "status": "warn",
           "summary": "err"
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "dep_sync": {
           "status": "warn",
@@ -2313,33 +2353,29 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
         "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "rebasebot": {
-          "status": "fail",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
         "productized": {
           "status": "na",
           "summary": ""
+        },
+        "rebasebot": {
+          "status": "fail",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         }
       },
       "issues": [
@@ -2423,43 +2459,35 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
         },
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
+        "config": {
+          "status": "ok",
+          "summary": ""
         },
-        "ci_config": {
+        "go_version": {
           "status": "warn",
           "summary": "err"
         },
@@ -2468,6 +2496,14 @@
           "summary": ""
         },
         "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
           "status": "warn",
           "summary": "err"
         }
@@ -2574,10 +2610,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
@@ -2586,15 +2618,27 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
         "productized": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "dep_sync": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -2610,20 +2654,16 @@
           "status": "warn",
           "summary": "err"
         },
-        "dep_sync": {
+        "ci_config": {
           "status": "warn",
           "summary": "err"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-vm-file-restore/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/oadp-vm-file-restore"
@@ -2742,10 +2782,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "warn",
-          "summary": "err"
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -2753,14 +2789,6 @@
         "rebasebot": {
           "status": "fail",
           "summary": ""
-        },
-        "go_version": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
         },
         "dep_sync": {
           "status": "warn",
@@ -2770,23 +2798,35 @@
           "status": "na",
           "summary": ""
         },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "40m ago"
+          "summary": "1m ago"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "go_version": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
         "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
           "status": "na",
           "summary": ""
         }
@@ -2893,31 +2933,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
-        },
         "go_version": {
           "status": "warn",
           "summary": "err"
         },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
         "dep_sync": {
           "status": "warn",
           "summary": "err"
         },
-        "konflux": {
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
@@ -2925,13 +2953,9 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
-          "status": "ok",
-          "summary": "#234"
+          "status": "warn",
+          "summary": "err"
         },
         "config": {
           "status": "ok",
@@ -2940,9 +2964,29 @@
         "rebasebot": {
           "status": "fail",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "issues": [
+        {
+          "severity": "warning",
+          "message": "API error: GitHub API /repos/migtools/oadp-cli/pulls?state=open&base=oadp-dev&per_page=100 returned 403"
+        },
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-dev not found in oadp-rebasebot/oadp-cli"
@@ -3054,11 +3098,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "art_config": {
+        "ci_config": {
+          "status": "warn",
+          "summary": "err"
+        },
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -3066,25 +3118,9 @@
           "status": "warn",
           "summary": "err"
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "fail",
           "summary": ""
-        },
-        "ci_config": {
-          "status": "warn",
-          "summary": "err"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "40m ago"
         },
         "go_version": {
           "status": "warn",
@@ -3098,8 +3134,16 @@
           "status": "warn",
           "summary": "err"
         },
-        "gomod_drift": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "productized": {
           "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
           "summary": ""
         }
       },
@@ -3157,31 +3201,6 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [
-    {
-      "org": "openshift",
-      "repo": "oadp-operator",
-      "number": 2539,
-      "title": "fix(CVE-2026-116591): upgrade github.com/klauspost/compress v1.18.6 -> v1.20.2",
-      "url": "https://github.com/openshift/oadp-operator/pull/2539",
-      "created": "2026-11-06"
-    },
-    {
-      "org": "openshift",
-      "repo": "oadp-operator",
-      "number": 2536,
-      "title": "fix(CVE-2026-84303): upgrade google.golang.org/grpc v1.82.1 -> v1.83.1",
-      "url": "https://github.com/openshift/oadp-operator/pull/2536",
-      "created": "2026-11-05"
-    },
-    {
-      "org": "openshift",
-      "repo": "oadp-operator",
-      "number": 2535,
-      "title": "fix(CVE-2026-81870): upgrade go.opentelemetry.io/otel/sdk v1.44.0 -> v1.45.0",
-      "url": "https://github.com/openshift/oadp-operator/pull/2535",
-      "created": "2026-11-05"
-    }
-  ],
+  "cve_prs": [],
   "cve_generated_at": "2026-12-02T19:42:13Z"
 }
