@@ -3,7 +3,7 @@
 Common questions and answers collected from recurring OADP support discussions.
 
 <!-- BEGIN AUTO-MAINTAINED: forum-oadp -->
-Last content update: 2026-11-23
+Last content update: 2026-12-07
 
 ## Installation and configuration
 
@@ -367,6 +367,12 @@ Yes. From OADP 1.5 onward, OADP supports self-service backup and restore, so use
 
 Yes. Multiple OADP deployments can run in one cluster, each in its own namespace, so different administrators manage their own instance. Every deployment must be the same OADP version, and each needs its own credentials and backup storage location configuration. Each deployment still has cluster-wide access by default.
 
+### Why does Kopia maintenance never run for non-admin backups?
+
+When using `NonAdminBackupStorageLocation` (NABSL), the generated `BackupStorageLocation` names include a UUID, which makes the resulting `BackupRepository` names longer than 63 characters. Velero places the full repository name in a Kubernetes label on the maintenance `Job`, and Kubernetes rejects labels longer than 63 characters. As a result, the maintenance `Job` is never created.
+
+The backed-up data remains intact. Maintenance will catch up once the issue is resolved. To work around the problem in OADP 1.5, use an admin-level `BackupStorageLocation` with a short name instead of a `NonAdminBackupStorageLocation`. This issue is fixed in OADP 1.6.
+
 ## Troubleshooting
 
 ### How do I collect OADP diagnostics with must-gather?
@@ -378,6 +384,32 @@ oc adm must-gather --image=registry.redhat.io/oadp/oadp-mustgather-rhel9:<oadp-v
 ```
 
 The `--skip-tls` argument is needed when the cluster does not trust the certificates that gather uses. See [running must-gather](https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/backup_and_restore/oadp-application-backup-and-restore#oadp-running-must-gather_using-the-must-gather-tool).
+
+### Why does backup deletion get stuck with an ENAMETOOLONG error?
+
+When Velero processes a `DeleteBackupRequest`, it extracts the backup tarball to a local temporary directory. If a Kubernetes resource has a fully qualified name long enough that the extracted filename component exceeds the Linux `NAME_MAX` limit of 255 bytes, the extraction fails with `ENAMETOOLONG`. This leaves the `DeleteBackupRequest` stuck in `InProgress` and the associated `Backup` stuck in `Deleting`, because garbage collection skips backups with pending deletion requests.
+
+Resources such as `identities.user.openshift.io` often produce paths that exceed this limit.
+
+To recover:
+
+1. Exclude the problematic resource type from future backups by adding it to `spec.excludedResources` in the `Backup` spec.
+2. Remove stuck `DeleteBackupRequest` objects:
+
+```sh
+oc delete deletebackuprequests.velero.io -n openshift-adp --all
+```
+
+3. Remove stuck `Backup` objects by clearing their finalizers:
+
+```sh
+oc patch backup <backup-name> -n openshift-adp --type merge -p '{"metadata":{"finalizers":null}}'
+oc delete backup <backup-name> -n openshift-adp
+```
+
+4. Clean up the corresponding backup data from object storage manually if needed.
+
+This is a known upstream Velero issue.
 
 ### Why do node agent pods crash on managed cloud platforms that relocate kubelet data?
 
