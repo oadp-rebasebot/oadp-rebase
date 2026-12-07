@@ -7,7 +7,15 @@
       "skip": false,
       "upstream": "project-velero/kopia @ $UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
       "checks": {
-        "art_config": {
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "na",
           "summary": ""
         },
@@ -15,8 +23,8 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "open_pr": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
@@ -27,10 +35,6 @@
           "status": "ok",
           "summary": "1.25.8"
         },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
         "upstream_sync": {
           "status": "na",
           "summary": "dynamic"
@@ -39,19 +43,15 @@
           "status": "ok",
           "summary": ""
         },
-        "gomod_drift": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "na",
+        "config": {
+          "status": "ok",
           "summary": ""
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
+        "ci_config": {
           "status": "na",
           "summary": ""
         }
@@ -171,27 +171,15 @@
       "skip": true,
       "upstream": "",
       "checks": {
+        "ci_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "skip",
+          "summary": ""
+        },
         "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "productized": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "gomod_drift": {
           "status": "skip",
           "summary": ""
         },
@@ -207,7 +195,7 @@
           "status": "skip",
           "summary": ""
         },
-        "ci_config": {
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -215,7 +203,19 @@
           "status": "skip",
           "summary": ""
         },
-        "konflux": {
+        "gomod_drift": {
+          "status": "skip",
+          "summary": ""
+        },
+        "productized": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
           "status": "skip",
           "summary": ""
         }
@@ -321,23 +321,7 @@
       "skip": false,
       "upstream": "filebrowser/filebrowser @ master",
       "checks": {
-        "gomod_drift": {
-          "status": "fail",
-          "summary": "4"
-        },
         "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "6m ago"
-        },
-        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -345,8 +329,24 @@
           "status": "na",
           "summary": ""
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
         "config": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "6m ago"
+        },
+        "art_config": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
@@ -361,13 +361,13 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
-        },
         "dep_sync": {
           "status": "ok",
           "summary": ""
+        },
+        "gomod_drift": {
+          "status": "fail",
+          "summary": "4"
         }
       },
       "gomod_drifts": [
@@ -472,12 +472,32 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "na",
           "summary": ""
         },
         "dep_sync": {
           "status": "ok",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         },
         "gomod_drift": {
@@ -492,27 +512,7 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
           "status": "na",
           "summary": ""
         }
@@ -535,11 +535,11 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
-        "ci_config": {
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
@@ -559,11 +559,11 @@
           "status": "ok",
           "summary": "6m ago"
         },
-        "go_version": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": ""
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "ok",
           "summary": ""
         },
@@ -607,13 +607,25 @@
       "skip": false,
       "upstream": "velero-io/velero @ main",
       "checks": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "gomod_drift": {
+        "dep_sync": {
           "status": "ok",
-          "summary": ""
+          "summary": "2/2"
         },
         "konflux": {
           "status": "ok",
@@ -627,14 +639,6 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -643,17 +647,13 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
-        },
-        "rebasebot": {
+        "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -828,29 +828,9 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.27"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
         },
         "upstream_sync": {
           "status": "fail",
@@ -867,6 +847,26 @@
         "upstream_image": {
           "status": "ok",
           "summary": "6m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
         },
         "productized": {
           "status": "na",
@@ -903,6 +903,22 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "na",
           "summary": ""
@@ -915,29 +931,13 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
         "ci_config": {
           "status": "na",
           "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
         },
         "upstream_sync": {
           "status": "na",
@@ -972,11 +972,35 @@
           "status": "skip",
           "summary": ""
         },
-        "go_version": {
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         },
         "gomod_drift": {
+          "status": "skip",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "skip",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "dep_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -988,31 +1012,7 @@
           "status": "skip",
           "summary": ""
         },
-        "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
         "productized": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "dep_sync": {
           "status": "skip",
           "summary": ""
         }
@@ -1269,13 +1269,13 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
         },
         "gomod_drift": {
           "status": "na",
@@ -1285,10 +1285,6 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "6m ago"
-        },
         "art_config": {
           "status": "na",
           "summary": ""
@@ -1297,21 +1293,25 @@
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": ""
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "6m ago"
         }
       },
       "dep_syncs": [
@@ -3207,26 +3207,6 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ main",
       "checks": {
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
-        },
-        "gomod_drift": {
-          "status": "fail",
-          "summary": "3"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -3234,6 +3214,10 @@
         "rebasebot": {
           "status": "ok",
           "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
         },
         "ci_config": {
           "status": "ok",
@@ -3243,17 +3227,33 @@
           "status": "fail",
           "summary": "0/1"
         },
+        "gomod_drift": {
+          "status": "fail",
+          "summary": "3"
+        },
         "upstream_image": {
           "status": "ok",
           "summary": "6m ago"
         },
-        "productized": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "go_version": {
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
+        },
+        "konflux": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -4270,7 +4270,7 @@
       ],
       "gomod_drifts": [
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -4280,7 +4280,7 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -4379,6 +4379,34 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
         "gomod_drift": {
           "status": "na",
           "summary": ""
@@ -4391,41 +4419,13 @@
           "status": "ok",
           "summary": "6m ago"
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.25.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
+        "open_pr": {
           "status": "na",
           "summary": ""
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#68"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
         }
       },
       "dep_syncs": [
@@ -4433,1017 +4433,9 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "5cf28471570d",
+          "have": "ae5f22326f18",
           "head": "ae5f22326f18d71875ac5cdaef2b21f47bf4c28c",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "2d152b9b847c0c8550338af7bf936430b5007bdf",
-              "message": "Warn when the volume data backed up by snapshot is not restored"
-            },
-            {
-              "sha": "67e2cf42ea304f353580d03060307e72573c48af",
-              "message": "Return on the in-place restore pre-flight failure of an existing pod"
-            },
-            {
-              "sha": "36fb29870a072635c4da141229aa784535d880a2",
-              "message": "docs: use consistent excludedNames glob pattern in filter design examples (#10051)"
-            },
-            {
-              "sha": "170085858ee654ccdde5c68cd8715ccfa92d2bb8",
-              "message": "fix(uninstall): standardize error messages to Velero lowercase conventions (#10619)"
-            },
-            {
-              "sha": "c4792779eb9d35343024904b4eaf36f58ecf232b",
-              "message": "Fix concurrent map writes crash in pvcPvMap"
-            },
-            {
-              "sha": "79e7d1a3c89a0bc2c62aeee9c65fbff8bdd8df70",
-              "message": "e2e: document running the CSI cases on kind (#10630)"
-            },
-            {
-              "sha": "1af945cfde0038ec3d5747473330b526c435b8a6",
-              "message": "e2e: correct why the kind backup cases are skipped (#10636)"
-            },
-            {
-              "sha": "fca7ff8705d14d5fffa1e8241409266cf50689f0",
-              "message": "Issue 10614: fix the repo metadata cache duration and stale problem (#10637)"
-            },
-            {
-              "sha": "6fcf350fb9e1bf9fd49b52704c0878cb7b9b2bc7",
-              "message": "e2e: add VolumeGroupSnapshot coverage (#10598)"
-            },
-            {
-              "sha": "8c59d546b04341c752d154f3c9950f6b5bd51972",
-              "message": "e2e: make the StorageClass definitions configurable (#10588)"
-            },
-            {
-              "sha": "3ee33e26e4a8eaee1cf84d48b5e181b26db14c30",
-              "message": "e2e: document the StorageClass flag instead of editing test data"
-            },
-            {
-              "sha": "fd3278a7332af647ce14c9503ea084a837e295e3",
-              "message": "Add changelog for #10643"
-            },
-            {
-              "sha": "c379197b4c92d16358b06b05e20f09314bcf4439",
-              "message": "Merge pull request #10570 from chlins/fix-inplace-csi-snapshot-pvc-warning"
-            },
-            {
-              "sha": "476065fd29de03420734d9d9cc2cb32d0423bff1",
-              "message": "Merge pull request #10635 from shubham-pampattiwar/fix-concurrent-map-write-pvcpvmap"
-            },
-            {
-              "sha": "0e16562a110e745d47ad0bdd8c09268f0b87d62b",
-              "message": "Bump helm/kind-action from 1.15.0 to 1.15.1 in the github-actions group (#10647)"
-            },
-            {
-              "sha": "0d28bab85ebf21b165dd42850d86295d52ef92d1",
-              "message": "fix(cli): update legacy repository issue URLs in velero bug command (#10640)"
-            },
-            {
-              "sha": "ca72d85d26f4ec01e851360470e48df7760218db",
-              "message": "Makefile: fix make serve-docs on buildx setups"
-            },
-            {
-              "sha": "0a930da6a075d4a6843d63eb2c947adb1860d46f",
-              "message": "Changelog"
-            },
-            {
-              "sha": "c111008912919e6a1a4127b2a0b8a641ee2dad80",
-              "message": "docs: fix broken anchor links in main docs (#10638)"
-            },
-            {
-              "sha": "6c06da8778c12531dd220674c020778b1a7a7afd",
-              "message": "Update for \"vmware-tanzu\" to \"velero-io\" update (#10650)"
-            },
-            {
-              "sha": "4805271d9048dde64326248cea61939ef1587ebe",
-              "message": "Merge pull request #10643 from krishhna24/e2e-readme-storage-class-flag"
-            },
-            {
-              "sha": "931a80520767518dcbe057b066bbca408725a23f",
-              "message": "e2e: run the CSI cases on kind in CI (#10644)"
-            },
-            {
-              "sha": "c0d13fc51f4b2bd748d2db0b0f936cadfd67bebb",
-              "message": "Reuse cached Go modules across CI jobs"
-            },
-            {
-              "sha": "7802f24fe997cbfc15cb65d9b6da31048d3970f9",
-              "message": "Add changelog for #10656"
-            },
-            {
-              "sha": "c6632db674b3ae02b85bf0ff2e4602d627e64e8c",
-              "message": "Introduce \"AllowExistingVolumeMismatch\" in restore to support bypassing same volume handle pre-flight checking (#10651)"
-            },
-            {
-              "sha": "c456d168896aa2fb2975cb0697794ce74e46264e",
-              "message": "Merge pull request #10656 from MannXo/ci/10653-go-module-cache"
-            },
-            {
-              "sha": "b7ec0d6264efd9ce3a2d2f7b976b6f9e32903da1",
-              "message": "e2e: point Kibishii at the kind-csi overlay when CSI is enabled (#10657)"
-            },
-            {
-              "sha": "9ead13efb02ded4c39c3288db73ec30f36a8d8ad",
-              "message": "build(deps): bump the github-actions group with 2 updates (#10666)"
-            },
-            {
-              "sha": "88f7f4fcc60ecf16add93b49b89acc7b3d6c9361",
-              "message": "Merge pull request #10649 from Joeavaikath/fix-make-serve"
-            },
-            {
-              "sha": "7adf8a318d87a078f858b144d43364668561a9ef",
-              "message": "Recognize GCS object-not-found error during backup deletion"
-            },
-            {
-              "sha": "dea78cddfa8b11122b388454ef877ad4ceedbae3",
-              "message": "Add changelog for PR #10673"
-            },
-            {
-              "sha": "b156833d088e1dc364f77ae064e99fa7ae5aeb2e",
-              "message": "Merge pull request #10660 from krishhna24/e2e-drop-skip-kind"
-            },
-            {
-              "sha": "d27231f5889a7e7b6f8efce5a8d9e5b56958e950",
-              "message": "Merge branch 'main' into fix/gcs-object-not-found"
-            },
-            {
-              "sha": "ae329706aebf8b8de097cd0c63a591f77e794982",
-              "message": "e2e: run the Kibishii snapshot cases on kind under CSI (#10658)"
-            },
-            {
-              "sha": "642a5bdf873be71c0af74e2b2b6b97ea0fb92cc9",
-              "message": "e2e: match --features as the comma-separated list it is (#10661)"
-            },
-            {
-              "sha": "6093ea050cc408ab927ee9321fd5cbfcab2e2ce6",
-              "message": "e2e: fail the suite when a label filter selects no specs (#10674)"
-            },
-            {
-              "sha": "b02f684ece3ab617bff956e6979bad8ad017302d",
-              "message": "Clarify client and server version mismatch warnings (#10655)"
-            },
-            {
-              "sha": "e1a6c324b3c8155d993c4f53fcd9042cc6ba40c6",
-              "message": "Fix restore resource priorities aliasing that can skip restoring resources (#10665)"
-            },
-            {
-              "sha": "eb4a0856036f18b29b0b9883186a9812ce267412",
-              "message": "Allow backup and restore logs to be fetched while Finalizing"
-            },
-            {
-              "sha": "519cdcdac885d196c7bf94917de4c88e814338f2",
-              "message": "docs: point README OpenSSF Best Practices badge at bestpractices.dev (#10683)"
-            },
-            {
-              "sha": "6ab702cb0d33c6f945872e41161789fa764e4bb6",
-              "message": "Fix BLKZEROOUT ioctl request number in block uploader"
-            },
-            {
-              "sha": "c3dabae7a2f43850f4f15e0583209bbde33520f7",
-              "message": "Rename changelog to PR number"
-            },
-            {
-              "sha": "d3f674fd2eebfa2a1127d64aa7588f3c6c677654",
-              "message": "Treat a kopia snapshot not found after a repo refresh as deleted"
-            },
-            {
-              "sha": "5dde68f51b1dfe8455caca88f96775236d6216f2",
-              "message": "Add changelog for #10700"
-            },
-            {
-              "sha": "61b61769d1fd6a5ecb4b86966ed40e161a912cf5",
-              "message": "Log the already deleted kopia snapshot with the repository logger"
-            },
-            {
-              "sha": "7ef330a05c9e291c1aa859de8e61c537397c2649",
-              "message": "Address review: document BLKZEROOUT constant, pin zero fallback test"
-            },
-            {
-              "sha": "8fd83a9dd2a61afe4570497830c1c5082b3173c6",
-              "message": "build(deps): bump github/codeql-action (#10697)"
-            },
-            {
-              "sha": "30c6d091fbea43e496424a0483f4f10cf4b089d9",
-              "message": "docs: fix Kubernetes version check for volume group snapshots (#10685)"
-            },
-            {
-              "sha": "1e6c6e928784eaac88f188aa9838bbf0d10f575e",
-              "message": "e2e: give the namespace-mapping cases real volumes on kind under CSI (#10679)"
-            },
-            {
-              "sha": "1c0a5792085ee0b9a48c0258ffb4d8d7ebe8a711",
-              "message": "Merge pull request #10698 from kaovilai/fix-blkzeroout"
-            },
-            {
-              "sha": "3a642503a11b7166a917ddcd616fea400f0f9a78",
-              "message": "design: fix the order of the snapshot retention cases in block data mover (#10696)"
-            },
-            {
-              "sha": "3d8b9a8fed4fa4b3c0e38cad152b1697b639b16f",
-              "message": "Merge pull request #10700 from kaovilai/kopia-delete-snapshot-not-found"
-            },
-            {
-              "sha": "f7f684e6a5719bdca0dc34f4888a37c6cff645ed",
-              "message": "Add user guide doc for volume data in-place restore (#10672)"
-            },
-            {
-              "sha": "e132f9adc739424776fda890299719a6ae37c69e",
-              "message": "Merge pull request #10673 from sapnasingh4852-source/fix/gcs-object-not-found"
-            },
-            {
-              "sha": "bcd162299f51c1dc9e9fa7e96bbc6af7483d5580",
-              "message": "Merge pull request #10684 from MaxFreedomPollard/fix/logs-during-finalizing"
-            },
-            {
-              "sha": "dfc7bd5373dcb6e54b3f9ce275b1122df0085462",
-              "message": "add parallel-blocks-upload for block data mover"
-            },
-            {
-              "sha": "b7797c69217cd7b619396e51cf0f296e87b4bb1a",
-              "message": "overwrite default parallel-upload"
-            },
-            {
-              "sha": "49b8ababbc6acd9480c309c6917157a0fc65356c",
-              "message": "add UT for parallel files/blocks upload"
-            },
-            {
-              "sha": "e752f5585249197849fb1032e3b9a89265fae586",
-              "message": "Merge branch 'main' into issue-fix-10724"
-            },
-            {
-              "sha": "2ab2078f8ad81d36ecb7594085b2ff3e44df596c",
-              "message": "add doc for parallel file upload/download"
-            },
-            {
-              "sha": "7c570d884860f394041a584ea045e99181b4b10c",
-              "message": "control parallel files download"
-            },
-            {
-              "sha": "e1d82fe4836c77da0b99a7266605088766a67b7d",
-              "message": "change log for issue 10724"
-            },
-            {
-              "sha": "73bddec8f7db0731aeff6f9815b7f9fd662793a2",
-              "message": "e2e: run the Kibishii file system backup cases on kind under CSI (#10680)"
-            },
-            {
-              "sha": "fdb626231cb8de9bc1b63acfe9e2e73ed027a211",
-              "message": "Remove qiuming-best from OWNERS of PROW action (#10742)"
-            },
-            {
-              "sha": "3efaa0c5ee85da1ab24c77945adab773bf17d591",
-              "message": "e2e: finish converting the CSI feature checks to FeatureEnabled (#10678)"
-            },
-            {
-              "sha": "3a408a24be31d7d9073983ebbe3aa9db27e5f1ef",
-              "message": "e2e: add a target that runs the tests on a kind cluster it creates (#10652)"
-            },
-            {
-              "sha": "27c51514835ef601bf65707627d2fc4552462b60",
-              "message": "e2e: run the BSL deletion snapshot case on kind under CSI (#10747)"
-            },
-            {
-              "sha": "323d828fb874a9938acc71639dcc24e7bd050081",
-              "message": "build(deps): bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6 (#10751)"
-            },
-            {
-              "sha": "c0bb00c9ef8dfaa7b3c7d9a886efa2c84c14e73b",
-              "message": "Merge pull request #10740 from Lyndon-Li/issue-fix-10724"
-            },
-            {
-              "sha": "7d51ed7e9c8f6628a0c55eebadd9e992d69b0acc",
-              "message": "rollback create retain snapshot from snapshotClass"
-            },
-            {
-              "sha": "38d99e726b23e19625e7cebe5a5bc1306238cf12",
-              "message": "add doc for volumeSnapshotClass"
-            },
-            {
-              "sha": "4420dd820c4b5021201371a653081c2a0c220f04",
-              "message": "rollback create retain snapshot- #10753"
-            },
-            {
-              "sha": "e57e0ad22b1d64ad2d276408478402656e23438d",
-              "message": "Fix the links to slack channels (#10755)"
-            },
-            {
-              "sha": "048ae636a2e236b8388df59f418f77f905a04d2c",
-              "message": "Merge pull request #10753 from Lyndon-Li/rollback-create-retain-snapshot"
-            },
-            {
-              "sha": "f44d669c12cd7d6786741e05c7b3b53488b8e085",
-              "message": "add doc for custom action in volume policy (#10760)"
-            },
-            {
-              "sha": "ba0415868dd090db0fbd3aaf09fa9541d28c65a1",
-              "message": "docs: add data mover memory and upload concurrency tuning guidance (#10752)"
-            },
-            {
-              "sha": "65d40341b07c490b41aafe76c67fb851be50af06",
-              "message": "relocate kopia repo to velero-io (#10763)"
-            },
-            {
-              "sha": "ce474d01e85834205d6a1311f3d44589bea85e31",
-              "message": "Expose resourcemodifiers package to pkg for plugin reuse (#10759)"
-            },
-            {
-              "sha": "660f0e600346dd7a4594498c76d6af57e1cce238",
-              "message": "restic deprecation: ignore-invalid-pvb-uploader (#10762)"
-            },
-            {
-              "sha": "9a8ab86f1b035f2229d6d5c5a92be1becab9a923",
-              "message": "Modify the upgrade E2E test's from verion in Windows environment. (#10765)"
-            },
-            {
-              "sha": "4681af6e75244c70ac4496fbdcd5c26b950e731a",
-              "message": "ci: add CodeQL analysis for Go (#10695)"
-            },
-            {
-              "sha": "10d28735d33aee36eb2bf15c6d93f2aa4baf248c",
-              "message": "Group Go security updates in Dependabot (#10689)"
-            },
-            {
-              "sha": "a3d52faa8577d4efecc8375677af1cac727f8571",
-              "message": "build(deps): bump the github-actions group with 2 updates"
-            },
-            {
-              "sha": "69a88f0a2e83476985875e63f7a9a8aa405d9121",
-              "message": "ignore incomplete PVB for backup sync"
-            },
-            {
-              "sha": "6a8d3d713dc6d8b4da0473cdaf9c45220a589860",
-              "message": "Merge pull request #10769 from Lyndon-Li/igonre-incomplete-pvb-for-backup-sync"
-            },
-            {
-              "sha": "722b6d58f6169665d5a4cb38d092c7205641407a",
-              "message": "Merge pull request #10766 from velero-io/dependabot/github_actions/github-actions-271845e79b"
-            },
-            {
-              "sha": "ca903c4986a48854d272924724751938ba439634",
-              "message": "remove the possible nil object from object list retrieved from BSL (#10771)"
-            },
-            {
-              "sha": "980dbc2de9bb6d0e8956259e89e5913fc2ba92cc",
-              "message": "Add tiger to OWNERS file"
-            },
-            {
-              "sha": "99ec7713de0670cae775b392e7281b34331ae4f3",
-              "message": "Revert API module split from PR #9943 (#10770)"
-            },
-            {
-              "sha": "7a82bfe395b3e767f4ba48b615b2de99c2f32384",
-              "message": "Refine the maintainers page on website"
-            },
-            {
-              "sha": "847d119291bbc491e2b08aab7011dd106bd2b960",
-              "message": "e2e: run the FSBackup backup deletion case on kind under CSI (#10764)"
-            },
-            {
-              "sha": "b0d54e19a2fd6dc9606e6ac977f289c9615aa042",
-              "message": "add upgrade to 1.19 doc (#10782)"
-            },
-            {
-              "sha": "7a5eb79bd4509ce69dee85a696ffde4bbbb6757c",
-              "message": "update readme for 1.19"
-            },
-            {
-              "sha": "88921b81a9d530fbce4aa911ee81f1e27abf026a",
-              "message": "Merge pull request #10783 from Lyndon-Li/update-1.19-readme"
-            },
-            {
-              "sha": "cda9cde33cebb87e6ac6dd9a5b37a87bc8900009",
-              "message": "Merge pull request #10773 from reasonerjt/update-OWNERS"
-            },
-            {
-              "sha": "7a4b9ee1370b969408f66613c8d24d24a245bb16",
-              "message": "Merge pull request #10778 from reasonerjt/update-doc-maintainer"
-            },
-            {
-              "sha": "ad5234e8cd7f9738334948a86a4bac2eeb7f0c73",
-              "message": "add doc for 1.19"
-            },
-            {
-              "sha": "380094343b5328d2fd2add2c87ba19557d263626",
-              "message": "Add 1.19 release notes (#10761)"
-            },
-            {
-              "sha": "8eaef0e9b87d4a457ec6495af6ca7cffd3fbb698",
-              "message": "Fix image vulnerabilities and bump Go to 1.27 (#10781)"
-            },
-            {
-              "sha": "0d9d93302d7548e03cd4df202a905fc035a4e05c",
-              "message": "fix doc link for 1.19 implemented designs"
-            },
-            {
-              "sha": "9e51bbd032c4a75024df1e9b3f0e95373e616174",
-              "message": "Add 1.19 changelog and move implemented designs (#10786)"
-            },
-            {
-              "sha": "848a24edd3220ce32997f9c74c55752c5d23498a",
-              "message": "Merge pull request #10785 from Lyndon-Li/1.19-doc"
-            },
-            {
-              "sha": "ff42d943d62f3ec87b8f017c88098f912cdf944c",
-              "message": "fix(tilt): make the dev setup work on a clean checkout and on arm64 (#10739)"
-            },
-            {
-              "sha": "6ed67c01a00cf4597155aebc621877f490073f95",
-              "message": "Add Dependabot updates for run-jammy-tiny on supported release branches (#10692)"
-            },
-            {
-              "sha": "351c7db3055e7932861fb6d3ec075b1895dee7e3",
-              "message": "set 1.19 doc as latest (#10787)"
-            },
-            {
-              "sha": "1a122acdbd189138aeb76e264dd221ba801d8dc6",
-              "message": "Add DATA_MOVER parameter to E2E tests (#10775)"
-            },
-            {
-              "sha": "00d439d6beff5b3a4e1b21e26d650c2459122e3c",
-              "message": "Fix E2E provider plugin images and add Velero v1.18 (#10774)"
-            },
-            {
-              "sha": "d2755e4042a0d96576bc7519df0087de06580eff",
-              "message": "build(deps): bump the github-actions group across 1 directory with 6 updates (#10803)"
-            },
-            {
-              "sha": "beea69c13e8668c59b319dea0f321f1427ba5d7e",
-              "message": "Update the repositories on the support-process page (#10811)"
-            },
-            {
-              "sha": "5849559ae476e48d1a9cd4a03d574bfdf439b1f1",
-              "message": "Reject malformed glob patterns in resource filters (#10586)"
-            },
-            {
-              "sha": "593c11b3ef05c82a6703c60fe9feb2d56f64aa31",
-              "message": "Issue 10303: add pod deletion handler for VGDP watcher (#10807)"
-            },
-            {
-              "sha": "f01313083b749fdfe61301e9f2c9ee2fd380b5ae",
-              "message": "Add Hippius to the S3-compatible object store providers list (#10815)"
-            },
-            {
-              "sha": "d3a43f1111ae7fa32fd44407d9aa7e5b2bb1048f",
-              "message": "Skip items with no applicable DeleteItemAction during backup deletion (#10808)"
-            },
-            {
-              "sha": "b64a671cf86aaf4dcbcd419b8a25393c0c73cd1a",
-              "message": "Add E2E automation test cases for in-place restore (#10734)"
-            },
-            {
-              "sha": "71374158a8b90920a744eb065b35e898d36ed554",
-              "message": "Count backup/restore failures in metrics during startup cleanup (#10687)"
-            },
-            {
-              "sha": "9fa15e55b582736fea040bffa27f20a070fff36d",
-              "message": "fix(controller): propagate context to PodVolumeRestore pod event handlers (#10810)"
-            },
-            {
-              "sha": "803939c5bea753701d284a7f3cee77df620ce0e7",
-              "message": "docs: fix the all-groups wildcard example for resource modifiers (#10820)"
-            },
-            {
-              "sha": "48b876fe2db639b56a84643bd8fb312049bf9cd5",
-              "message": "build(deps): bump go.opentelemetry.io/otel/sdk (#10829)"
-            },
-            {
-              "sha": "4ffd3f864e06679022b272a6cbbc1ba7a452c584",
-              "message": "Fix cross-namespace data mover restore regressed by #10333"
-            },
-            {
-              "sha": "26c5a7b5314f61a1b6071e8e595ba0f73996a1d4",
-              "message": "Add changelog for #10834"
-            },
-            {
-              "sha": "cebccb40b4b0e4aec375fefcb55dcfd34ec43d74",
-              "message": "build(deps): bump korthout/backport-action (#10832)"
-            },
-            {
-              "sha": "89467eea8993452adca0aee7f20b75717aad5117",
-              "message": "issue 10836: don't save snapshot when fs-uploader is incomplete"
-            },
-            {
-              "sha": "d5d410729c0d7853732f4f22e91c1c82015d1654",
-              "message": "issue 10835: check cancel from context instead of kopia uploader"
-            },
-            {
-              "sha": "00fc527d48345698723f612202dd3fd04e08209c",
-              "message": "e2e: skip the remote snapshot waits on kind (#10822)"
-            },
-            {
-              "sha": "b160b56c86e0d918e310058ec26af2ca9ab79881",
-              "message": "Merge pull request #10838 from Lyndon-Li/issue-fix-10835"
-            },
-            {
-              "sha": "36382119e90756865a0d522b07653f963976ab97",
-              "message": "Merge pull request #10837 from Lyndon-Li/issue-fix-10836"
-            },
-            {
-              "sha": "7bcb0f386c4ba8f5bfd7de9f7d48c17f0109b3df",
-              "message": "Merge pull request #10834 from Abhayanthk/fix-restore-musthave-velero-namespace"
-            },
-            {
-              "sha": "290a05a756f021e649105257c664970ce2f99805",
-              "message": "fix(controller): propagate context to PodVolumeBackup pod event handlers (#10823)"
-            },
-            {
-              "sha": "d69d91aee2e3f72df1187955721588e818adc3d3",
-              "message": "issue 10839: remove the pod name when PVB is for a PVC (#10842)"
-            },
-            {
-              "sha": "4535816f7fdb0d8611abba3ec3ee077b11bde667",
-              "message": "Fix VGS backup failure when backup name exceeds 63 characters (#10848)"
-            },
-            {
-              "sha": "25386e1d6f3d83091444529d01aa1fd5005fdc24",
-              "message": "e2e: verify the restore in the VolumeGroupSnapshot case (#10821)"
-            },
-            {
-              "sha": "18b11fb1cfb3f2353b6f6323d8265c787c950279",
-              "message": "print load affinity value not address (#10827)"
-            },
-            {
-              "sha": "5a780cdf6dd6d7d0280b1f71d2f7080df2fef7b2",
-              "message": "docs: correct schedule useOwnerReferencesInBackup deletion and block data mover volume mode guidance (#10718)"
-            },
-            {
-              "sha": "7d497c2ea658a574cf0b6e2eb94b45e061f374bf",
-              "message": "Label Velero namespace with velero.io/exclude-from-backup=true on install (#9615)"
-            },
-            {
-              "sha": "b495afa53ed703bddb8030419a08ce8657c148a4",
-              "message": "refactor: propagate context.Context in core kube secrets and namespace utilities (#10385)"
-            },
-            {
-              "sha": "433903dd4f50b749efc7251f0a20b9633cf2edaa",
-              "message": "build(deps): bump actions/setup-go (#10869)"
-            },
-            {
-              "sha": "57c25b73dad3e61984935e975dd17995813c44d0",
-              "message": "Enable TLS for MinIO in the kind E2E workflow (#10794)"
-            },
-            {
-              "sha": "fc2fef583ece6c1db1b9ed60f14e9fb15a55c4ce",
-              "message": "Remove the useless cases for retained PV (#10853)"
-            },
-            {
-              "sha": "f81260e8e22ff1202fa4c8f0720015e98876d955",
-              "message": "fix(controller): use request context when fetching BSL in backup deletion (#10865)"
-            },
-            {
-              "sha": "21c6aee3cc2d5d516fea75b9a135fe689ca28d41",
-              "message": "fix(maintenance): propagate caller context in maintenance job helpers (#10866)"
-            },
-            {
-              "sha": "ce3f1f65c1ead42d3ca9d2e57d267bfd1ccd932f",
-              "message": "Update Dependabot release branches"
-            },
-            {
-              "sha": "d463061885dae0b77f17ea03c890cbb4fbbd2827",
-              "message": "fix(controller): honor caller context when marking PVB/PVR as failed (#10858)"
-            },
-            {
-              "sha": "9b2dc40cbdf02ce44ee80953a37758a57e86df73",
-              "message": "Improve schedule validation errors with actionable cron guidance (#10595)"
-            },
-            {
-              "sha": "10765840f0920414fe5bffcbaa86d93dabb920b0",
-              "message": "Fix ReadyToStart backup recovery after restart (#10629)"
-            },
-            {
-              "sha": "027e179ba7e50be850b6a4a83ca4a9e430fdc0d0",
-              "message": "docs: add Exaqube to ADOPTERS.md"
-            },
-            {
-              "sha": "cd4ce2b145ff675d03542e1f861f19f8963fa063",
-              "message": "docs: wait for successful backups before simulating disasters (#10849)"
-            },
-            {
-              "sha": "4ec216306b9e2c27f5b7b10fd42578169230c22b",
-              "message": "issue 10886: close VGDP when data mover CR is cancelled by controller"
-            },
-            {
-              "sha": "ef7b320184422d29005ea79771a0ee7ca5d1b575",
-              "message": "Merge pull request #10887 from Lyndon-Li/issue-fix-10886"
-            },
-            {
-              "sha": "4dd133413534e0f2d42c57e363b10cb5c223006d",
-              "message": "Fix schedule overlap checks for queued backups"
-            },
-            {
-              "sha": "8bb2006028e042de93ff180df64beeabc4d26a6d",
-              "message": "Fix changelog filename for PR 10898"
-            },
-            {
-              "sha": "b2efc0b9b856f159ba98e2262034b9a9e7be6879",
-              "message": "Document backup storage location availability and directory validation (#10890)"
-            },
-            {
-              "sha": "757a5d82e67e0e603ca53d74338a85a4b738a0fd",
-              "message": "Add intolerate source node backupPVC configuration (#10889)"
-            },
-            {
-              "sha": "a9672d16eb2050d202a254c44575f947d317ef07",
-              "message": "Update Dependabot release branches (#10878)"
-            },
-            {
-              "sha": "daedf6312cd3a04b5aad6f5d6fc2348545c804c5",
-              "message": "fix(controller): use reconcile context for backup lookups in restore controllers (#10891)"
-            },
-            {
-              "sha": "64d40dd74b387cb2029e4486d96ac1a5c568b050",
-              "message": "Treat omitted backup hook on-error as Fail (#10817)"
-            },
-            {
-              "sha": "3aab1593d78224776e6e34339239b073c59bbb1f",
-              "message": "issue 10912: retry of retrieving data mover CR before it reaches to InProgress (#10914)"
-            },
-            {
-              "sha": "373a14c482ebad57357dee6cd08cea048c896142",
-              "message": "Add OpenContainer source label to Dockerfiles"
-            },
-            {
-              "sha": "8dcae2dc0750b28b9957dc973f5df0c728cce202",
-              "message": "build(deps): bump the github-actions group across 1 directory with 4 updates (#10907)"
-            },
-            {
-              "sha": "e04cb550d91ee546563774285be781fc5015abd8",
-              "message": "design for volume backup content exclusions"
-            },
-            {
-              "sha": "5def703240f257fffd18fb28afab8310ff96ae45",
-              "message": "Address review feedbacks"
-            },
-            {
-              "sha": "927f6994e4df5b76cd533b92d0d3abf9888d2fe1",
-              "message": "Clarify exclusion policy scope and uploader-specific behavior"
-            },
-            {
-              "sha": "bdccbd3a0eb6d94b2ca6c035ce89ff3d9d463211",
-              "message": "Merge pull request #10844 from adam-jian-zhang/design/content-exclusion-for-volume-bakcup"
-            },
-            {
-              "sha": "14eebd9f2c9cf8a53296ea7b5a127bd183f7721e",
-              "message": "docs: fix two section links in the restore reference (#10911)"
-            },
-            {
-              "sha": "80c3e161ca11d4562ffc1347652107e9cc3da252",
-              "message": "Merge pull request #10898 from blackpiglet/fix-schedule-queued-backups"
-            },
-            {
-              "sha": "3d700e607ea0bf6ddab48ff5f8e1be40b81e17d8",
-              "message": "Merge pull request #10923 from daveol/docker-opencontainer-label"
-            },
-            {
-              "sha": "4a3e62ac1000374dbea5de664b95b2771417bb0d",
-              "message": "Merge pull request #10883 from exaqube/adopters-exaqube"
-            },
-            {
-              "sha": "ea4d0f88f37661a4f074d7982d5e1051891dd7df",
-              "message": "bump up CSI snapshot metadata (#10934)"
-            },
-            {
-              "sha": "9c26c08d1795e1c44fa0afc71260b4c9dc90af7d",
-              "message": "site: add a blog post on the CSI snapshot tests on kind (#10780)"
-            },
-            {
-              "sha": "83c63702efa8961361320f53b6c0c8cb3330e289",
-              "message": "fix(kopia): fix block restore write loop slice bounds (#10090)"
-            },
-            {
-              "sha": "b2034756278387cbfdc929c96c70e73569cc3980",
-              "message": "docs: add Oreon IT to ADOPTERS.md (#10944)"
-            },
-            {
-              "sha": "0ed5d04a857e1e4b59015a8e00f9189f97102d30",
-              "message": "Add S3 SSE-C headers to download requests (#10654)"
-            },
-            {
-              "sha": "d69a409981e1063638811e8297e0ac19808f6f26",
-              "message": "Fix restore finalization for restore names longer than 63 characters (#10942)"
-            },
-            {
-              "sha": "750198e5f45b1d7faf8a4731700035ff9d700adc",
-              "message": "merge upstream/main into oadp-dev"
-            },
-            {
-              "sha": "47697a0c6fa7e2e93208ba405f6d5eac60c91eab",
-              "message": "skip subresource in resource discovery (#6688)"
-            },
-            {
-              "sha": "82906f472b21d209615164be50b321032fa4d719",
-              "message": "fix issue 6753"
-            },
-            {
-              "sha": "1519e97a2a787f1b761de95f1c1b64a3d9ec4aa7",
-              "message": "Update restore controller logic for restore deletion (#6761)"
-            },
-            {
-              "sha": "58dc0f258e40af997072d809f9d0036d8a39454e",
-              "message": "Fix #6752: add namespace exclude check."
-            },
-            {
-              "sha": "31c0d8108003ba0b09d94d2d3322e2ee9fde5345",
-              "message": "add csi snapshot data movement doc"
-            },
-            {
-              "sha": "e980712dc1845ba0acec2777e88e020b529a9257",
-              "message": "Modify changelogs for v1.12"
-            },
-            {
-              "sha": "bee715c53f4e47d887a7ac87fc1e8069abe9b02f",
-              "message": "issue 6786:always delete VSC regardless of the deletion policy"
-            },
-            {
-              "sha": "8997f7fc25cda7194785591c65de161fac7b47dc",
-              "message": "issue: move plugin depdending podvolume functions to util pkg"
-            },
-            {
-              "sha": "cfa2f7c66561698380a19357b5d88678b1b64396",
-              "message": "issue 6880: set ParallelUploadAboveSize as MaxInt64"
-            },
-            {
-              "sha": "955e5b13d4531e52b924d21d60c8d502cdd7e859",
-              "message": "changelog"
-            },
-            {
-              "sha": "f9871da63640c2a44044f32982a21ef42485ed0c",
-              "message": "Add support for block volumes (#6680) (#6897)"
-            },
-            {
-              "sha": "9e12dde5a1eda65d096475f4327882026e86696c",
-              "message": "Replace the base image with paketobuildpacks image"
-            },
-            {
-              "sha": "0f3089f25f0abd85ef8dee08c7dd59406d0e49b4",
-              "message": "issue 6734: spread backup pod evenly"
-            },
-            {
-              "sha": "ecbd40ad4d97fbba0cd789ad90c1f02b1d769b1d",
-              "message": "Add doc links for new features to release note"
-            },
-            {
-              "sha": "d82a93993725008cba3e916cd44014f1d8d49795",
-              "message": "fix issue 6647"
-            },
-            {
-              "sha": "51f9552d2cfeb7bb8bdc0fc3efdcc7040c844571",
-              "message": "Perf improvements for existing resource restore"
-            },
-            {
-              "sha": "ca4a76fbb3e5761dae353351050b8c8edc98d723",
-              "message": "issue #6807: Retry failed create when using generateName"
-            },
-            {
-              "sha": "a69cdcb64f6227b0362b45b88b8eb6e65fb8712e",
-              "message": "Import auth provider plugins"
-            },
-            {
-              "sha": "e62b07da8efcd09da56f717e3379bc787e38de19",
-              "message": "Add v1.12.1 changelog"
-            },
-            {
-              "sha": "22ca757a9e075b5e463d4d95910c0a183043e6fe",
-              "message": "Make Windows build skip BlockMode code."
-            },
-            {
-              "sha": "9e2493e9d3dcbe9a8b0b4017f65e37b6394c4419",
-              "message": "udmrepo use region specified in BSL when s3URL is empty"
-            },
-            {
-              "sha": "761b4901222ed10ea14d3a61a68a44bf5fedea29",
-              "message": "Change v1.12.1 changelog"
-            },
-            {
-              "sha": "de2910e2284cdb1658fc11a51630eab0282077d2",
-              "message": "Dockerfile.ubi/travis local files"
-            },
-            {
-              "sha": "e846861e3d761b4ef84e6a9702d50d9387db9237",
-              "message": "Add BZ + Publish automation to repo (#82)"
-            },
-            {
-              "sha": "69039454e381cd13ce537746ac55eea4ec44126f",
-              "message": "remove dependabot config from fork"
-            },
-            {
-              "sha": "0ea5cafc467e6359ea94442755fa8eb7b1ea6fce",
-              "message": "Create Makefile.prow"
-            },
-            {
-              "sha": "c3c932a42904753eeaa21ce2b899d774a543fb83",
-              "message": "set HOME in velero image for kopia, update controller-gen for CI (#280)"
-            },
-            {
-              "sha": "20b2cfd06302b13a9dc7bd60adbe04be8e9bcf4a",
-              "message": "build velero-helper binary for datamover pod"
-            },
-            {
-              "sha": "9b7c200cc166c4c37aef6c302be3050b614f0fa3",
-              "message": "restore: Use warning when Create IsAlreadyExist and Get error"
-            },
-            {
-              "sha": "bf8c755579b3d072865ff7a893ec5f75a36d2ccf",
-              "message": "kopia/repository/config/aws.go: Set session.Options profile from config"
-            },
-            {
-              "sha": "8839dbe4c1253623554ad9127c7aa30049f8312c",
-              "message": "use ubi9-latest to build"
-            },
-            {
-              "sha": "5e61b7d661764ef476b6ceca97bac2ed21912da0",
-              "message": "OADP-4225: add tzdata to Dockerfile.ubi"
-            },
-            {
-              "sha": "81d4b370709901345e1e6a6bfc50b90a617cdfd0",
-              "message": "fix: CI (#316)"
-            },
-            {
-              "sha": "44240a2a82a4d37ded3a147b0a861cc83baa3e12",
-              "message": "fix: ARM images (#332)"
-            },
-            {
-              "sha": "028101e0cc0ca32a162ffd3f8fb7ba6f4e3cfabd",
-              "message": "ubi: BUILDPLATFORM to build stage to enable cross compile. (#336)"
-            },
-            {
-              "sha": "d89a783624500e78ffdcccd82f3eaa21fbe1aa89",
-              "message": "OADP-4640: Downstream only to allow override kopia default algorithms (#334) (#338)"
-            },
-            {
-              "sha": "18a447c266fc2b02761a3f8f045208b5ff09f27f",
-              "message": "Downstream only: Rework of Makefile and incusion of lint"
-            },
-            {
-              "sha": "1b38a1f99f219df753f0cd0d4243961e53bfbc41",
-              "message": "Downstream only - fix lint error in downtream change (#343)"
-            },
-            {
-              "sha": "36ec81297cb59a7684696f21226ae337cb43d704",
-              "message": "run oadp-operator e2e test from the velero repo (#353)"
-            },
-            {
-              "sha": "c37d73cc005cc2fea6f4e1b6095bf0f4906ee46c",
-              "message": "DS Owners"
-            },
-            {
-              "sha": "c375bb18f83a3568ad6dba419bbf53c91fcfd287",
-              "message": "updated controller-gen version"
-            },
-            {
-              "sha": "e0cc0e01dfd226b719c8d695c8fbe3031c568357",
-              "message": "Include velero-restore-helper binary in velero image (#374)"
-            },
-            {
-              "sha": "0a60231d75a772d69d9d7f79a6d91494de8b5a59",
-              "message": "Fix restic checkout in Dockerfile.ubi to get default branch (#436)"
-            },
-            {
-              "sha": "0c71fc9a1b45b75147a86bd19b1a90e6829b626e",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "6e9ffd3b84c5eee9690aa6b5683bcfbd144288c5",
-              "message": "UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-dev)"
-            },
-            {
-              "sha": "ef6764cac56adb082471702959edf4d1979fd6b9",
-              "message": "UPSTREAM: <carry> Use context from test for the kopia algorithms"
-            },
-            {
-              "sha": "2bdbd948d69ffb61266afd7317e6536ff42f3ff3",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "72f03e1370c3c7bc4b44351a9e22c222af19d6f2",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint configuration for v2.x"
-            },
-            {
-              "sha": "1bf5a4361fb5c8d6e27210470e96cbdbbdc5b20e",
-              "message": "add konfluxdockerfile for future"
-            },
-            {
-              "sha": "b80113e5c99863f343b5a10df1af4e00c56fce91",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "fce3ce98ff2453ba0d5c98f3d1205a3c70aa25d3",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint version extraction for go install format"
-            },
-            {
-              "sha": "3481cff137a4ab0d93d56e5f7df916f1129f93a8",
-              "message": "Fail fast when golangci-lint version extraction returns empty"
-            },
-            {
-              "sha": "717e72e93269ac843f96124a81ebe0341a2082e9",
-              "message": "Add joeavaikath to OWNERS"
-            },
-            {
-              "sha": "3217ad7c2856086e82d03e4b04063f89482d5179",
-              "message": "UPSTREAM: <carry>: Fix non-constant format strings flagged by go vet"
-            },
-            {
-              "sha": "469c68f2e0ace066fe2703646a2e9a14b21c4932",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "6f0de4748386fe891a0b945274536414a86423a5",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "8b69de9c16a44ccfb485f2ed219cbe8fce787fdd",
-              "message": "UPSTREAM: <drop>: update restic @ 179f18d3d (branch oadp-dev)"
-            },
-            {
-              "sha": "2233f9bbe3c9f96674e2719efc0d61f584c9466f",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "9317b20c3989f7575f86ca51b43343bfcef8d28d",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "b059d5b84b94416aa1f3338bc740d6e43a2b0b01",
-              "message": "UPSTREAM: <drop>: update restic @ 21e781dec (branch oadp-dev)"
-            },
-            {
-              "sha": "ace44d4ea129cd5b7853582f48239309e73a4a01",
-              "message": "Remove inactive users from OWNERS"
-            },
-            {
-              "sha": "8dbd3dcf51fcc7114acddfabca5e137bdd5eedc7",
-              "message": "refactor: Optimize VSC handle readiness polling for VSS backups"
-            },
-            {
-              "sha": "d5a1d565f5df4df88ab3208b7276ab725dfae268",
-              "message": "feat: Implement early frequent polling for CSI snapshots"
-            },
-            {
-              "sha": "5d22926b3b1ed9d140c8cf785cfa73d0e7632299",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "c78d9fb7fd328689503390cd54d17be227cc3ef3",
-              "message": "UPSTREAM: <carry>: restore DefaultResourceModifierConfigMap field dropped during rebase"
-            },
-            {
-              "sha": "c04dda78a92d84e99deaf9da8c76a3e47dece23c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "bd14d4ce1545068d0e0bce7ed3bd30fe5b19bf25",
-              "message": "UPSTREAM: <carry>: gofmt alignment fix for install package structs"
-            },
-            {
-              "sha": "d6a4b869017019b8245aa6e19c795916816afa8e",
-              "message": "Add PrasadJoshi12 as approver and reviewer"
-            },
-            {
-              "sha": "e007f2067bdae3c3436a4ce77bc95d12992798e3",
-              "message": "Remove bz-pr-action GitHub Actions workflow"
-            },
-            {
-              "sha": "dc5d0352d1971c26afa4b187898da9e6ade541db",
-              "message": "Remove obsolete bz-on-pr-merge workflow"
-            },
-            {
-              "sha": "8730595656b6577420268552ed713c6187ec2b42",
-              "message": "Add AGENTS.md and AI tool configurations for agentic development readiness"
-            },
-            {
-              "sha": "5ab0bf05991c8949850df64415af97007263fcb5",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "93b4b110618db1e0f148ebfb03a30eb237196126",
-              "message": "UPSTREAM: <carry>: keep the OADP kopia env override, upstream owns the defaults"
-            },
-            {
-              "sha": "f4cc3ffc85ba304568cce2993a114b6d56285fd0",
-              "message": "UPSTREAM: <carry>: adapt to velero-io module, pkg/apis revert, and cacert signature"
-            },
-            {
-              "sha": "64ebde1d4a8ec19e73c33e0e6882a3017544f6fe",
-              "message": "UPSTREAM: <drop>: update restic @ a4f8eef61 (branch oadp-dev)"
-            },
-            {
-              "sha": "44d2555c7ef282dd192c33f14bf78b2694677894",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "ae5f22326f18d71875ac5cdaef2b21f47bf4c28c",
-              "message": "Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev"
-            }
-          ]
-        }
-      ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "in_sync": true
         }
       ],
       "cves": {
@@ -5554,19 +4546,31 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ main",
       "checks": {
-        "konflux": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "1.27"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
         },
         "upstream_image": {
           "status": "ok",
           "summary": "6m ago"
         },
         "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
           "status": "na",
           "summary": ""
         },
@@ -5578,28 +4582,16 @@
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "ok",
           "summary": "1/1"
         },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
         "productized": {
           "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "ok",
           "summary": ""
         }
       },
@@ -5700,6 +4692,14 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ main",
       "checks": {
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
         "open_pr": {
           "status": "na",
           "summary": ""
@@ -5712,9 +4712,13 @@
           "status": "ok",
           "summary": "1.27"
         },
-        "ci_config": {
+        "dep_sync": {
           "status": "ok",
-          "summary": ""
+          "summary": "1/1"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "6m ago"
         },
         "art_config": {
           "status": "na",
@@ -5724,28 +4728,16 @@
           "status": "ok",
           "summary": ""
         },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "gomod_drift": {
           "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "6m ago"
-        },
-        "productized": {
-          "status": "na",
           "summary": ""
         }
       },
@@ -5850,21 +4842,25 @@
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": ""
         },
         "ci_config": {
           "status": "fail",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
         "konflux": {
           "status": "ok",
@@ -5874,23 +4870,19 @@
           "status": "ok",
           "summary": "6m ago"
         },
-        "open_pr": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
         },
         "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -8000,22 +6992,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -8032,13 +7008,29 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "fail",
           "summary": "0/1"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
         "gomod_drift": {
           "status": "na",
@@ -9126,11 +8118,23 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -9138,13 +8142,17 @@
           "status": "ok",
           "summary": ""
         },
-        "gomod_drift": {
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
         },
         "upstream_image": {
           "status": "ok",
@@ -9155,22 +8163,6 @@
           "summary": ""
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
-        },
-        "productized": {
           "status": "na",
           "summary": ""
         }
@@ -10273,11 +9265,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "art_config": {
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "6m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -10289,16 +9289,16 @@
           "status": "ok",
           "summary": ""
         },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "rebasebot": {
-          "status": "ok",
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "go_version": {
@@ -10312,14 +9312,6 @@
         "dep_sync": {
           "status": "fail",
           "summary": "0/1"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "6m ago"
         }
       },
       "dep_syncs": [
@@ -11441,33 +10433,17 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
           "status": "ok",
           "summary": ""
         },
         "dep_sync": {
           "status": "warn",
           "summary": "0/6"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
         },
         "upstream_image": {
           "status": "ok",
@@ -11481,13 +10457,29 @@
           "status": "ok",
           "summary": "#81"
         },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.25.0 (tc 1.25.8)"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -14798,13 +13790,9 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "rebasebot": {
-          "status": "ok",
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "konflux": {
           "status": "ok",
@@ -14814,12 +13802,12 @@
           "status": "ok",
           "summary": "6m ago"
         },
-        "ci_config": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "na",
+        "rebasebot": {
+          "status": "ok",
           "summary": ""
         },
         "dep_sync": {
@@ -14842,7 +13830,11 @@
           "status": "ok",
           "summary": "#234"
         },
-        "config": {
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "ci_config": {
           "status": "ok",
           "summary": ""
         }
@@ -17805,25 +16797,17 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
         },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "fail",
           "summary": "0/2"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
         },
         "gomod_drift": {
           "status": "na",
@@ -17837,6 +16821,10 @@
           "status": "ok",
           "summary": "6m ago"
         },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
         "productized": {
           "status": "na",
           "summary": ""
@@ -17845,12 +16833,16 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "ci_config": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         }
       },
