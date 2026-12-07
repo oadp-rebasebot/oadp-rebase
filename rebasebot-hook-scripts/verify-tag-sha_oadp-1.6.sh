@@ -9,7 +9,7 @@ set -o pipefail
 # Generated from versions/oadp-1.6.env — do not edit manually.
 # Run: make generate
 
-EXPECTED_SHA="4ee1e79a7aed367fd9b767b8219ec65bd0c96892"
+EXPECTED_SHA="54e8218e0bef9cc8795e848689a4c6468b8264a0"
 UPSTREAM_REPO="https://github.com/velero-io/velero"
 TAG="$REBASEBOT_SOURCE"
 
