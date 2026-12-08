@@ -7,11 +7,11 @@
       "skip": false,
       "upstream": "project-velero/kopia @ $UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
       "checks": {
-        "dep_sync": {
-          "status": "ok",
+        "gomod_drift": {
+          "status": "na",
           "summary": ""
         },
-        "gomod_drift": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
@@ -23,25 +23,9 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.25.8"
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": "dynamic"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
         },
         "upstream_image": {
           "status": "na",
@@ -53,6 +37,22 @@
         },
         "open_pr": {
           "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": "dynamic"
+        },
+        "dep_sync": {
+          "status": "ok",
           "summary": ""
         }
       },
@@ -171,23 +171,11 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "config": {
+        "dep_sync": {
           "status": "skip",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "skip",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_sync": {
+        "konflux": {
           "status": "skip",
           "summary": ""
         },
@@ -195,15 +183,15 @@
           "status": "skip",
           "summary": ""
         },
-        "dep_sync": {
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         },
         "gomod_drift": {
-          "status": "skip",
-          "summary": ""
-        },
-        "konflux": {
           "status": "skip",
           "summary": ""
         },
@@ -216,6 +204,18 @@
           "summary": ""
         },
         "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "skip",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "skip",
           "summary": ""
         }
@@ -321,19 +321,23 @@
       "skip": false,
       "upstream": "filebrowser/filebrowser @ master",
       "checks": {
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
         "gomod_drift": {
           "status": "fail",
           "summary": "4"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
+        "konflux": {
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -341,7 +345,19 @@
           "status": "ok",
           "summary": "1.25.0"
         },
-        "konflux": {
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -352,29 +368,13 @@
         "open_pr": {
           "status": "na",
           "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
         }
       },
       "gomod_drifts": [
         {
-          "module": "github.com/asticode/go-astisub",
-          "downstream": "v0.41.0",
-          "upstream": "v0.42.0"
+          "module": "golang.org/x/crypto",
+          "downstream": "v0.53.0",
+          "upstream": "v0.54.0"
         },
         {
           "module": "golang.org/x/text",
@@ -382,14 +382,14 @@
           "upstream": "v0.40.0"
         },
         {
-          "module": "golang.org/x/crypto",
-          "downstream": "v0.53.0",
-          "upstream": "v0.54.0"
-        },
-        {
           "module": "golang.org/x/image",
           "downstream": "v0.43.0",
           "upstream": "v0.44.0"
+        },
+        {
+          "module": "github.com/asticode/go-astisub",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
         }
       ],
       "issues": [
@@ -468,15 +468,11 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "na",
           "summary": ""
         },
@@ -488,11 +484,11 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "upstream_image": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -500,20 +496,24 @@
           "status": "ok",
           "summary": ""
         },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
         "dep_sync": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "na",
-          "summary": ""
-        },
         "art_config": {
           "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
           "summary": ""
         }
       },
@@ -527,18 +527,6 @@
       "skip": false,
       "upstream": "migtools/kopia @ oadp-dev",
       "checks": {
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
@@ -551,19 +539,7 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
@@ -572,6 +548,30 @@
           "summary": "rhel_9_golang_1.26"
         },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -607,13 +607,13 @@
       "skip": false,
       "upstream": "velero-io/velero @ main",
       "checks": {
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.27"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
         },
         "upstream_sync": {
           "status": "fail",
@@ -631,28 +631,28 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.27"
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "1m ago"
         },
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "productized": {
           "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
           "summary": ""
         }
       },
@@ -690,6 +690,22 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ main",
       "checks": {
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -698,17 +714,13 @@
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.27"
         },
         "upstream_sync": {
           "status": "fail",
           "summary": "diverged"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
         },
         "gomod_drift": {
           "status": "ok",
@@ -716,25 +728,13 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "1m ago"
         },
         "productized": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -765,18 +765,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "ok",
           "summary": "1/1"
@@ -785,11 +773,27 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
         "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "upstream_image": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -805,11 +809,7 @@
           "status": "ok",
           "summary": "1.27"
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "upstream_image": {
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         }
@@ -834,19 +834,7 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
-        "go_version": {
+        "ci_config": {
           "status": "skip",
           "summary": ""
         },
@@ -854,11 +842,31 @@
           "status": "skip",
           "summary": ""
         },
+        "konflux": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "skip",
+          "summary": ""
+        },
         "gomod_drift": {
           "status": "skip",
           "summary": ""
         },
-        "konflux": {
+        "upstream_image": {
           "status": "skip",
           "summary": ""
         },
@@ -870,15 +878,7 @@
           "status": "skip",
           "summary": ""
         },
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_sync": {
+        "rebasebot": {
           "status": "skip",
           "summary": ""
         }
@@ -1131,30 +1131,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
           "status": "na",
           "summary": ""
@@ -1167,15 +1143,39 @@
           "status": "ok",
           "summary": ""
         },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
-        "productized": {
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -3073,15 +3073,39 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ main",
       "checks": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "ok",
           "summary": ""
         },
@@ -3089,36 +3113,12 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
         },
-        "art_config": {
+        "productized": {
           "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
           "summary": ""
         }
       },
@@ -3142,43 +3142,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
           "status": "na",
           "summary": ""
         },
         "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "ok",
           "summary": ""
         },
@@ -3189,6 +3165,30 @@
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -3211,13 +3211,13 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ main",
       "checks": {
-        "upstream_sync": {
-          "status": "ok",
+        "open_pr": {
+          "status": "na",
           "summary": ""
         },
-        "dep_sync": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
         },
         "go_version": {
           "status": "ok",
@@ -3227,6 +3227,26 @@
           "status": "ok",
           "summary": ""
         },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
@@ -3235,28 +3255,8 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
           "summary": ""
         }
       },
@@ -3280,31 +3280,19 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ main",
       "checks": {
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "1m ago"
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
+        "productized": {
           "status": "na",
           "summary": ""
         },
         "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
@@ -3316,17 +3304,29 @@
           "status": "ok",
           "summary": ""
         },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
         }
       },
       "dep_syncs": [
@@ -3349,15 +3349,31 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "productized": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "ci_config": {
+          "status": "fail",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -3369,31 +3385,15 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
         },
-        "ci_config": {
-          "status": "fail",
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         }
@@ -3404,29 +3404,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "110aad0fbb45",
-          "head": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
+          "head": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "63b25d8c364d177374b4f4074ff2d4b037f6cec5",
-              "message": "Add uploader-type argument to Velero deployment configuration when configuration.args is used."
-            },
-            {
-              "sha": "d17bb5840e0ac99b341d9768997f6c16ad39c50d",
-              "message": "add some basic doc re: kopia incremental backup sizes"
-            },
-            {
-              "sha": "6daf24d003f0a798edc53d837a79ff7d94bc0a51",
-              "message": "need an install path for latest openshift-virt in upstream"
-            },
-            {
-              "sha": "9e90ed35b8fa2e84ad12fb7d36f494332f50e227",
-              "message": "install the upstream nightly for kubevirt and hco"
-            },
-            {
-              "sha": "d2091b8d27e6b975144e8ec2bed69b3252d3ae3e",
-              "message": "OADP-7943: Fix DPA annotation changes not triggering reconciliation"
-            },
             {
               "sha": "98be8e3d7585446f6a125e58f9ae7f895abf1508",
               "message": "OADP-7541: fix non-deterministic matchExpressions ordering causing node-agent restarts"
@@ -4406,6 +4386,26 @@
             {
               "sha": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
               "message": "Merge pull request #2508 from kaovilai/sync-nac-crds-397"
+            },
+            {
+              "sha": "6b73422c6e64a4b752e67e4b1c1187808fff0202",
+              "message": "OADP-9072: honor cluster TLS security profile on operator TLS servers"
+            },
+            {
+              "sha": "eb281cb9f833fafdb8fa4ddcc9eec7a331c636b4",
+              "message": "OADP-9072: serve metrics with service-serving cert; set tls-profiles OLM claim to false"
+            },
+            {
+              "sha": "466b44051e2d4d23fdaa888b881102823f05eecf",
+              "message": "OADP-9072 New changes after second round of review"
+            },
+            {
+              "sha": "3d444a9d60fbd20e1fffd818e69cf0a23ac9c06c",
+              "message": "OADP-9072 revert local deploy-olm image to quay.io/konveyor/oadp-operator:latest"
+            },
+            {
+              "sha": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
+              "message": "Merge pull request #2558 from SharoonAustin06/oadp-9072-tls-profile"
             }
           ]
         },
@@ -5503,39 +5503,11 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "rebasebot": {
+        "config": {
           "status": "ok",
           "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -5547,9 +5519,37 @@
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -6629,17 +6629,17 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "ci_config": {
           "status": "ok",
@@ -6653,27 +6653,27 @@
           "status": "fail",
           "summary": "0/1"
         },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
+        "productized": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         }
@@ -7776,12 +7776,24 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
@@ -7800,28 +7812,16 @@
           "status": "na",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
-        },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
+        "config": {
+          "status": "ok",
           "summary": ""
         }
       },
@@ -8948,12 +8948,12 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "go_version": {
           "status": "ok",
-          "summary": "#81"
+          "summary": "1.25.0 (tc 1.25.8)"
         },
-        "ci_config": {
-          "status": "ok",
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         },
         "gomod_drift": {
@@ -8968,6 +8968,10 @@
           "status": "na",
           "summary": ""
         },
+        "open_pr": {
+          "status": "ok",
+          "summary": "#81"
+        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -8976,12 +8980,8 @@
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "ci_config": {
           "status": "ok",
-          "summary": "1.25.0 (tc 1.25.8)"
-        },
-        "upstream_sync": {
-          "status": "na",
           "summary": ""
         },
         "dep_sync": {
@@ -8990,7 +8990,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "1m ago"
         }
       },
       "dep_syncs": [
@@ -9173,29 +9173,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "d68148204751",
-          "head": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
+          "head": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "0992b554e93cd814b1f9ebce33311b48f28ebbe7",
-              "message": "fix: correct comment on why MergeFrom patch avoids status conflicts"
-            },
-            {
-              "sha": "65aba4d162a554691d99db1c84ff8b3a14830a97",
-              "message": "Merge pull request #2352 from kaovilai/wt/oadp-dev-20260804"
-            },
-            {
-              "sha": "0aa7038e0fd965f206c0358050a298b04982ab51",
-              "message": "feat: use velero SA and add bound-sa-token volume for KDM controller"
-            },
-            {
-              "sha": "1c4c34228f6feaeeb4405bce18287027b59a85b5",
-              "message": "Merge pull request #2353 from kaovilai/issue-2236-dpa-reconcile-race"
-            },
-            {
-              "sha": "5b6f637055393fc2e555bcc3fcbb88d3701da57a",
-              "message": "Merge pull request #2349 from shubham-pampattiwar/feat/kdm-sts-bound-sa-token"
-            },
             {
               "sha": "6791056cd1257ed027dd9ebfa7d22504ef865c80",
               "message": "Add multi-PVC VM e2e scaffolding for kubevirt-datamover"
@@ -10175,6 +10155,26 @@
             {
               "sha": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
               "message": "Merge pull request #2508 from kaovilai/sync-nac-crds-397"
+            },
+            {
+              "sha": "6b73422c6e64a4b752e67e4b1c1187808fff0202",
+              "message": "OADP-9072: honor cluster TLS security profile on operator TLS servers"
+            },
+            {
+              "sha": "eb281cb9f833fafdb8fa4ddcc9eec7a331c636b4",
+              "message": "OADP-9072: serve metrics with service-serving cert; set tls-profiles OLM claim to false"
+            },
+            {
+              "sha": "466b44051e2d4d23fdaa888b881102823f05eecf",
+              "message": "OADP-9072 New changes after second round of review"
+            },
+            {
+              "sha": "3d444a9d60fbd20e1fffd818e69cf0a23ac9c06c",
+              "message": "OADP-9072 revert local deploy-olm image to quay.io/konveyor/oadp-operator:latest"
+            },
+            {
+              "sha": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
+              "message": "Merge pull request #2558 from SharoonAustin06/oadp-9072-tls-profile"
             }
           ]
         },
@@ -12301,6 +12301,22 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "open_pr": {
+          "status": "ok",
+          "summary": "#234"
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
@@ -12313,31 +12329,7 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#234"
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
@@ -12345,8 +12337,16 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "ok",
+          "summary": "1m ago"
+        },
+        "art_config": {
+          "status": "na",
           "summary": ""
         }
       },
@@ -12398,29 +12398,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "110aad0fbb45",
-          "head": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
+          "head": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "63b25d8c364d177374b4f4074ff2d4b037f6cec5",
-              "message": "Add uploader-type argument to Velero deployment configuration when configuration.args is used."
-            },
-            {
-              "sha": "d17bb5840e0ac99b341d9768997f6c16ad39c50d",
-              "message": "add some basic doc re: kopia incremental backup sizes"
-            },
-            {
-              "sha": "6daf24d003f0a798edc53d837a79ff7d94bc0a51",
-              "message": "need an install path for latest openshift-virt in upstream"
-            },
-            {
-              "sha": "9e90ed35b8fa2e84ad12fb7d36f494332f50e227",
-              "message": "install the upstream nightly for kubevirt and hco"
-            },
-            {
-              "sha": "d2091b8d27e6b975144e8ec2bed69b3252d3ae3e",
-              "message": "OADP-7943: Fix DPA annotation changes not triggering reconciliation"
-            },
             {
               "sha": "98be8e3d7585446f6a125e58f9ae7f895abf1508",
               "message": "OADP-7541: fix non-deterministic matchExpressions ordering causing node-agent restarts"
@@ -13400,6 +13380,26 @@
             {
               "sha": "3e9ae7cfd2c66a8385cf2fee4a47e6ee17339ee8",
               "message": "Merge pull request #2508 from kaovilai/sync-nac-crds-397"
+            },
+            {
+              "sha": "6b73422c6e64a4b752e67e4b1c1187808fff0202",
+              "message": "OADP-9072: honor cluster TLS security profile on operator TLS servers"
+            },
+            {
+              "sha": "eb281cb9f833fafdb8fa4ddcc9eec7a331c636b4",
+              "message": "OADP-9072: serve metrics with service-serving cert; set tls-profiles OLM claim to false"
+            },
+            {
+              "sha": "466b44051e2d4d23fdaa888b881102823f05eecf",
+              "message": "OADP-9072 New changes after second round of review"
+            },
+            {
+              "sha": "3d444a9d60fbd20e1fffd818e69cf0a23ac9c06c",
+              "message": "OADP-9072 revert local deploy-olm image to quay.io/konveyor/oadp-operator:latest"
+            },
+            {
+              "sha": "98c53f354b271ba87a452b9adbf62eb7d8ddbe9c",
+              "message": "Merge pull request #2558 from SharoonAustin06/oadp-9072-tls-profile"
             }
           ]
         },
@@ -15308,6 +15308,14 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
         "dep_sync": {
           "status": "fail",
           "summary": "0/2"
@@ -15320,9 +15328,9 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "16m ago"
+        "art_config": {
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "na",
@@ -15332,29 +15340,21 @@
           "status": "na",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "1m ago"
         }
       },
       "dep_syncs": [
@@ -15363,7 +15363,7 @@
           "org": "migtools",
           "repo": "kubevirt-datamover-controller",
           "have": "4f588ce7dc71",
-          "head": "bf2bddb06943ec7491c474cb5ba5d308bc0b1d55",
+          "head": "c67db976ce185c5a1257b606d927342954f00bbc",
           "in_sync": false,
           "commits": [
             {
@@ -15429,6 +15429,18 @@
             {
               "sha": "bf2bddb06943ec7491c474cb5ba5d308bc0b1d55",
               "message": "Merge pull request #251 from redhat-chai-bot/migrate-golang-builder-to-registry-redhat-io"
+            },
+            {
+              "sha": "d8f4b8d34ddf8a53b3b3f4933ecd83bb4c6e32ac",
+              "message": "OADP-9072 enforce cluster TLS security profile from operator-supplied flags for datamover"
+            },
+            {
+              "sha": "3afe1a297c169b27f04b9f60a3959bb9c2f8a0cf",
+              "message": "OADP-9072 New changes after second round of review"
+            },
+            {
+              "sha": "c67db976ce185c5a1257b606d927342954f00bbc",
+              "message": "Merge pull request #265 from SharoonAustin06/OADP-9072-kubevirt-tls-changes"
             }
           ]
         },
