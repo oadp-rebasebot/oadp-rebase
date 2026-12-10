@@ -7,18 +7,6 @@
       "skip": false,
       "upstream": "project-velero/kopia @ v0.19.0-velero.1",
       "checks": {
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
@@ -31,11 +19,7 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
@@ -47,12 +31,28 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
-        "art_config": {
-          "status": "na",
+        "dep_sync": {
+          "status": "ok",
           "summary": ""
         }
       },
@@ -66,6 +66,18 @@
       "skip": true,
       "upstream": "",
       "checks": {
+        "productized": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
         "go_version": {
           "status": "skip",
           "summary": ""
@@ -82,19 +94,7 @@
           "status": "skip",
           "summary": ""
         },
-        "konflux": {
-          "status": "skip",
-          "summary": ""
-        },
         "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "skip",
-          "summary": ""
-        },
-        "dep_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -102,15 +102,15 @@
           "status": "skip",
           "summary": ""
         },
-        "productized": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "skip",
-          "summary": ""
-        },
         "config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "skip",
+          "summary": ""
+        },
+        "konflux": {
           "status": "skip",
           "summary": ""
         }
@@ -125,17 +125,29 @@
       "skip": false,
       "upstream": "velero-io/velero @ v1.16.2",
       "checks": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "ci_config": {
           "status": "ok",
-          "summary": "1.26.0"
+          "summary": ""
         },
-        "konflux": {
+        "gomod_drift": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "9m ago"
         },
         "art_config": {
           "status": "ok",
@@ -145,13 +157,9 @@
           "status": "ok",
           "summary": "1/1"
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
         "upstream_sync": {
           "status": "ok",
@@ -161,17 +169,9 @@
           "status": "ok",
           "summary": "2/2"
         },
-        "gomod_drift": {
+        "konflux": {
           "status": "ok",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "10m ago"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
+          "summary": "rhel_9_golang_1.25"
         }
       },
       "dep_syncs": [
@@ -202,15 +202,19 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ release-v0.8",
       "checks": {
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.24"
+        },
         "productized": {
           "status": "ok",
           "summary": "1/1"
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
@@ -219,18 +223,22 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.24"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "11m ago"
+          "summary": "9m ago"
         },
-        "rebasebot": {
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -241,14 +249,6 @@
         "upstream_sync": {
           "status": "ok",
           "summary": ""
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -257,8 +257,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -271,14 +287,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "10m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
         "open_pr": {
           "status": "na",
           "summary": ""
@@ -291,33 +299,41 @@
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "ci_config": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.24"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "9m ago"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         }
       },
       "dep_syncs": [
@@ -326,8 +342,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -340,34 +372,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "10m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "ci_config": {
           "status": "ok",
           "summary": ""
@@ -377,16 +381,44 @@
           "summary": ""
         },
         "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "upstream_image": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "9m ago"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
         },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "open_pr": {
-          "status": "na",
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "config": {
+          "status": "ok",
           "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
         }
       },
       "dep_syncs": [
@@ -395,8 +427,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -421,6 +469,10 @@
           "status": "ok",
           "summary": ""
         },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
         "ci_config": {
           "status": "ok",
           "summary": ""
@@ -437,17 +489,13 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "11m ago"
+          "summary": "9m ago"
         },
         "art_config": {
           "status": "ok",
@@ -464,8 +512,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -478,19 +542,11 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "rebasebot": {
+        "ci_config": {
           "status": "ok",
           "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
@@ -498,33 +554,41 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "10m ago"
-        },
         "art_config": {
           "status": "ok",
           "summary": "konflux.Dockerfile"
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "ci_config": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
         "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "9m ago"
         },
         "productized": {
           "status": "ok",
           "summary": "1/1"
         },
-        "config": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
           "status": "ok",
           "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
         }
       },
       "dep_syncs": [
@@ -533,8 +597,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -547,35 +627,11 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.12.2",
       "checks": {
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
         "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -583,17 +639,41 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "10m ago"
+          "summary": "9m ago"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         }
       },
       "dep_syncs": [
@@ -602,8 +682,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -616,30 +712,6 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ v1.12.2",
       "checks": {
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -653,8 +725,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "konflux": {
           "status": "ok",
@@ -662,7 +734,31 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "10m ago"
+          "summary": "9m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -671,8 +767,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -685,24 +797,16 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
         "open_pr": {
           "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
           "summary": ""
         },
         "go_version": {
@@ -713,25 +817,33 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+        "dep_sync": {
+          "status": "fail",
+          "summary": "1/2"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "10m ago"
+          "summary": "9m ago"
         },
         "art_config": {
           "status": "ok",
           "summary": "konflux.Dockerfile"
         },
-        "productized": {
+        "config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -748,8 +860,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -762,27 +890,31 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "9m ago"
         },
         "productized": {
           "status": "ok",
           "summary": "1/1"
         },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
         "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
@@ -790,25 +922,21 @@
           "status": "ok",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
-        },
-        "gomod_drift": {
+        "upstream_sync": {
           "status": "na",
           "summary": ""
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "1/2"
         },
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
         },
-        "upstream_image": {
+        "art_config": {
           "status": "ok",
-          "summary": "10m ago"
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -825,8 +953,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": {
@@ -864,6 +1008,10 @@
           "status": "ok",
           "summary": ""
         },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
@@ -872,9 +1020,13 @@
           "status": "ok",
           "summary": ""
         },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
         "dep_sync": {
-          "status": "ok",
-          "summary": "6/6"
+          "status": "fail",
+          "summary": "4/6"
         },
         "gomod_drift": {
           "status": "na",
@@ -884,6 +1036,14 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "9m ago"
+        },
         "art_config": {
           "status": "ok",
           "summary": "konflux.Dockerfile"
@@ -891,22 +1051,6 @@
         "productized": {
           "status": "ok",
           "summary": "1/1"
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "10m ago"
         }
       },
       "dep_syncs": [
@@ -931,8 +1075,18 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
         },
         {
           "module": "https://github.com/migtools/kopia",
@@ -947,8 +1101,18 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
         },
         {
           "module": "https://github.com/openshift/restic.git",
@@ -957,6 +1121,12 @@
           "have": "be96c6f6e608",
           "head": "be96c6f6e6084412b2d25014532c6649d9b39f1a",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "2 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -969,18 +1139,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "config": {
           "status": "ok",
           "summary": ""
@@ -989,13 +1147,29 @@
           "status": "ok",
           "summary": ""
         },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
         "dep_sync": {
+          "status": "fail",
+          "summary": "3/4"
+        },
+        "art_config": {
           "status": "ok",
-          "summary": "4/4"
+          "summary": "konflux.Dockerfile"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
         },
         "konflux": {
           "status": "ok",
@@ -1003,17 +1177,13 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "10m ago"
+          "summary": "9m ago"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "upstream_sync": {
           "status": "na",
           "summary": ""
         }
@@ -1040,8 +1210,18 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "552ff5870b31bb5e468a6ff06da3be2ad499f1a1",
-          "in_sync": true
+          "head": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b8c8bd1cd6987fda063fb5324c6a6558a815c0e9",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "690a2d69aed62856b26bd0cc9ad721c7a1d6354b",
+              "message": "Merge pull request #611 from weshayutin/reinstall"
+            }
+          ]
         },
         {
           "module": "github.com/migtools/kopia",
@@ -1050,6 +1230,12 @@
           "have": "d5ed1a45a415",
           "head": "d5ed1a45a415982383f29c0ce289187ff4f63430",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
