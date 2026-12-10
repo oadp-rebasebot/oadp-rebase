@@ -89,9 +89,10 @@ jq -n \
 '
 def branch_order:
     if . == "oadp-dev" then 0
-    elif . == "oadp-1.6" then 1
-    elif . == "oadp-1.5" then 2
-    else 3 end;
+    elif . == "oadp-1.7" then 1
+    elif . == "oadp-1.6" then 2
+    elif . == "oadp-1.5" then 3
+    else 4 end;
 
 ($results | group_by(.branch) | sort_by(.[0].branch | branch_order)) as $groups |
 

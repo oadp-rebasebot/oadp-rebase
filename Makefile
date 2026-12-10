@@ -30,7 +30,7 @@ config-load:
 	@echo "=== Config load — source every config for every branch via run-oadp-rebase.sh -t ==="
 	@fail_file=/tmp/oadp-config-load-$$$$; rm -f "$$fail_file"; \
 	repo_data=$$(yq -r '.repos[] | [.repo, .config_prefix, (.main_only // false), (.dev_branch // "_NONE_"), (.min_branch // "_NONE_"), (.max_branch // "_NONE_")] | join("\t")' repos.yaml); \
-	for branch in oadp-1.3 oadp-1.4 oadp-1.5 oadp-1.6 oadp-dev; do \
+	for branch in oadp-1.3 oadp-1.4 oadp-1.5 oadp-1.6 oadp-1.7 oadp-dev; do \
 		echo "$$repo_data" | while IFS='	' read -r repo prefix main_only dev_br min_br max_br; do \
 			[ -z "$$repo" ] && continue; \
 			effective_branch="$$branch"; \
@@ -121,7 +121,7 @@ verify-resolve-config:
 	@echo "=== resolve-config — every target resolves to the correct config name ==="
 	@fail_file=/tmp/oadp-resolve-config-$$$$; rm -f "$$fail_file"; \
 	repo_data=$$(yq -r '.repos[] | [.repo, .config_prefix, (.main_only // false), (.dev_branch // "_NONE_"), (.min_branch // "_NONE_"), (.max_branch // "_NONE_")] | join("\t")' repos.yaml); \
-	for branch in oadp-1.3 oadp-1.4 oadp-1.5 oadp-1.6 oadp-dev; do \
+	for branch in oadp-1.3 oadp-1.4 oadp-1.5 oadp-1.6 oadp-1.7 oadp-dev; do \
 		echo "$$repo_data" | while IFS='	' read -r repo prefix main_only dev_br min_br max_br; do \
 			[ -z "$$repo" ] && continue; \
 			effective_branch="$$branch"; \
