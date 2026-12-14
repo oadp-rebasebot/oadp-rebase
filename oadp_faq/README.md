@@ -3,7 +3,7 @@
 Common questions and answers collected from recurring OADP support discussions.
 
 <!-- BEGIN AUTO-MAINTAINED: forum-oadp -->
-Last content update: 2026-12-07
+Last content update: 2026-12-14
 
 ## Installation and configuration
 
@@ -352,6 +352,12 @@ When a restored virtual machine runs alongside the original, regenerate its mach
 ### Why does backing up a Windows VM finish as PartiallyFailed?
 
 A Windows virtual machine backup can end PartiallyFailed when the guest agent does not complete the freeze or thaw step in time. Re-run the backup, and if it keeps failing, back the virtual machine up with the freeze hooks skipped. See [OADP backup of Windows VMs ends with PartiallyFailed status](https://access.redhat.com/solutions/7101204).
+
+### Why does backing up one VM also include PVCs from another VM that shares an RWX volume?
+
+This is expected Velero behavior. When a PVC is included in a backup, Velero also includes every pod that mounts it. If the additional pod is a virtual machine, all of that VM's PVCs are backed up as well. This chain of inclusions can increase the backup item count when virtual machines share ReadWriteMany (RWX) volumes such as shared ISO or guest-tools disks.
+
+To prevent the shared volume from pulling in additional VMs, exclude that PVC by name in the backup specification or use a resource policy to skip it.
 
 ### Why is Ceph capacity higher than expected after restoring VMs?
 
