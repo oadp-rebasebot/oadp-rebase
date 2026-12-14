@@ -7,7 +7,15 @@
       "skip": false,
       "upstream": "project-velero/kopia @ v0.19.0-velero.1",
       "checks": {
-        "gomod_drift": {
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
@@ -23,10 +31,6 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "open_pr": {
           "status": "ok",
           "summary": "#73"
@@ -35,24 +39,20 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
         "dep_sync": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "gomod_drift": {
           "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "na",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "ok",
+        "productized": {
+          "status": "na",
           "summary": ""
         }
       },
@@ -80,11 +80,7 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "gomod_drift": {
+        "dep_sync": {
           "status": "skip",
           "summary": ""
         },
@@ -108,7 +104,11 @@
           "status": "skip",
           "summary": ""
         },
-        "dep_sync": {
+        "ci_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "gomod_drift": {
           "status": "skip",
           "summary": ""
         },
@@ -124,7 +124,7 @@
           "status": "skip",
           "summary": ""
         },
-        "ci_config": {
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         }
@@ -143,9 +143,29 @@
           "status": "ok",
           "summary": ""
         },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "1/2"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
+        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
         },
         "art_config": {
           "status": "ok",
@@ -156,27 +176,7 @@
           "summary": "1/1"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#617"
-        },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "1/2"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "config": {
-          "status": "ok",
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
@@ -246,8 +246,8 @@
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ release-v0.8",
       "checks": {
-        "open_pr": {
-          "status": "na",
+        "config": {
+          "status": "ok",
           "summary": ""
         },
         "rebasebot": {
@@ -262,33 +262,33 @@
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
         },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "config": {
-          "status": "ok",
+        "open_pr": {
+          "status": "na",
           "summary": ""
         },
-        "dep_sync": {
+        "upstream_sync": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
         },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
         },
         "productized": {
           "status": "ok",
@@ -301,8 +301,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -315,17 +331,17 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
         "open_pr": {
           "status": "na",
           "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "ci_config": {
           "status": "ok",
@@ -336,32 +352,32 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "0/1"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "konflux": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": "rhel_9_golang_1.26"
         },
-        "productized": {
+        "config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
         }
       },
       "dep_syncs": [
@@ -370,8 +386,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -384,53 +416,53 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
         "productized": {
           "status": "ok",
           "summary": "1/1"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "open_pr": {
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "upstream_image": {
           "status": "ok",
+          "summary": "22m ago"
+        },
+        "open_pr": {
+          "status": "na",
           "summary": ""
         },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
         },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_sync": {
           "status": "na",
           "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.26"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
         }
       },
       "dep_syncs": [
@@ -439,8 +471,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -457,31 +505,35 @@
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
         },
-        "upstream_sync": {
+        "ci_config": {
           "status": "ok",
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "22m ago"
         },
-        "open_pr": {
-          "status": "na",
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "rebasebot": {
+          "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
         },
@@ -493,13 +545,9 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
+        "open_pr": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -508,8 +556,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -522,23 +586,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.26"
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "22m ago"
         },
-        "rebasebot": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "ci_config": {
           "status": "ok",
           "summary": ""
         },
@@ -547,8 +607,12 @@
           "summary": ""
         },
         "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
+        "konflux": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "rhel_9_golang_1.26"
         },
         "art_config": {
           "status": "ok",
@@ -562,13 +626,13 @@
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -577,8 +641,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -591,26 +671,6 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.12.2",
       "checks": {
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "open_pr": {
           "status": "na",
           "summary": ""
@@ -631,6 +691,10 @@
           "status": "ok",
           "summary": ""
         },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
+        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
@@ -638,6 +702,22 @@
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         }
       },
       "dep_syncs": [
@@ -646,8 +726,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -660,13 +756,25 @@
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ v1.12.2",
       "checks": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
+        "upstream_sync": {
           "status": "ok",
           "summary": ""
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/1"
         },
         "konflux": {
           "status": "ok",
@@ -674,39 +782,27 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "22m ago"
         },
-        "productized": {
+        "art_config": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "konflux.Dockerfile"
         },
-        "open_pr": {
-          "status": "na",
+        "rebasebot": {
+          "status": "ok",
           "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
-        "art_config": {
+        "productized": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": "1/1"
         }
       },
       "dep_syncs": [
@@ -715,8 +811,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "a552444dc44a",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
-          "in_sync": true
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "cves": null,
@@ -737,26 +849,6 @@
           "status": "na",
           "summary": ""
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "rhel_9_golang_1.25"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#402"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "fail",
           "summary": "0/2"
@@ -765,17 +857,37 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
+        "art_config": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "konflux.Dockerfile"
         },
         "productized": {
           "status": "ok",
           "summary": "1/1"
         },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "rhel_9_golang_1.25"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
+        },
+        "open_pr": {
+          "status": "ok",
+          "summary": "#402"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -814,7 +926,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
           "in_sync": false,
           "commits": [
             {
@@ -832,6 +944,14 @@
             {
               "sha": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
               "message": "Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix"
+            },
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
             }
           ]
         }
@@ -866,42 +986,6 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "ok",
-          "summary": "#516"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "productized": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
@@ -913,6 +997,42 @@
         "ci_config": {
           "status": "ok",
           "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
+        "open_pr": {
+          "status": "ok",
+          "summary": "#515"
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         }
       },
       "dep_syncs": [
@@ -951,7 +1071,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
           "in_sync": false,
           "commits": [
             {
@@ -969,6 +1089,14 @@
             {
               "sha": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
               "message": "Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix"
+            },
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
             }
           ]
         }
@@ -981,9 +1109,9 @@
       ],
       "cves": {
         "critical": 0,
-        "high": 4,
-        "fixable": 2,
-        "scanned_at": "2026-12-14T10:18:21Z",
+        "high": 2,
+        "fixable": 0,
+        "scanned_at": "2026-12-14T13:23:41Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -998,20 +1126,6 @@
             "package": "github.com/docker/docker",
             "installed_version": "v27.1.1+incompatible",
             "fixed_version": ""
-          },
-          {
-            "id": "CVE-2026-85280",
-            "severity": "HIGH",
-            "package": "github.com/go-openapi/swag/yamlutils",
-            "installed_version": "v0.26.0",
-            "fixed_version": "0.27.1"
-          },
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.7",
-            "fixed_version": "1.20.2"
           }
         ]
       },
@@ -1028,13 +1142,29 @@
           "status": "na",
           "summary": ""
         },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "22m ago"
+        },
+        "art_config": {
+          "status": "ok",
+          "summary": "konflux.Dockerfile"
+        },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.26.0"
         },
         "ci_config": {
           "status": "ok",
@@ -1047,22 +1177,6 @@
         "dep_sync": {
           "status": "fail",
           "summary": "2/6"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
-        },
-        "art_config": {
-          "status": "ok",
-          "summary": "konflux.Dockerfile"
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "gomod_drift": {
-          "status": "na",
-          "summary": ""
         },
         "konflux": {
           "status": "ok",
@@ -1117,7 +1231,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
           "in_sync": false,
           "commits": [
             {
@@ -1135,23 +1249,23 @@
             {
               "sha": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
               "message": "Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix"
+            },
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
             }
           ]
-        },
-        {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "d5ed1a45a415",
-          "head": "d5ed1a45a415982383f29c0ce289187ff4f63430",
-          "in_sync": true
         },
         {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
           "in_sync": false,
           "commits": [
             {
@@ -1169,6 +1283,14 @@
             {
               "sha": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
               "message": "Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix"
+            },
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
             }
           ]
         },
@@ -1189,6 +1311,14 @@
               "message": "Merge pull request #85 from oadp-rebasebot/cve-fix/restic/oadp-1.5/20261214-1"
             }
           ]
+        },
+        {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "d5ed1a45a415",
+          "head": "d5ed1a45a415982383f29c0ce289187ff4f63430",
+          "in_sync": true
         }
       ],
       "issues": [
@@ -1221,20 +1351,20 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
+        "art_config": {
           "status": "ok",
-          "summary": ""
+          "summary": "konflux.Dockerfile"
+        },
+        "productized": {
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
         },
-        "ci_config": {
-          "status": "ok",
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         },
         "dep_sync": {
@@ -1245,29 +1375,29 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "9m ago"
+        "open_pr": {
+          "status": "na",
+          "summary": ""
         },
-        "art_config": {
+        "config": {
           "status": "ok",
-          "summary": "konflux.Dockerfile"
+          "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "na",
+        "ci_config": {
+          "status": "ok",
           "summary": ""
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "1/1"
+          "summary": "22m ago"
         }
       },
       "dep_syncs": [
@@ -1314,7 +1444,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "552ff5870b31",
-          "head": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
+          "head": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
           "in_sync": false,
           "commits": [
             {
@@ -1332,6 +1462,14 @@
             {
               "sha": "a552444dc44a1a6c1b567cd3cc742fcb8e6e0010",
               "message": "Merge pull request #616 from redhat-chai-bot/velero-oadp-1.5-tzdata-rpm-e-fix"
+            },
+            {
+              "sha": "a0252a4f08c6d5bbfc1de5493e6902fb4d688253",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "3ebc7cc1787a77d86564749d4e711223496aa2fc",
+              "message": "Merge pull request #617 from oadp-rebasebot/cve-fix/velero/oadp-1.5/20261214-1"
             }
           ]
         },
@@ -1364,29 +1502,13 @@
       "created": "2026-12-14"
     },
     {
-      "org": "openshift",
-      "repo": "velero",
-      "number": 617,
-      "title": "Fix CVE-2026-116591",
-      "url": "https://github.com/openshift/velero/pull/617",
-      "created": "2026-12-14"
-    },
-    {
       "org": "migtools",
       "repo": "oadp-non-admin",
       "number": 402,
       "title": "Fix CVE-2026-116591",
       "url": "https://github.com/migtools/oadp-non-admin/pull/402",
       "created": "2026-12-14"
-    },
-    {
-      "org": "openshift",
-      "repo": "openshift-velero-plugin",
-      "number": 516,
-      "title": "Fix CVE-2026-85280, CVE-2026-116591",
-      "url": "https://github.com/openshift/openshift-velero-plugin/pull/516",
-      "created": "2026-12-14"
     }
   ],
-  "cve_generated_at": "2026-12-14T10:47:41Z"
+  "cve_generated_at": "2026-12-14T13:23:41Z"
 }
