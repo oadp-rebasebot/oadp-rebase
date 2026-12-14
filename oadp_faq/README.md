@@ -415,7 +415,7 @@ oc delete backup <backup-name> -n openshift-adp
 
 4. Clean up the corresponding backup data from object storage manually if needed.
 
-This is a known upstream Velero issue.
+This is tracked in upstream Velero issue [#8434](https://github.com/velero-io/velero/issues/8434).
 
 ### Why do node agent pods crash on managed cloud platforms that relocate kubelet data?
 
