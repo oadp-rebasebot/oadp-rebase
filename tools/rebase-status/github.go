@@ -269,26 +269,44 @@ func (c *GitHubClient) CompareCommits(org, repo, base, head string) ([]CommitInf
 	return commits, nil
 }
 
-// CompareStatus returns the relationship between base and head commits.
-// Returns one of: "ahead", "behind", "identical", "diverged".
-func (c *GitHubClient) CompareStatus(org, repo, base, head string) (string, error) {
+// CompareDetail is the full result of a GitHub compare between base and head.
+type CompareDetail struct {
+	Status   string // "ahead", "behind", "identical", "diverged"
+	BehindBy int    // commits in base not contained in head
+	AheadBy  int    // commits in head not contained in base
+}
+
+// CompareDetail returns the relationship between base and head commits.
+func (c *GitHubClient) CompareDetail(org, repo, base, head string) (*CompareDetail, error) {
 	apiPath := fmt.Sprintf("/repos/%s/%s/compare/%s...%s", org, repo, base, head)
 
 	body, code, err := c.get(apiPath)
 	if err != nil {
-		return "", err
+		return nil, err
 	}
 	if code != http.StatusOK {
-		return "", fmt.Errorf("GitHub API %s returned %d", apiPath, code)
+		return nil, fmt.Errorf("GitHub API %s returned %d", apiPath, code)
 	}
 
 	var result struct {
-		Status string `json:"status"`
+		Status   string `json:"status"`
+		BehindBy int    `json:"behind_by"`
+		AheadBy  int    `json:"ahead_by"`
 	}
 	if err := json.Unmarshal(body, &result); err != nil {
-		return "", fmt.Errorf("parsing compare status: %w", err)
+		return nil, fmt.Errorf("parsing compare status: %w", err)
 	}
-	return result.Status, nil
+	return &CompareDetail{Status: result.Status, BehindBy: result.BehindBy, AheadBy: result.AheadBy}, nil
+}
+
+// CompareStatus returns the relationship between base and head commits.
+// Returns one of: "ahead", "behind", "identical", "diverged".
+func (c *GitHubClient) CompareStatus(org, repo, base, head string) (string, error) {
+	d, err := c.CompareDetail(org, repo, base, head)
+	if err != nil {
+		return "", err
+	}
+	return d.Status, nil
 }
 
 // OpenRebasePR searches for an open PR authored by oadp-rebasebot in the
@@ -308,7 +326,10 @@ func (c *GitHubClient) OpenRebasePR(org, repo, base string) (*OpenPRInfo, error)
 		Number    int       `json:"number"`
 		HTMLURL   string    `json:"html_url"`
 		CreatedAt time.Time `json:"created_at"`
-		User      struct {
+		Head      struct {
+			SHA string `json:"sha"`
+		} `json:"head"`
+		User struct {
 			Login string `json:"login"`
 			Type  string `json:"type"`
 		} `json:"user"`
@@ -324,6 +345,7 @@ func (c *GitHubClient) OpenRebasePR(org, repo, base string) (*OpenPRInfo, error)
 				Number:    pr.Number,
 				URL:       pr.HTMLURL,
 				CreatedAt: pr.CreatedAt,
+				HeadSHA:   pr.Head.SHA,
 			}, nil
 		}
 	}
@@ -437,4 +459,172 @@ func (c *GitHubClient) RateLimitRemaining() (int, error) {
 		return 0, err
 	}
 	return result.Resources.Core.Remaining, nil
+}
+
+// graphql executes a GraphQL query against the GitHub API. Unlike the REST
+// helpers it does not use the in-memory cache — the rollup is a snapshot
+// that changes as CI completes, and the only caller runs once per PR.
+func (c *GitHubClient) graphql(query string, variables map[string]interface{}) ([]byte, error) {
+	payload, err := json.Marshal(map[string]interface{}{
+		"query":     query,
+		"variables": variables,
+	})
+	if err != nil {
+		return nil, err
+	}
+	req, err := http.NewRequest("POST", c.baseURL+"/graphql", strings.NewReader(string(payload)))
+	if err != nil {
+		return nil, err
+	}
+	req.Header.Set("Authorization", "Bearer "+c.token)
+	req.Header.Set("Content-Type", "application/json")
+
+	resp, err := c.httpClient.Do(req)
+	if err != nil {
+		return nil, err
+	}
+	defer resp.Body.Close()
+	body, err := io.ReadAll(resp.Body)
+	if err != nil {
+		return nil, err
+	}
+	if resp.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("GraphQL request returned %d: %s", resp.StatusCode, truncate(string(body), 200))
+	}
+	return body, nil
+}
+
+func truncate(s string, n int) string {
+	if len(s) <= n {
+		return s
+	}
+	return s[:n] + "..."
+}
+
+// RawPRCheckNode is one node of the statusCheckRollup contexts union.
+type RawPRCheckNode struct {
+	Typename   string `json:"__typename"`
+	Name       string `json:"name"`       // CheckRun
+	Status     string `json:"status"`     // CheckRun: QUEUED/IN_PROGRESS/COMPLETED/...
+	Conclusion string `json:"conclusion"` // CheckRun: SUCCESS/FAILURE/...
+	DetailsURL string `json:"detailsUrl"` // CheckRun
+	Context    string `json:"context"`    // StatusContext
+	State      string `json:"state"`      // StatusContext: success/failure/error/pending/expected
+	TargetURL  string `json:"targetUrl"`  // StatusContext
+}
+
+const prChecksQuery = `
+query($owner: String!, $repo: String!, $number: Int!) {
+  repository(owner: $owner, name: $repo) {
+    pullRequest(number: $number) {
+      statusCheckRollup {
+        contexts(first: 100) {
+          totalCount
+          nodes {
+            __typename
+            ... on CheckRun { name status conclusion detailsUrl }
+            ... on StatusContext { context state targetUrl }
+          }
+        }
+      }
+    }
+  }
+}`
+
+const branchRollupQuery = `
+query($owner: String!, $repo: String!, $expression: String!) {
+  repository(owner: $owner, name: $repo) {
+    object(expression: $expression) {
+      ... on Commit {
+        statusCheckRollup {
+          contexts(first: 100) {
+            totalCount
+            nodes {
+              __typename
+              ... on CheckRun { name status conclusion detailsUrl }
+              ... on StatusContext { context state targetUrl }
+            }
+          }
+        }
+      }
+    }
+  }
+}`
+
+type rollupTarget struct {
+	query     string
+	variables map[string]interface{}
+}
+
+// fetchCheckRollup runs a rollup query and returns the raw context nodes.
+// The query must select a statusCheckRollup under pullRequest or Commit with
+// the same contexts shape. Separated from classification so the classifier
+// stays a pure, testable function.
+func (c *GitHubClient) fetchCheckRollup(org, repo string, target rollupTarget) (nodes []RawPRCheckNode, total int, err error) {
+	body, err := c.graphql(target.query, target.variables)
+	if err != nil {
+		return nil, 0, err
+	}
+	type contextsBlock struct {
+		TotalCount int              `json:"totalCount"`
+		Nodes      []RawPRCheckNode `json:"nodes"`
+	}
+	type rollupBlock struct {
+		Contexts *contextsBlock `json:"contexts"`
+	}
+	var parsed struct {
+		Data struct {
+			Repository struct {
+				PullRequest *struct {
+					StatusCheckRollup *rollupBlock `json:"statusCheckRollup"`
+				} `json:"pullRequest"`
+				Object *struct {
+					StatusCheckRollup *rollupBlock `json:"statusCheckRollup"`
+				} `json:"object"`
+			} `json:"repository"`
+		} `json:"data"`
+		Errors []struct {
+			Message string `json:"message"`
+		} `json:"errors"`
+	}
+	if err := json.Unmarshal(body, &parsed); err != nil {
+		return nil, 0, fmt.Errorf("parsing rollup response: %w", err)
+	}
+	if len(parsed.Errors) > 0 {
+		return nil, 0, fmt.Errorf("GraphQL errors: %s", parsed.Errors[0].Message)
+	}
+	repoData := parsed.Data.Repository
+	var rollup *rollupBlock
+	if pr := repoData.PullRequest; pr != nil {
+		rollup = pr.StatusCheckRollup
+	} else if obj := repoData.Object; obj != nil {
+		rollup = obj.StatusCheckRollup
+	}
+	if rollup == nil || rollup.Contexts == nil {
+		// No checks reported on the head commit yet.
+		return nil, 0, nil
+	}
+	return rollup.Contexts.Nodes, rollup.Contexts.TotalCount, nil
+}
+
+func (c *GitHubClient) fetchPRCheckNodes(org, repo string, prNumber int) (nodes []RawPRCheckNode, total int, err error) {
+	return c.fetchCheckRollup(org, repo, rollupTarget{
+		query: prChecksQuery,
+		variables: map[string]interface{}{
+			"owner":  org,
+			"repo":   repo,
+			"number": prNumber,
+		},
+	})
+}
+
+func (c *GitHubClient) fetchBranchCheckNodes(org, repo, branch string) (nodes []RawPRCheckNode, total int, err error) {
+	return c.fetchCheckRollup(org, repo, rollupTarget{
+		query: branchRollupQuery,
+		variables: map[string]interface{}{
+			"owner":      org,
+			"repo":       repo,
+			"expression": "refs/heads/" + branch,
+		},
+	})
 }

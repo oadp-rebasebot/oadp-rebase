@@ -45,6 +45,10 @@ func runRepoChecks(spec RepoSpec, checks []Check, client *GitHubClient) RepoStat
 		result := safeRun(chk, client, &spec)
 		status.Checks[chk.ID] = result
 
+		if chk.IndicatorOnly {
+			continue
+		}
+
 		// Collect issues
 		switch result.Status {
 		case StatusFail:
@@ -104,6 +108,35 @@ func runRepoChecks(spec RepoSpec, checks []Check, client *GitHubClient) RepoStat
 		status.OpenPR = pr
 	}
 	openPRStoreMu.Unlock()
+
+	// Propagate PR check rollup from the store
+	prChecksStoreMu.Lock()
+	if pc, ok := prChecksStore[spec.FullName()]; ok {
+		status.PRChecks = pc
+	}
+	prChecksStoreMu.Unlock()
+
+	// Propagate branch-tip check rollup from the store
+	branchChecksStoreMu.Lock()
+	if bc, ok := branchChecksStore[spec.FullName()]; ok {
+		status.BranchChecks = bc
+	}
+	branchChecksStoreMu.Unlock()
+
+	// Propagate branch periodic e2e results from the store
+	branchE2EStoreMu.Lock()
+	if be, ok := branchE2EStore[spec.FullName()]; ok {
+		status.BranchE2E = be
+	}
+	branchE2EStoreMu.Unlock()
+
+	// Propagate upstream behind-by count from the store
+	upstreamBehindStoreMu.Lock()
+	if b, ok := upstreamBehindStore[spec.FullName()]; ok {
+		behind := b
+		status.UpstreamBehindBy = &behind
+	}
+	upstreamBehindStoreMu.Unlock()
 
 	// Propagate go.mod drift from the store
 	gomodDriftStoreMu.Lock()

@@ -1,6 +1,7 @@
 package main
 
 import (
+	"encoding/json"
 	"fmt"
 	"io"
 	"os"
@@ -1071,110 +1072,213 @@ func mdImageGroupCell(result *CheckResult, images []ImageInfo, spec RepoSpec) st
 }
 
 // RenderJSON outputs results as JSON (for scripting).
+// ---- JSON output (typed; keep in sync with the dashboard's types.ts) ----
+
+type jsonCheck struct {
+	Status  string `json:"status"`
+	Summary string `json:"summary"`
+}
+
+type jsonCommit struct {
+	SHA     string `json:"sha"`
+	Message string `json:"message"`
+}
+
+type jsonDepSync struct {
+	Module  string       `json:"module"`
+	Org     string       `json:"org"`
+	Repo    string       `json:"repo"`
+	Have    string       `json:"have"`
+	Head    string       `json:"head"`
+	InSync  bool         `json:"in_sync"`
+	Commits []jsonCommit `json:"commits,omitempty"`
+}
+
+type jsonGoModDrift struct {
+	Module     string `json:"module"`
+	Downstream string `json:"downstream"`
+	Upstream   string `json:"upstream"`
+}
+
+type jsonIssue struct {
+	Severity string `json:"severity"`
+	Message  string `json:"message"`
+}
+
+type jsonCheckContext struct {
+	Name string `json:"name"`
+	URL  string `json:"url"`
+	E2E  bool   `json:"e2e"`
+}
+
+type jsonRollup struct {
+	PR      int                `json:"pr,omitempty"`
+	Total   int                `json:"total"`
+	Passing int                `json:"passing"`
+	Failing []jsonCheckContext `json:"failing"`
+	Pending []jsonCheckContext `json:"pending"`
+}
+
+type jsonBranchE2EJob struct {
+	Name    string `json:"name"`
+	Result  string `json:"result"`
+	Started string `json:"started"`
+	URL     string `json:"url"`
+}
+
+type jsonBranchE2E struct {
+	Total   int                `json:"total"`
+	Passing int                `json:"passing"`
+	Failing int                `json:"failing"`
+	Jobs    []jsonBranchE2EJob `json:"jobs"`
+}
+
+type jsonRepo struct {
+	Repo             string               `json:"repo"`
+	Branch           string               `json:"branch"`
+	Wave             int                  `json:"wave"`
+	Skip             bool                 `json:"skip"`
+	Upstream         string               `json:"upstream"`
+	UpstreamBehindBy *int                 `json:"upstream_behind_by,omitempty"`
+	Checks           map[string]jsonCheck `json:"checks"`
+	DepSyncs         []jsonDepSync        `json:"dep_syncs,omitempty"`
+	GoModDrifts      []jsonGoModDrift     `json:"gomod_drifts,omitempty"`
+	Issues           []jsonIssue          `json:"issues,omitempty"`
+	PRChecks         *jsonRollup          `json:"pr_checks,omitempty"`
+	BranchChecks     *jsonRollup          `json:"branch_checks,omitempty"`
+	BranchE2E        *jsonBranchE2E       `json:"branch_e2e,omitempty"`
+}
+
+type jsonVeleroTagRepo struct {
+	Org          string `json:"org"`
+	Repo         string `json:"repo"`
+	PinnedHash   string `json:"pinned_hash"`
+	Aligned      bool   `json:"aligned"`
+	CompareError string `json:"error,omitempty"`
+}
+
+type jsonVeleroTagAlignment struct {
+	Tag        string              `json:"tag"`
+	TagSHA     string              `json:"tag_sha"`
+	AllAligned bool                `json:"all_aligned"`
+	Repos      []jsonVeleroTagRepo `json:"repos"`
+}
+
+type jsonCVEPR struct {
+	Org     string `json:"org"`
+	Repo    string `json:"repo"`
+	Number  int    `json:"number"`
+	Title   string `json:"title"`
+	URL     string `json:"url"`
+	Created string `json:"created"`
+}
+
+type jsonDocument struct {
+	VeleroTagAlignment *jsonVeleroTagAlignment `json:"velero_tag_alignment,omitempty"`
+	Repos              []jsonRepo              `json:"repos"`
+	CVEPRs             []jsonCVEPR             `json:"cve_prs"`
+}
+
+func toJSONRollup(c *PRChecksStatus, includePR bool) *jsonRollup {
+	if c == nil {
+		return nil
+	}
+	r := &jsonRollup{Total: c.Total, Passing: c.Passing}
+	if includePR {
+		r.PR = c.PR
+	}
+	r.Failing = make([]jsonCheckContext, 0, len(c.Failing))
+	for _, ctx := range c.Failing {
+		r.Failing = append(r.Failing, jsonCheckContext{Name: ctx.Name, URL: ctx.URL, E2E: ctx.E2E})
+	}
+	r.Pending = make([]jsonCheckContext, 0, len(c.Pending))
+	for _, ctx := range c.Pending {
+		r.Pending = append(r.Pending, jsonCheckContext{Name: ctx.Name, URL: ctx.URL, E2E: ctx.E2E})
+	}
+	return r
+}
+
+func toJSONBranchE2E(c *BranchE2EStatus) *jsonBranchE2E {
+	if c == nil {
+		return nil
+	}
+	r := &jsonBranchE2E{Total: c.Total, Passing: c.Passing, Failing: c.Failing}
+	r.Jobs = make([]jsonBranchE2EJob, 0, len(c.Jobs))
+	for _, j := range c.Jobs {
+		started := ""
+		if !j.Started.IsZero() {
+			started = j.Started.UTC().Format("2006-01-02T15:04:05Z")
+		}
+		r.Jobs = append(r.Jobs, jsonBranchE2EJob{Name: j.Name, Result: j.Result, Started: started, URL: j.URL})
+	}
+	return r
+}
+
+// RenderJSON writes the snapshot consumed by the dashboard and by the
+// dashboard-data publish workflow. The field contract (names + nesting) is
+// pinned by render_json_test.go; the dashboard mirrors it in src/types.ts.
 func RenderJSON(w io.Writer, statuses []RepoStatus, vta *VeleroTagAlignment, cvePRs []CVEPRInfo) {
-	fmt.Fprintln(w, "{")
+	doc := jsonDocument{Repos: make([]jsonRepo, 0, len(statuses))}
 
-	// Velero tag alignment
 	if vta != nil {
-		fmt.Fprintf(w, "  \"velero_tag_alignment\": {\"tag\": \"%s\", \"tag_sha\": \"%s\", \"all_aligned\": %t, \"repos\": [",
-			vta.VeleroTag, vta.VeleroTagSHA, vta.AllAligned)
-		for i, r := range vta.Repos {
-			if i > 0 {
-				fmt.Fprint(w, ", ")
-			}
-			fmt.Fprintf(w, "{\"org\": \"%s\", \"repo\": \"%s\", \"pinned_hash\": \"%s\", \"aligned\": %t",
-				r.Org, r.Repo, r.PinnedHash, r.Aligned)
-			if r.CompareError != "" {
-				escaped := strings.ReplaceAll(r.CompareError, "\"", "\\\"")
-				fmt.Fprintf(w, ", \"error\": \"%s\"", escaped)
-			}
-			fmt.Fprint(w, "}")
+		v := jsonVeleroTagAlignment{Tag: vta.VeleroTag, TagSHA: vta.VeleroTagSHA, AllAligned: vta.AllAligned}
+		v.Repos = make([]jsonVeleroTagRepo, 0, len(vta.Repos))
+		for _, r := range vta.Repos {
+			v.Repos = append(v.Repos, jsonVeleroTagRepo{Org: r.Org, Repo: r.Repo, PinnedHash: r.PinnedHash, Aligned: r.Aligned, CompareError: r.CompareError})
 		}
-		fmt.Fprintln(w, "]},")
+		doc.VeleroTagAlignment = &v
 	}
 
-	fmt.Fprintln(w, "  \"repos\": [")
-	for i, r := range statuses {
-		fmt.Fprintf(w, "    {\"repo\": \"%s\", \"branch\": \"%s\", \"wave\": %d, \"skip\": %t, \"upstream\": \"%s\", \"checks\": {",
-			r.Spec.FullName(), r.Spec.Branch, r.Spec.Wave, r.Spec.Skip,
-			strings.ReplaceAll(formatUpstream(r.Spec), "\"", "\\\""))
-		j := 0
+	for _, r := range statuses {
+		jr := jsonRepo{
+			Repo:             r.Spec.FullName(),
+			Branch:           r.Spec.Branch,
+			Wave:             r.Spec.Wave,
+			Skip:             r.Spec.Skip,
+			Upstream:         formatUpstream(r.Spec),
+			UpstreamBehindBy: r.UpstreamBehindBy,
+			Checks:           make(map[string]jsonCheck, len(r.Checks)),
+		}
 		for id, result := range r.Checks {
-			if j > 0 {
-				fmt.Fprint(w, ", ")
-			}
-			fmt.Fprintf(w, "\"%s\": {\"status\": \"%s\", \"summary\": \"%s\"}",
-				id, statusName(result.Status), result.Summary)
-			j++
+			jr.Checks[id] = jsonCheck{Status: statusName(result.Status), Summary: result.Summary}
 		}
-		fmt.Fprint(w, "}")
-		if len(r.DepSyncs) > 0 {
-			fmt.Fprint(w, ", \"dep_syncs\": [")
-			for k, ds := range r.DepSyncs {
-				if k > 0 {
-					fmt.Fprint(w, ", ")
-				}
-				fmt.Fprintf(w, "{\"module\": \"%s\", \"org\": \"%s\", \"repo\": \"%s\", \"have\": \"%s\", \"head\": \"%s\", \"in_sync\": %t",
-					ds.Module, ds.Org, ds.Repo, ds.HaveHash, ds.HeadHash, ds.InSync)
-				if len(ds.Commits) > 0 {
-					fmt.Fprint(w, ", \"commits\": [")
-					for ci, cm := range ds.Commits {
-						if ci > 0 {
-							fmt.Fprint(w, ", ")
-						}
-						// Escape quotes in commit messages for valid JSON
-						escapedMsg := strings.ReplaceAll(cm.Message, "\\", "\\\\")
-						escapedMsg = strings.ReplaceAll(escapedMsg, "\"", "\\\"")
-						fmt.Fprintf(w, "{\"sha\": \"%s\", \"message\": \"%s\"}", cm.SHA, escapedMsg)
-					}
-					fmt.Fprint(w, "]")
-				}
-				fmt.Fprint(w, "}")
-			}
-			fmt.Fprint(w, "]")
-		}
-		if len(r.GoModDrifts) > 0 {
-			fmt.Fprint(w, ", \"gomod_drifts\": [")
-			for k, d := range r.GoModDrifts {
-				if k > 0 {
-					fmt.Fprint(w, ", ")
-				}
-				fmt.Fprintf(w, "{\"module\": \"%s\", \"downstream\": \"%s\", \"upstream\": \"%s\"}",
-					d.Module, d.DownstreamVersion, d.UpstreamVersion)
-			}
-			fmt.Fprint(w, "]")
-		}
-		if len(r.Issues) > 0 {
-			fmt.Fprint(w, ", \"issues\": [")
-			for k, iss := range r.Issues {
-				if k > 0 {
-					fmt.Fprint(w, ", ")
-				}
-				fmt.Fprintf(w, "{\"severity\": \"%s\", \"message\": \"%s\"}", iss.Severity, iss.Message)
-			}
-			fmt.Fprint(w, "]")
-		}
-		fmt.Fprint(w, "}")
-		if i < len(statuses)-1 {
-			fmt.Fprintln(w, ",")
-		} else {
-			fmt.Fprintln(w)
-		}
-	}
-	fmt.Fprintln(w, "  ],")
 
-	// CVE PRs
-	fmt.Fprint(w, "  \"cve_prs\": [")
-	for i, pr := range cvePRs {
-		if i > 0 {
-			fmt.Fprint(w, ", ")
+		for _, ds := range r.DepSyncs {
+			j := jsonDepSync{Module: ds.Module, Org: ds.Org, Repo: ds.Repo, Have: ds.HaveHash, Head: ds.HeadHash, InSync: ds.InSync}
+			for _, cm := range ds.Commits {
+				j.Commits = append(j.Commits, jsonCommit{SHA: cm.SHA, Message: cm.Message})
+			}
+			jr.DepSyncs = append(jr.DepSyncs, j)
 		}
-		escapedTitle := strings.ReplaceAll(pr.Title, "\"", "\\\"")
-		fmt.Fprintf(w, "{\"org\": \"%s\", \"repo\": \"%s\", \"number\": %d, \"title\": \"%s\", \"url\": \"%s\", \"created\": \"%s\"}",
-			pr.Org, pr.Repo, pr.Number, escapedTitle, pr.URL, pr.Created.Format("2006-01-02"))
+		for _, d := range r.GoModDrifts {
+			jr.GoModDrifts = append(jr.GoModDrifts, jsonGoModDrift{Module: d.Module, Downstream: d.DownstreamVersion, Upstream: d.UpstreamVersion})
+		}
+		for _, iss := range r.Issues {
+			jr.Issues = append(jr.Issues, jsonIssue{Severity: iss.Severity, Message: iss.Message})
+		}
+
+		jr.PRChecks = toJSONRollup(r.PRChecks, true)
+		jr.BranchChecks = toJSONRollup(r.BranchChecks, false)
+		jr.BranchE2E = toJSONBranchE2E(r.BranchE2E)
+
+		doc.Repos = append(doc.Repos, jr)
 	}
-	fmt.Fprintln(w, "]")
-	fmt.Fprintln(w, "}")
+
+	doc.CVEPRs = make([]jsonCVEPR, 0, len(cvePRs))
+	for _, pr := range cvePRs {
+		doc.CVEPRs = append(doc.CVEPRs, jsonCVEPR{
+			Org:     pr.Org,
+			Repo:    pr.Repo,
+			Number:  pr.Number,
+			Title:   pr.Title,
+			URL:     pr.URL,
+			Created: pr.Created.Format("2006-01-02"),
+		})
+	}
+
+	enc := json.NewEncoder(w)
+	enc.SetIndent("", "  ")
+	_ = enc.Encode(doc)
 }
 
 // renderMarkdownVeleroTag writes the Velero Tag Alignment section for markdown output.
