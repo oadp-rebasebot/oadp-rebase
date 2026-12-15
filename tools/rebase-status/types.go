@@ -58,16 +58,23 @@ func (s *RepoSpec) FullName() string {
 
 // RepoStatus holds all check results for one repository.
 type RepoStatus struct {
-	Spec     RepoSpec
-	Checks   map[string]*CheckResult
-	Issues   []Issue
-	DepSyncs    []DepSync    // internal dependency sync details
-	GoModDrifts []GoModDrift // go.mod dependency drift vs upstream
-	Images   []ImageInfo  // container image tag status
-	Konflux      *KonfluxInfo    // Konflux build config details
-	OpenPR       *OpenPRInfo       // open rebase PR if any
-	ImageRefData []*ImageRefEntry // from bundle/image-references
-	ArtConfigs   []*ArtBuildConfig // from ocp-build-data (may be multiple per repo)
+	Spec         RepoSpec
+	Checks       map[string]*CheckResult
+	Issues       []Issue
+	DepSyncs     []DepSync        // internal dependency sync details
+	GoModDrifts  []GoModDrift     // go.mod dependency drift vs upstream
+	Images       []ImageInfo      // container image tag status
+	Konflux      *KonfluxInfo     // Konflux build config details
+	OpenPR       *OpenPRInfo      // open rebase PR if any
+	PRChecks     *PRChecksStatus  // statusCheckRollup of the open rebase PR (nil if none / not fetched)
+	BranchChecks *PRChecksStatus  // statusCheckRollup of the branch tip commit (post-merge signal)
+	BranchE2E    *BranchE2EStatus // latest prow periodic e2e builds for the branch
+	// UpstreamBehindBy is the number of commits in the configured upstream
+	// ref that the downstream branch is missing. Nil for downstream-only
+	// repos (no upstream) or when the comparison could not be made.
+	UpstreamBehindBy *int
+	ImageRefData     []*ImageRefEntry  // from bundle/image-references
+	ArtConfigs       []*ArtBuildConfig // from ocp-build-data (may be multiple per repo)
 }
 
 // ImageInfo describes the status of a container image tag on Quay.
@@ -113,11 +120,47 @@ type KonfluxInfo struct {
 	BuilderTag    string // e.g. "rhel_9_golang_1.25" from the FROM line
 }
 
+// PRCheckContext describes one status context or check run on the rebase PR.
+type PRCheckContext struct {
+	Name string
+	URL  string
+	E2E  bool // name matches an e2e pattern
+}
+
+// PRChecksStatus summarizes the statusCheckRollup on the open rebase PR's
+// head commit. Failing/pending keep the individual contexts so the dashboard
+// can link to the failing jobs.
+type PRChecksStatus struct {
+	PR      int
+	Total   int
+	Passing int
+	Failing []PRCheckContext
+	Pending []PRCheckContext
+}
+
+// BranchE2EJob is one periodic e2e job and its latest prow build.
+type BranchE2EJob struct {
+	Name    string
+	Result  string // prow Result: SUCCESS, FAILURE, ERROR, PENDING, ...
+	Started time.Time
+	URL     string // absolute prow job-history URL for that build
+}
+
+// BranchE2EStatus summarizes the latest prow periodic e2e builds for a
+// branch. Branch health signal — independent of any commit on the branch.
+type BranchE2EStatus struct {
+	Total   int
+	Passing int
+	Failing int
+	Jobs    []BranchE2EJob
+}
+
 // OpenPRInfo describes an open rebase PR found on a repo.
 type OpenPRInfo struct {
 	Number    int
 	URL       string
 	CreatedAt time.Time
+	HeadSHA   string // head commit the PR merges
 }
 
 // Issue is a problem found during checking.
@@ -251,6 +294,11 @@ type Check struct {
 	ID     string // unique key, e.g. "branch"
 	Header string // column header for table output, e.g. "Branch"
 	Run    CheckFunc
+	// IndicatorOnly checks are reported in the checks table and dashboard
+	// badges but never add issues or flip the exit code. Use for signals a
+	// human looks at, not gates the rebase depends on (e.g. CI rollups —
+	// a red e2e job should not block the rebase tool).
+	IndicatorOnly bool
 }
 
 // CheckFunc is the signature for all check functions.

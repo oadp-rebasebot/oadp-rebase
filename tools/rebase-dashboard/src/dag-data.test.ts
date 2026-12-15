@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { classifyStatus, deriveLabel, transformData } from './dag-data'
+import { classifyStatus, deriveLabel, transformData, parseUpstream } from './dag-data'
 import type { RepoData } from './types'
 
 describe('classifyStatus', () => {
@@ -257,5 +257,47 @@ describe('transformData', () => {
     ]
     const { edges } = transformData(data)
     expect(edges).toHaveLength(1)
+  })
+})
+
+describe('parseUpstream', () => {
+  it('returns null for undefined and empty upstreams (hooks-only)', () => {
+    expect(parseUpstream(undefined)).toBeNull()
+    expect(parseUpstream('')).toBeNull()
+    expect(parseUpstream('   ')).toBeNull()
+  })
+
+  it('parses "org/repo @ ref"', () => {
+    expect(parseUpstream('velero-io/velero @ v1.18.2-rc.2')).toEqual({
+      orgRepo: 'velero-io/velero',
+      ref: 'v1.18.2-rc.2',
+      url: 'https://github.com/velero-io/velero/tree/v1.18.2-rc.2',
+    })
+  })
+
+  it('keeps refs containing slashes unencoded', () => {
+    expect(parseUpstream('project-velero/kopia @ release/1.x')?.url).toBe(
+      'https://github.com/project-velero/kopia/tree/release/1.x',
+    )
+  })
+
+  it('splits on the first " @ " only', () => {
+    expect(parseUpstream('org/repo @ v1 @weird')?.ref).toBe('v1 @weird')
+  })
+
+  it('handles upstreams without a ref', () => {
+    expect(parseUpstream('org/repo')).toEqual({
+      orgRepo: 'org/repo',
+      ref: '',
+      url: 'https://github.com/org/repo',
+    })
+  })
+
+  it('normalizes a github.com prefix if one slipped through', () => {
+    expect(parseUpstream('https://github.com/org/repo @ v1.0.0')).toEqual({
+      orgRepo: 'org/repo',
+      ref: 'v1.0.0',
+      url: 'https://github.com/org/repo/tree/v1.0.0',
+    })
   })
 })

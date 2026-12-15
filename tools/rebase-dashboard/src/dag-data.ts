@@ -17,6 +17,38 @@ export function deriveOrg(repoFullName: string): string {
   return repoFullName.split('/')[0] ?? ''
 }
 
+export interface UpstreamRef {
+  /** e.g. "velero-io/velero" */
+  orgRepo: string
+  /** e.g. "v1.18.2-rc.2" (may be empty) */
+  ref: string
+  url: string
+}
+
+/**
+ * Parses the "org/repo @ ref" upstream string from the snapshot.
+ * Returns null for repos without an upstream source (hooks-only
+ * downstream-only repos, emitted as "" by rebase-status).
+ */
+export function parseUpstream(upstream: string | undefined): UpstreamRef | null {
+  if (!upstream) return null
+  const trimmed = upstream.trim()
+  if (trimmed === '') return null
+
+  const idx = trimmed.indexOf(' @ ')
+  let orgRepo = idx === -1 ? trimmed : trimmed.slice(0, idx)
+  const ref = idx === -1 ? '' : trimmed.slice(idx + 3).trim()
+  orgRepo = orgRepo.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\/+$/, '')
+  if (orgRepo === '') return null
+
+  // Do not encode the ref — refs may contain slashes (e.g. "release/1.18")
+  // and GitHub resolves /tree/<ref> with the remainder of the path as the ref.
+  const url = ref
+    ? `https://github.com/${orgRepo}/tree/${ref}`
+    : `https://github.com/${orgRepo}`
+  return { orgRepo, ref, url }
+}
+
 export function isPlugin(repoFullName: string): boolean {
   return deriveLabel(repoFullName).includes('plugin')
 }
