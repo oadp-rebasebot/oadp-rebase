@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react'
-import type { RepoData } from '../types'
+import type { RepoData, PrCheckContext, BranchE2EJob } from '../types'
+import { parseUpstream } from '../dag-data'
+import { relativeAge } from '../relativeAge'
+import { isFailureResult, shortE2EJobName } from '../checksModel'
 import { colors } from '../styles/theme'
 
 interface DetailPanelProps {
@@ -17,6 +20,9 @@ const statusIcon: Record<string, string> = {
 
 const checkMeta: Record<string, { label: string; tip?: string }> = {
   open_pr: { label: 'Rebase PR', tip: 'Open rebase PR from oadp-rebasebot' },
+  pr_ci: { label: 'PR CI', tip: 'Check rollup on the open rebase PR head (prow statuses + GitHub Actions), e2e jobs included' },
+  branch_ci: { label: 'Branch CI', tip: 'Check rollup on the branch tip (postsubmit image builds, unit tests, push workflows) — post-merge signal' },
+  branch_e2e: { label: 'Branch e2e', tip: 'Latest prow periodic e2e builds for the branch (nightly) — branch health, not commit state' },
   config: { label: 'Rebase Config', tip: 'Rebase config file exists in oadp-rebase repo' },
   rebasebot: { label: 'Rebasebot Branch', tip: 'Scratch branch exists in oadp-rebasebot fork' },
   go_version: { label: 'Go Version', tip: 'Go version from go.mod (toolchain if set)' },
@@ -80,15 +86,27 @@ export function DetailPanel({ repo, onClose }: DetailPanelProps) {
           </button>
         </div>
 
-        {repo.upstream && (() => {
-          const [orgRepo, ref] = repo.upstream.split(' @ ')
-          const upstreamUrl = `https://github.com/${orgRepo}${ref ? `/tree/${ref}` : ''}`
+        {repo.upstream ? (() => {
+          const parsed = parseUpstream(repo.upstream)
+          if (!parsed) return null
+          const behind = repo.upstream_behind_by
           return (
-            <div style={{ fontSize: 12, color: colors.muted }}>
-              Upstream: <a href={upstreamUrl} target="_blank" rel="noopener noreferrer" style={{ color: colors.text }}>{repo.upstream}</a>
-            </div>
+            <>
+              <div style={{ fontSize: 12, color: colors.muted }}>
+                Upstream: <a href={parsed.url} target="_blank" rel="noopener noreferrer" style={{ color: colors.text }}>{repo.upstream}</a>
+              </div>
+              {behind !== undefined && (
+                <div style={{ fontSize: 12, color: behind === 0 ? colors.green : colors.yellow }}>
+                  {behind === 0 ? 'In sync with upstream' : `${behind} commit(s) behind upstream — rebase needed`}
+                </div>
+              )}
+            </>
           )
-        })()}
+        })() : (
+          <div style={{ fontSize: 12, color: colors.yellow }}>
+            Hooks-only rebase &mdash; no upstream source configured
+          </div>
+        )}
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
           <a
@@ -126,6 +144,55 @@ export function DetailPanel({ repo, onClose }: DetailPanelProps) {
             go.mod
           </a>
         </div>
+
+        {repo.pr_checks && (
+          <Section title={`PR CI · #${repo.pr_checks.pr}`}>
+            {repo.pr_checks.failing.map(c => (
+              <PrCheckRow key={`f-${c.name}`} ctx={c} color={colors.red} />
+            ))}
+            {repo.pr_checks.pending.map(c => (
+              <PrCheckRow key={`p-${c.name}`} ctx={c} color={colors.yellow} />
+            ))}
+            {repo.pr_checks.failing.length === 0 && repo.pr_checks.pending.length === 0 && (
+              <div style={{ fontSize: 11, color: colors.green, padding: '3px 0' }}>
+                All reported checks passing
+              </div>
+            )}
+            <div style={{ fontSize: 10, color: colors.muted, paddingTop: 4 }}>
+              {repo.pr_checks.passing} passing of {repo.pr_checks.total} reported
+            </div>
+          </Section>
+        )}
+
+        {repo.branch_checks && (
+          <Section title="Post-Merge CI">
+            {repo.branch_checks.failing.map(c => (
+              <PrCheckRow key={`bf-${c.name}`} ctx={c} color={colors.red} />
+            ))}
+            {repo.branch_checks.pending.map(c => (
+              <PrCheckRow key={`bp-${c.name}`} ctx={c} color={colors.yellow} />
+            ))}
+            {repo.branch_checks.failing.length === 0 && repo.branch_checks.pending.length === 0 && (
+              <div style={{ fontSize: 11, color: colors.green, padding: '3px 0' }}>
+                All post-merge checks passing
+              </div>
+            )}
+            <div style={{ fontSize: 10, color: colors.muted, paddingTop: 4 }}>
+              {repo.branch_checks.passing} passing of {repo.branch_checks.total} reported on branch tip
+            </div>
+          </Section>
+        )}
+
+        {repo.branch_e2e && repo.branch_e2e.jobs.length > 0 && (
+          <Section title="Branch e2e · nightly">
+            {repo.branch_e2e.jobs.map(j => (
+              <BranchE2ERow key={j.name} job={j} />
+            ))}
+            <div style={{ fontSize: 10, color: colors.muted, paddingTop: 4 }}>
+              {repo.branch_e2e.passing}/{repo.branch_e2e.total} passing on latest nightly runs
+            </div>
+          </Section>
+        )}
 
         <Section title="Checks">
           <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 12 }}>
@@ -200,6 +267,78 @@ export function DetailPanel({ repo, onClose }: DetailPanelProps) {
         )}
       </div>
     </>
+  )
+}
+
+function BranchE2ERow({ job }: { job: BranchE2EJob }) {
+  const r = job.result.toUpperCase()
+  const color = r === 'SUCCESS' ? colors.green : isFailureResult(r) ? colors.red : colors.yellow
+  const age = job.started ? relativeAge(job.started) : 'unknown'
+  const shortName = shortE2EJobName(job.name)
+
+  const inner = (
+    <>
+      <span style={{ color, fontSize: 9 }}>●</span>
+      <span
+        title={job.name}
+        style={{
+          flex: 1, color: colors.text,
+          overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+        }}
+      >
+        {shortName}
+      </span>
+      <span style={{ fontSize: 9, color: colors.muted }}>{age}</span>
+    </>
+  )
+
+  if (!job.url) {
+    return <div style={{ ...rowStyle, cursor: 'default' }}>{inner}</div>
+  }
+  return (
+    <a href={job.url} target="_blank" rel="noopener noreferrer" title={job.name} style={{ ...rowStyle, textDecoration: 'none' }}>
+      {inner}
+    </a>
+  )
+}
+
+const rowStyle: React.CSSProperties = {
+  display: 'flex', alignItems: 'center', gap: 8,
+  padding: '3px 0', fontSize: 12,
+  borderBottom: `1px solid ${colors.border}`,
+}
+
+function PrCheckRow({ ctx, color }: { ctx: PrCheckContext; color: string }) {
+  return (
+    <a
+      href={ctx.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={ctx.name}
+      style={{
+        display: 'flex', alignItems: 'center', gap: 8,
+        padding: '3px 0', fontSize: 12,
+        borderBottom: `1px solid ${colors.border}`,
+        textDecoration: 'none',
+      }}
+    >
+      <span style={{ color, fontSize: 9 }}>●</span>
+      <span style={{
+        flex: 1, color: colors.text,
+        overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+      }}>
+        {ctx.name}
+      </span>
+      {ctx.e2e && (
+        <span style={{
+          fontSize: 8, fontWeight: 700, letterSpacing: '0.06em',
+          color: colors.yellow, border: `1px solid ${colors.yellow}55`,
+          borderRadius: 4, padding: '0 4px', textTransform: 'uppercase',
+        }}>
+          e2e
+        </span>
+      )}
+    </a>
   )
 }
 
