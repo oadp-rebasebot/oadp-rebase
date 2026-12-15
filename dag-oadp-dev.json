@@ -7,45 +7,33 @@
       "skip": false,
       "upstream": "project-velero/kopia @ $UPSTREAM_KOPIA_TAG_BRANCH_FOR_VELERO",
       "checks": {
-        "upstream_image": {
-          "status": "na",
-          "summary": ""
-        },
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "branch_ci": {
+          "status": "ok",
+          "summary": "2 passing"
+        },
+        "branch_e2e": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "ci_config": {
           "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
           "status": "ok",
           "summary": ""
         },
         "go_version": {
           "status": "ok",
           "summary": "1.25.8"
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": "dynamic"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
         },
         "gomod_drift": {
           "status": "na",
@@ -54,7 +42,37 @@
         "konflux": {
           "status": "na",
           "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "na",
+          "summary": ""
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": "dynamic"
         }
+      },
+      "branch_checks": {
+        "total": 2,
+        "passing": 2,
+        "failing": [],
+        "pending": []
       },
       "cves": {
         "critical": 0,
@@ -178,23 +196,19 @@
       "skip": true,
       "upstream": "",
       "checks": {
+        "art_config": {
+          "status": "skip",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "skip",
+          "summary": ""
+        },
+        "branch_e2e": {
+          "status": "skip",
+          "summary": ""
+        },
         "ci_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "skip",
-          "summary": ""
-        },
-        "productized": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
           "status": "skip",
           "summary": ""
         },
@@ -202,7 +216,11 @@
           "status": "skip",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
+          "status": "skip",
+          "summary": ""
+        },
+        "go_version": {
           "status": "skip",
           "summary": ""
         },
@@ -210,11 +228,19 @@
           "status": "skip",
           "summary": ""
         },
-        "upstream_image": {
+        "konflux": {
           "status": "skip",
           "summary": ""
         },
-        "art_config": {
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "skip",
+          "summary": ""
+        },
+        "productized": {
           "status": "skip",
           "summary": ""
         },
@@ -222,7 +248,11 @@
           "status": "skip",
           "summary": ""
         },
-        "go_version": {
+        "upstream_image": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         }
@@ -334,30 +364,35 @@
       "wave": 1,
       "skip": false,
       "upstream": "filebrowser/filebrowser @ master",
+      "upstream_behind_by": 49,
       "checks": {
-        "go_version": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
           "status": "ok",
-          "summary": "1.27.0"
+          "summary": "9 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
+        "config": {
+          "status": "ok",
+          "summary": ""
         },
         "dep_sync": {
           "status": "ok",
           "summary": ""
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.27.0"
         },
         "gomod_drift": {
           "status": "fail",
@@ -367,21 +402,29 @@
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "4m ago"
-        },
-        "art_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "gomod_drifts": [
@@ -389,6 +432,11 @@
           "module": "golang.org/x/image",
           "downstream": "v0.43.0",
           "upstream": "v0.44.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.38.0",
+          "upstream": "v0.40.0"
         },
         {
           "module": "github.com/asticode/go-astisub",
@@ -399,23 +447,24 @@
           "module": "golang.org/x/crypto",
           "downstream": "v0.53.0",
           "upstream": "v0.54.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.38.0",
-          "upstream": "v0.40.0"
         }
       ],
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/filebrowser/filebrowser:master has commits not in migtools/filebrowser:oadp-dev"
+          "message": "upstream https://github.com/filebrowser/filebrowser:master has 49 commit(s) not in migtools/filebrowser:oadp-dev"
         },
         {
           "severity": "error",
           "message": "4 direct deps downgraded vs upstream"
         }
       ],
+      "branch_checks": {
+        "total": 9,
+        "passing": 9,
+        "failing": [],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 9,
@@ -496,8 +545,56 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "fail",
+          "summary": "1 failing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": ""
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
+        },
         "gomod_drift": {
           "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "na",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
           "summary": ""
         },
         "upstream_image": {
@@ -507,43 +604,19 @@
         "upstream_sync": {
           "status": "na",
           "summary": ""
-        },
-        "konflux": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": ""
         }
+      },
+      "branch_checks": {
+        "total": 8,
+        "passing": 6,
+        "failing": [
+          {
+            "name": "build",
+            "url": "https://github.com/migtools/udistribution/actions/runs/46992442450/job/143862781289",
+            "e2e": false
+          }
+        ],
+        "pending": []
       },
       "cves": null,
       "clean_scanned_at": null
@@ -554,28 +627,25 @@
       "wave": 1,
       "skip": false,
       "upstream": "migtools/kopia @ oadp-dev",
+      "upstream_behind_by": 0,
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
-        },
-        "config": {
-          "status": "ok",
+        "art_config": {
+          "status": "na",
           "summary": ""
         },
-        "rebasebot": {
+        "branch_ci": {
           "status": "ok",
-          "summary": ""
+          "summary": "10 passing"
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.26.0"
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -583,17 +653,9 @@
           "status": "ok",
           "summary": ""
         },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
+        "go_version": {
+          "status": "ok",
+          "summary": "1.26.0"
         },
         "gomod_drift": {
           "status": "ok",
@@ -602,7 +664,37 @@
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "ok",
+          "summary": ""
         }
+      },
+      "branch_checks": {
+        "total": 10,
+        "passing": 10,
+        "failing": [],
+        "pending": []
       },
       "cves": {
         "critical": 0,
@@ -641,10 +733,35 @@
       "wave": 2,
       "skip": false,
       "upstream": "velero-io/velero @ main",
+      "upstream_behind_by": 30,
       "checks": {
-        "upstream_sync": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
           "status": "fail",
-          "summary": "diverged"
+          "summary": "1 e2e failing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "2/2"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "fail",
@@ -654,41 +771,29 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.27"
         },
-        "art_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "11m ago"
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -719,13 +824,25 @@
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/velero-io/velero:main has commits not in openshift/velero:oadp-dev"
+          "message": "upstream https://github.com/velero-io/velero:main has 30 commit(s) not in openshift/velero:oadp-dev"
         },
         {
           "severity": "error",
           "message": "1 direct deps downgraded vs upstream"
         }
       ],
+      "branch_checks": {
+        "total": 77,
+        "passing": 76,
+        "failing": [
+          {
+            "name": "run-csi-e2e-test (1.36.4, BackupVolumeInfo && (CSISnapshot || CSIDataMover || CSIVolumeGroupSnaps...",
+            "url": "https://github.com/openshift/velero/actions/runs/47816267839/job/146623303100",
+            "e2e": true
+          }
+        ],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 1,
@@ -749,42 +866,35 @@
       "wave": 3,
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ main",
+      "upstream_behind_by": 14,
       "checks": {
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "go_version": {
+        "branch_ci": {
           "status": "ok",
-          "summary": "1.27"
+          "summary": "3 passing"
         },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "productized": {
+        "branch_e2e": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "na",
+        "ci_config": {
+          "status": "ok",
           "summary": ""
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
+        "dep_sync": {
           "status": "ok",
-          "summary": ""
+          "summary": "1/1"
         },
-        "ci_config": {
+        "go_version": {
           "status": "ok",
-          "summary": ""
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "ok",
@@ -794,9 +904,29 @@
           "status": "na",
           "summary": ""
         },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -812,9 +942,15 @@
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has commits not in migtools/kubevirt-velero-plugin:main"
+          "message": "upstream https://github.com/kubevirt/kubevirt-velero-plugin:main has 14 commit(s) not in migtools/kubevirt-velero-plugin:main"
         }
       ],
+      "branch_checks": {
+        "total": 3,
+        "passing": 3,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": null
     },
@@ -825,15 +961,19 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
         "art_config": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "branch_ci": {
+          "status": "ok",
+          "summary": "1 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
           "status": "na",
           "summary": ""
         },
@@ -841,23 +981,27 @@
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "ci_config": {
-          "status": "na",
-          "summary": ""
-        },
         "dep_sync": {
           "status": "ok",
           "summary": "1/1"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
           "status": "na",
           "summary": ""
         },
@@ -867,6 +1011,10 @@
         },
         "rebasebot": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "na",
           "summary": ""
         },
         "upstream_sync": {
@@ -884,6 +1032,12 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 1,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": null
     },
@@ -894,15 +1048,15 @@
       "skip": true,
       "upstream": "",
       "checks": {
-        "config": {
+        "art_config": {
           "status": "skip",
           "summary": ""
         },
-        "rebasebot": {
+        "branch_ci": {
           "status": "skip",
           "summary": ""
         },
-        "go_version": {
+        "branch_e2e": {
           "status": "skip",
           "summary": ""
         },
@@ -910,23 +1064,7 @@
           "status": "skip",
           "summary": ""
         },
-        "upstream_sync": {
-          "status": "skip",
-          "summary": ""
-        },
-        "konflux": {
-          "status": "skip",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "skip",
-          "summary": ""
-        },
-        "art_config": {
-          "status": "skip",
-          "summary": ""
-        },
-        "open_pr": {
+        "config": {
           "status": "skip",
           "summary": ""
         },
@@ -934,11 +1072,39 @@
           "status": "skip",
           "summary": ""
         },
+        "go_version": {
+          "status": "skip",
+          "summary": ""
+        },
         "gomod_drift": {
           "status": "skip",
           "summary": ""
         },
+        "konflux": {
+          "status": "skip",
+          "summary": ""
+        },
+        "open_pr": {
+          "status": "skip",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "skip",
+          "summary": ""
+        },
         "productized": {
+          "status": "skip",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "skip",
+          "summary": ""
+        },
+        "upstream_sync": {
           "status": "skip",
           "summary": ""
         }
@@ -1198,37 +1364,33 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "upstream_sync": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
+        "branch_ci": {
+          "status": "fail",
+          "summary": "1 failing"
         },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
+        "branch_e2e": {
+          "status": "fail",
+          "summary": "2/10 failing"
         },
         "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
         "dep_sync": {
           "status": "ok",
           "summary": "2/2"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "na",
@@ -1238,12 +1400,28 @@
           "status": "na",
           "summary": ""
         },
-        "art_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
           "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "na",
           "summary": ""
         }
       },
@@ -1265,6 +1443,85 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 2,
+        "passing": 1,
+        "failing": [
+          {
+            "name": "branch-ci-openshift-oadp-operator-oadp-dev-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-oadp-operator-oadp-dev-images/2131286301440217088",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
+      "branch_e2e": {
+        "total": 10,
+        "passing": 8,
+        "failing": 2,
+        "jobs": [
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic/2132687431751700480"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T02:01:17Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic/2132657202165452800"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-hcp-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T05:01:17Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-hcp-aws-periodic/2132702500388605952"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic",
+            "result": "FAILURE",
+            "started": "2026-12-15T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic/2132687433454587904"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic/2132687435111337984"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T04:01:34Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic/2132687436797448192"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T02:01:18Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic/2132657203838980096"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-hcp-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T05:01:18Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-hcp-aws-periodic/2132702502905188352"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic",
+            "result": "FAILURE",
+            "started": "2026-12-15T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic/2132687438487752704"
+          },
+          {
+            "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic",
+            "result": "SUCCESS",
+            "started": "2026-12-15T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic/2132687440148697088"
+          }
+        ]
+      },
       "cves": {
         "critical": 0,
         "high": 1,
@@ -1288,46 +1545,35 @@
       "wave": 3,
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-aws @ main",
+      "upstream_behind_by": 4,
       "checks": {
-        "upstream_image": {
-          "status": "ok",
-          "summary": "4m ago"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
         "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "fail",
+          "summary": "1 failing"
+        },
+        "branch_e2e": {
           "status": "na",
           "summary": ""
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "fail",
@@ -1336,6 +1582,30 @@
         "konflux": {
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -1355,9 +1625,9 @@
           "upstream": "v1.28.9"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2/config",
-          "downstream": "v1.32.17",
-          "upstream": "v1.33.21"
+          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
+          "downstream": "v1.101.0",
+          "upstream": "v1.116.0"
         },
         {
           "module": "github.com/aws/aws-sdk-go-v2",
@@ -1365,21 +1635,33 @@
           "upstream": "v1.48.0"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
-          "downstream": "v1.101.0",
-          "upstream": "v1.116.0"
+          "module": "github.com/aws/aws-sdk-go-v2/config",
+          "downstream": "v1.32.17",
+          "upstream": "v1.33.21"
         }
       ],
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/velero-io/velero-plugin-for-aws:main has commits not in openshift/velero-plugin-for-aws:oadp-dev"
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-aws:main has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-dev"
         },
         {
           "severity": "error",
           "message": "4 direct deps downgraded vs upstream"
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 0,
+        "failing": [
+          {
+            "name": "branch-ci-openshift-velero-plugin-for-aws-oadp-dev-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-velero-plugin-for-aws-oadp-dev-images/2130110997204045824",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1394,9 +1676,25 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "branch_ci": {
+          "status": "ok",
+          "summary": "1 passing"
+        },
+        "branch_e2e": {
           "status": "na",
           "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
@@ -1406,37 +1704,33 @@
           "status": "na",
           "summary": ""
         },
-        "productized": {
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "ci_config": {
+        "upstream_image": {
           "status": "ok",
-          "summary": ""
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
           "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
         }
       },
       "dep_syncs": [
@@ -1449,6 +1743,12 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 1,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1458,28 +1758,25 @@
       "wave": 3,
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-microsoft-azure @ main",
+      "upstream_behind_by": 2,
       "checks": {
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
-        },
-        "open_pr": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "branch_ci": {
           "status": "ok",
-          "summary": ""
+          "summary": "1 passing"
         },
-        "rebasebot": {
-          "status": "ok",
+        "branch_e2e": {
+          "status": "na",
           "summary": ""
         },
         "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -1487,7 +1784,23 @@
           "status": "ok",
           "summary": "1/1"
         },
-        "art_config": {
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "gomod_drift": {
+          "status": "ok",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
           "status": "na",
           "summary": ""
         },
@@ -1495,17 +1808,17 @@
           "status": "na",
           "summary": ""
         },
-        "go_version": {
+        "rebasebot": {
           "status": "ok",
-          "summary": "1.27"
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "fail",
           "summary": "diverged"
-        },
-        "gomod_drift": {
-          "status": "ok",
-          "summary": ""
         }
       },
       "dep_syncs": [
@@ -1521,9 +1834,15 @@
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:main has commits not in openshift/velero-plugin-for-microsoft-azure:oadp-dev"
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:main has 2 commit(s) not in openshift/velero-plugin-for-microsoft-azure:oadp-dev"
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 1,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1533,20 +1852,25 @@
       "wave": 3,
       "skip": false,
       "upstream": "velero-io/velero-plugin-for-gcp @ main",
+      "upstream_behind_by": 2,
       "checks": {
-        "open_pr": {
+        "art_config": {
           "status": "na",
           "summary": ""
         },
-        "config": {
+        "branch_ci": {
           "status": "ok",
-          "summary": ""
+          "summary": "1 passing"
         },
-        "rebasebot": {
-          "status": "ok",
+        "branch_e2e": {
+          "status": "na",
           "summary": ""
         },
         "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -1554,33 +1878,41 @@
           "status": "ok",
           "summary": "1/1"
         },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.27"
-        },
-        "upstream_sync": {
-          "status": "fail",
-          "summary": "diverged"
         },
         "gomod_drift": {
           "status": "ok",
           "summary": ""
         },
-        "art_config": {
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
+        "open_pr": {
           "status": "na",
           "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -1596,9 +1928,15 @@
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/velero-io/velero-plugin-for-gcp:main has commits not in openshift/velero-plugin-for-gcp:oadp-dev"
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-gcp:main has 2 commit(s) not in openshift/velero-plugin-for-gcp:oadp-dev"
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 1,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1609,13 +1947,33 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "fail",
+          "summary": "1 failing"
+        },
+        "branch_e2e": {
           "status": "na",
           "summary": ""
         },
         "ci_config": {
           "status": "fail",
           "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "2/2"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
         },
         "gomod_drift": {
           "status": "na",
@@ -1625,35 +1983,27 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.27"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
-        },
-        "art_config": {
+        "open_pr": {
           "status": "na",
           "summary": ""
         },
-        "config": {
-          "status": "ok",
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
+          "status": "na",
           "summary": ""
         },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "1.27"
+          "summary": "11m ago"
         },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
-        },
-        "productized": {
           "status": "na",
           "summary": ""
         }
@@ -1682,6 +2032,18 @@
           "message": "no ci-operator config for branch oadp-dev in openshift/release"
         }
       ],
+      "branch_checks": {
+        "total": 6,
+        "passing": 5,
+        "failing": [
+          {
+            "name": "oadp-compatibility-check",
+            "url": "https://github.com/migtools/oadp-non-admin/actions/runs/49397889516/job/152039341481",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1692,7 +2054,23 @@
       "skip": false,
       "upstream": "",
       "checks": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "ok",
+          "summary": "1 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
         "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -1700,19 +2078,11 @@
           "status": "ok",
           "summary": "2/2"
         },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
         "gomod_drift": {
-          "status": "na",
-          "summary": ""
-        },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
           "status": "na",
           "summary": ""
         },
@@ -1720,7 +2090,11 @@
           "status": "ok",
           "summary": "golang-builder-v1.26-rhel9"
         },
-        "art_config": {
+        "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
           "status": "na",
           "summary": ""
         },
@@ -1728,17 +2102,17 @@
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
           "status": "na",
           "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
         }
       },
       "dep_syncs": [
@@ -1759,6 +2133,12 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 1,
+        "passing": 1,
+        "failing": [],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 3,
@@ -1801,7 +2181,47 @@
           "status": "na",
           "summary": ""
         },
+        "branch_ci": {
+          "status": "ok",
+          "summary": "6 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "gomod_drift": {
+          "status": "na",
+          "summary": ""
+        },
+        "konflux": {
+          "status": "ok",
+          "summary": "golang-builder-v1.26-rhel9"
+        },
         "open_pr": {
+          "status": "na",
+          "summary": ""
+        },
+        "pr_ci": {
+          "status": "na",
+          "summary": ""
+        },
+        "productized": {
           "status": "na",
           "summary": ""
         },
@@ -1809,39 +2229,11 @@
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
-          "status": "ok",
-          "summary": "1.27"
-        },
-        "konflux": {
-          "status": "ok",
-          "summary": "golang-builder-v1.26-rhel9"
-        },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
+          "summary": "11m ago"
         },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "gomod_drift": {
           "status": "na",
           "summary": ""
         }
@@ -1856,6 +2248,12 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 6,
+        "passing": 6,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1866,15 +2264,35 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "art_config": {
           "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "ok",
+          "summary": "6 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
           "summary": ""
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "upstream_sync": {
+        "dep_sync": {
+          "status": "ok",
+          "summary": "1/1"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.27"
+        },
+        "gomod_drift": {
           "status": "na",
           "summary": ""
         },
@@ -1882,11 +2300,11 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.27"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "5m ago"
+        "open_pr": {
+          "status": "na",
+          "summary": ""
         },
-        "art_config": {
+        "pr_ci": {
           "status": "na",
           "summary": ""
         },
@@ -1898,19 +2316,11 @@
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "1.27"
+          "summary": "11m ago"
         },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
-        },
-        "gomod_drift": {
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         }
@@ -1925,6 +2335,12 @@
           "in_sync": true
         }
       ],
+      "branch_checks": {
+        "total": 6,
+        "passing": 6,
+        "failing": [],
+        "pending": []
+      },
       "cves": null,
       "clean_scanned_at": "2026-12-15T07:31:00Z"
     },
@@ -1935,17 +2351,33 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
           "status": "ok",
+          "summary": "2 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
           "summary": ""
         },
         "ci_config": {
           "status": "ok",
           "summary": ""
         },
+        "config": {
+          "status": "ok",
+          "summary": ""
+        },
         "dep_sync": {
           "status": "warn",
           "summary": "0/6"
+        },
+        "go_version": {
+          "status": "ok",
+          "summary": "1.25.0 (tc 1.25.8)"
         },
         "gomod_drift": {
           "status": "na",
@@ -1955,31 +2387,27 @@
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
         },
-        "upstream_image": {
+        "open_pr": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "#81"
+        },
+        "pr_ci": {
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "na",
           "summary": ""
         },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#81"
-        },
         "rebasebot": {
           "status": "ok",
           "summary": ""
         },
-        "go_version": {
+        "upstream_image": {
           "status": "ok",
-          "summary": "1.25.0 (tc 1.25.8)"
+          "summary": "11m ago"
         },
         "upstream_sync": {
-          "status": "na",
-          "summary": ""
-        },
-        "art_config": {
           "status": "na",
           "summary": ""
         }
@@ -4220,6 +4648,14 @@
           ]
         },
         {
+          "module": "https://github.com/openshift/velero.git",
+          "org": "openshift",
+          "repo": "velero",
+          "have": "56ba9c6f9c7f",
+          "head": "",
+          "in_sync": false
+        },
+        {
           "module": "https://github.com/openshift/restic.git",
           "org": "openshift",
           "repo": "restic",
@@ -5236,14 +5672,6 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             }
           ]
-        },
-        {
-          "module": "https://github.com/openshift/velero.git",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "56ba9c6f9c7f",
-          "head": "",
-          "in_sync": false
         }
       ],
       "issues": [
@@ -5252,6 +5680,25 @@
           "message": "could not resolve 2 internal dep(s)"
         }
       ],
+      "pr_checks": {
+        "pr": 81,
+        "total": 1,
+        "passing": 0,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-must-gather+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-dev",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
+      "branch_checks": {
+        "total": 2,
+        "passing": 2,
+        "failing": [],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 9,
@@ -5332,11 +5779,23 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "config": {
+        "art_config": {
+          "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
           "status": "ok",
+          "summary": "28 passing"
+        },
+        "branch_e2e": {
+          "status": "na",
           "summary": ""
         },
         "ci_config": {
+          "status": "ok",
+          "summary": ""
+        },
+        "config": {
           "status": "ok",
           "summary": ""
         },
@@ -5344,33 +5803,9 @@
           "status": "fail",
           "summary": "0/4"
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "4m ago"
-        },
-        "art_config": {
-          "status": "na",
-          "summary": ""
-        },
-        "productized": {
-          "status": "na",
-          "summary": ""
-        },
-        "open_pr": {
-          "status": "ok",
-          "summary": "#234"
-        },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
-        },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
         },
         "gomod_drift": {
           "status": "na",
@@ -5379,6 +5814,30 @@
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.25"
+        },
+        "open_pr": {
+          "status": "ok",
+          "summary": "#234"
+        },
+        "pr_ci": {
+          "status": "fail",
+          "summary": "1 failing"
+        },
+        "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
+          "status": "na",
+          "summary": ""
         }
       },
       "dep_syncs": [
@@ -8285,6 +8744,25 @@
           "message": "4 internal dep(s) out of sync"
         }
       ],
+      "pr_checks": {
+        "pr": 234,
+        "total": 12,
+        "passing": 11,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Foadp-cli+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-dev",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
+      "branch_checks": {
+        "total": 28,
+        "passing": 28,
+        "failing": [],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 12,
@@ -8386,29 +8864,33 @@
       "skip": false,
       "upstream": "",
       "checks": {
-        "open_pr": {
+        "art_config": {
           "status": "na",
+          "summary": ""
+        },
+        "branch_ci": {
+          "status": "fail",
+          "summary": "1 failing"
+        },
+        "branch_e2e": {
+          "status": "na",
+          "summary": ""
+        },
+        "ci_config": {
+          "status": "ok",
           "summary": ""
         },
         "config": {
           "status": "ok",
           "summary": ""
         },
-        "rebasebot": {
-          "status": "ok",
-          "summary": ""
+        "dep_sync": {
+          "status": "fail",
+          "summary": "0/2"
         },
         "go_version": {
           "status": "ok",
           "summary": "1.26.0"
-        },
-        "ci_config": {
-          "status": "ok",
-          "summary": ""
-        },
-        "upstream_sync": {
-          "status": "na",
-          "summary": ""
         },
         "gomod_drift": {
           "status": "na",
@@ -8418,19 +8900,27 @@
           "status": "na",
           "summary": ""
         },
-        "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+        "open_pr": {
+          "status": "na",
+          "summary": ""
         },
-        "upstream_image": {
-          "status": "ok",
-          "summary": "4m ago"
-        },
-        "art_config": {
+        "pr_ci": {
           "status": "na",
           "summary": ""
         },
         "productized": {
+          "status": "na",
+          "summary": ""
+        },
+        "rebasebot": {
+          "status": "ok",
+          "summary": ""
+        },
+        "upstream_image": {
+          "status": "ok",
+          "summary": "11m ago"
+        },
+        "upstream_sync": {
           "status": "na",
           "summary": ""
         }
@@ -9635,6 +10125,18 @@
           "message": "2 internal dep(s) out of sync"
         }
       ],
+      "branch_checks": {
+        "total": 13,
+        "passing": 12,
+        "failing": [
+          {
+            "name": "branch-ci-migtools-kubevirt-datamover-plugin-oadp-dev-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-kubevirt-datamover-plugin-oadp-dev-images/2123432953823367168",
+            "e2e": false
+          }
+        ],
+        "pending": []
+      },
       "cves": {
         "critical": 0,
         "high": 4,
