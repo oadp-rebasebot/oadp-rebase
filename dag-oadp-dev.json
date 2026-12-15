@@ -420,7 +420,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -439,14 +439,14 @@
           "upstream": "v0.54.0"
         },
         {
-          "module": "golang.org/x/image",
-          "downstream": "v0.43.0",
-          "upstream": "v0.44.0"
-        },
-        {
           "module": "golang.org/x/text",
           "downstream": "v0.38.0",
           "upstream": "v0.40.0"
+        },
+        {
+          "module": "golang.org/x/image",
+          "downstream": "v0.43.0",
+          "upstream": "v0.44.0"
         }
       ],
       "issues": [
@@ -683,7 +683,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -789,7 +789,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -922,7 +922,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1369,8 +1369,8 @@
           "summary": ""
         },
         "branch_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "ok",
+          "summary": "2 passing"
         },
         "branch_e2e": {
           "status": "fail",
@@ -1418,7 +1418,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1445,14 +1445,8 @@
       ],
       "branch_checks": {
         "total": 2,
-        "passing": 1,
-        "failing": [
-          {
-            "name": "branch-ci-openshift-oadp-operator-oadp-dev-images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-oadp-operator-oadp-dev-images/2131286301440217088",
-            "e2e": false
-          }
-        ],
+        "passing": 2,
+        "failing": [],
         "pending": []
       },
       "branch_e2e": {
@@ -1601,7 +1595,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1620,9 +1614,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/aws/aws-sdk-go-v2",
-          "downstream": "v1.41.12",
-          "upstream": "v1.48.0"
+          "module": "github.com/aws/aws-sdk-go-v2/config",
+          "downstream": "v1.32.17",
+          "upstream": "v1.33.21"
         },
         {
           "module": "github.com/aws/aws-sdk-go-v2/service/s3",
@@ -1635,9 +1629,9 @@
           "upstream": "v1.28.9"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2/config",
-          "downstream": "v1.32.17",
-          "upstream": "v1.33.21"
+          "module": "github.com/aws/aws-sdk-go-v2",
+          "downstream": "v1.41.12",
+          "upstream": "v1.48.0"
         }
       ],
       "issues": [
@@ -1726,7 +1720,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1814,7 +1808,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1908,7 +1902,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1968,8 +1962,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
+          "status": "fail",
+          "summary": "1/2"
         },
         "go_version": {
           "status": "ok",
@@ -2001,7 +1995,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2014,8 +2008,18 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "173acb6f5b10d0f25473053feb7b71fb50953597",
-          "in_sync": true
+          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
+              "message": "Only reconcile OADP CRs in the operator namespace"
+            },
+            {
+              "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+              "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/velero",
@@ -2030,6 +2034,10 @@
         {
           "severity": "error",
           "message": "no ci-operator config for branch oadp-dev in openshift/release"
+        },
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -2075,8 +2083,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "2/2"
+          "status": "fail",
+          "summary": "1/2"
         },
         "go_version": {
           "status": "ok",
@@ -2108,7 +2116,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2121,8 +2129,18 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "173acb6f5b10d0f25473053feb7b71fb50953597",
-          "in_sync": true
+          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
+              "message": "Only reconcile OADP CRs in the operator namespace"
+            },
+            {
+              "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+              "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/velero",
@@ -2131,6 +2149,12 @@
           "have": "ae5f22326f18",
           "head": "ae5f22326f18d71875ac5cdaef2b21f47bf4c28c",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -2231,7 +2255,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2318,7 +2342,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2405,7 +2429,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2632,17 +2656,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "d68148204751",
-          "head": "173acb6f5b10d0f25473053feb7b71fb50953597",
+          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "9d5199e88d747ccd256801040076e2b376c3afb5",
-              "message": "Add restore-from-CBT-backup e2e coverage, plus phase 4/5 scaffolds"
-            },
-            {
-              "sha": "d05bd58f1f25d4af23a40373cc778c3e88793730",
-              "message": "Fix CodeRabbit findings: rollout check, checkpointName, image-override gate"
-            },
             {
               "sha": "9b06540d208fe2469df2cd7e2f0832248c4dd2f6",
               "message": "Sync kubevirt-datamover-controller RBAC for DataDownload/restore support"
@@ -3634,6 +3650,14 @@
             {
               "sha": "173acb6f5b10d0f25473053feb7b71fb50953597",
               "message": "Merge pull request #2566 from oadp-rebasebot/rebase-bot-oadp-dev"
+            },
+            {
+              "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
+              "message": "Only reconcile OADP CRs in the operator namespace"
+            },
+            {
+              "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+              "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
             }
           ]
         },
@@ -4646,6 +4670,14 @@
               "message": "Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev"
             }
           ]
+        },
+        {
+          "module": "https://github.com/openshift/velero.git",
+          "org": "openshift",
+          "repo": "velero",
+          "have": "56ba9c6f9c7f",
+          "head": "",
+          "in_sync": false
         },
         {
           "module": "https://github.com/openshift/restic.git",
@@ -5664,14 +5696,6 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             }
           ]
-        },
-        {
-          "module": "https://github.com/openshift/velero.git",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "56ba9c6f9c7f",
-          "head": "",
-          "in_sync": false
         }
       ],
       "issues": [
@@ -5833,7 +5857,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5928,17 +5952,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "110aad0fbb45",
-          "head": "173acb6f5b10d0f25473053feb7b71fb50953597",
+          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "7ca782705bacfeb82d781a9173700e6614998073",
-              "message": "UPSTREAM: <drop>: make bundle update"
-            },
-            {
-              "sha": "6791056cd1257ed027dd9ebfa7d22504ef865c80",
-              "message": "Add multi-PVC VM e2e scaffolding for kubevirt-datamover"
-            },
             {
               "sha": "c2cd28ec166353f59448e0a06749e6da7e979d7c",
               "message": "Add incremental-sequence e2e coverage for kubevirt-datamover"
@@ -6930,6 +6946,14 @@
             {
               "sha": "173acb6f5b10d0f25473053feb7b71fb50953597",
               "message": "Merge pull request #2566 from oadp-rebasebot/rebase-bot-oadp-dev"
+            },
+            {
+              "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
+              "message": "Only reconcile OADP CRs in the operator namespace"
+            },
+            {
+              "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+              "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
             }
           ]
         },
@@ -8918,7 +8942,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
