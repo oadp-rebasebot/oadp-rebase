@@ -46,8 +46,8 @@ stage_and_commit(){
             git diff --cached --name-only -- vendor/
         fi
     fi
-    if [[ -n $(git status --porcelain) ]]; then
-        git add -A
+    git add -A
+    if ! git diff --cached --quiet; then
         git commit "${author_flag[@]}" -q -m "UPSTREAM: <drop>: Updating go modules"
     fi
 }
