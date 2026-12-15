@@ -52,8 +52,8 @@ stage_and_commit(){
         author_flag=(--author="$REBASEBOT_GIT_USERNAME <$REBASEBOT_GIT_EMAIL>")
     fi
 
-    if [[ -n $(git status --porcelain) ]]; then
-        git add -A
+    git add -A
+    if ! git diff --cached --quiet; then
         git commit "${author_flag[@]}" -q -m "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
     fi
 }
