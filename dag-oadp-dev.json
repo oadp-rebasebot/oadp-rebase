@@ -683,7 +683,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -789,7 +789,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -922,7 +922,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1369,8 +1369,8 @@
           "summary": ""
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "2 passing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "fail",
@@ -1445,9 +1445,15 @@
       ],
       "branch_checks": {
         "total": 2,
-        "passing": 2,
+        "passing": 1,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-openshift-oadp-operator-oadp-dev-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-oadp-operator-oadp-dev-images/2132973403282345984",
+            "e2e": false
+          }
+        ]
       },
       "branch_e2e": {
         "total": 10,
@@ -1595,7 +1601,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1614,9 +1620,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/aws/aws-sdk-go-v2",
-          "downstream": "v1.41.12",
-          "upstream": "v1.48.0"
+          "module": "github.com/aws/aws-sdk-go-v2/config",
+          "downstream": "v1.32.17",
+          "upstream": "v1.33.21"
         },
         {
           "module": "github.com/aws/aws-sdk-go-v2/service/s3",
@@ -1624,9 +1630,9 @@
           "upstream": "v1.116.0"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2/config",
-          "downstream": "v1.32.17",
-          "upstream": "v1.33.21"
+          "module": "github.com/aws/aws-sdk-go-v2",
+          "downstream": "v1.41.12",
+          "upstream": "v1.48.0"
         },
         {
           "module": "github.com/aws/smithy-go",
@@ -1808,7 +1814,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1902,7 +1908,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1995,7 +2001,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2008,7 +2014,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "head": "eeff4ac490b76e67a6f23be435475519b334b7e1",
           "in_sync": false,
           "commits": [
             {
@@ -2018,6 +2024,14 @@
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
               "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            },
+            {
+              "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
+              "message": "Sync NAC CRDs for Velero 1.19 fields"
+            },
+            {
+              "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
+              "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             }
           ]
         },
@@ -2129,7 +2143,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "head": "eeff4ac490b76e67a6f23be435475519b334b7e1",
           "in_sync": false,
           "commits": [
             {
@@ -2139,6 +2153,14 @@
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
               "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            },
+            {
+              "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
+              "message": "Sync NAC CRDs for Velero 1.19 fields"
+            },
+            {
+              "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
+              "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             }
           ]
         },
@@ -2255,7 +2277,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2342,7 +2364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2429,7 +2451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2656,17 +2678,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "d68148204751",
-          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "head": "eeff4ac490b76e67a6f23be435475519b334b7e1",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "9b06540d208fe2469df2cd7e2f0832248c4dd2f6",
-              "message": "Sync kubevirt-datamover-controller RBAC for DataDownload/restore support"
-            },
-            {
-              "sha": "029121911de9cd6385fd32b825a0ba4be9070886",
-              "message": "Add kubevirt#18724 VMB-finalizer workaround, fix VMB-status race, pin to plugin PR #44"
-            },
             {
               "sha": "c300f007147bc658c7457302770f520c97531a0a",
               "message": "Regenerate bundle to fix RBAC drift from oadp-dev rebase conflict"
@@ -3658,6 +3672,14 @@
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
               "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            },
+            {
+              "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
+              "message": "Sync NAC CRDs for Velero 1.19 fields"
+            },
+            {
+              "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
+              "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             }
           ]
         },
@@ -4670,6 +4692,14 @@
               "message": "Merge pull request #609 from oadp-rebasebot/rebase-bot-oadp-dev"
             }
           ]
+        },
+        {
+          "module": "https://github.com/openshift/velero.git",
+          "org": "openshift",
+          "repo": "velero",
+          "have": "56ba9c6f9c7f",
+          "head": "",
+          "in_sync": false
         },
         {
           "module": "https://github.com/openshift/restic.git",
@@ -5688,14 +5718,6 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             }
           ]
-        },
-        {
-          "module": "https://github.com/openshift/velero.git",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "56ba9c6f9c7f",
-          "head": "",
-          "in_sync": false
         }
       ],
       "issues": [
@@ -5857,7 +5879,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5952,17 +5974,9 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "110aad0fbb45",
-          "head": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
+          "head": "eeff4ac490b76e67a6f23be435475519b334b7e1",
           "in_sync": false,
           "commits": [
-            {
-              "sha": "c2cd28ec166353f59448e0a06749e6da7e979d7c",
-              "message": "Add incremental-sequence e2e coverage for kubevirt-datamover"
-            },
-            {
-              "sha": "db40ba2d5110ad9d70a2ab1145bd17a98d70200b",
-              "message": "Fix CodeRabbit findings on incremental-sequence e2e coverage"
-            },
             {
               "sha": "d766a78e6455754b0b0e6cb3a82e122126c72d3c",
               "message": "Use utilruntime.Must for e2e scheme registration"
@@ -6954,6 +6968,14 @@
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
               "message": "Merge pull request #2569 from shubham-pampattiwar/fix/dpt-pvc-namespace"
+            },
+            {
+              "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
+              "message": "Sync NAC CRDs for Velero 1.19 fields"
+            },
+            {
+              "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
+              "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             }
           ]
         },
@@ -8942,7 +8964,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
