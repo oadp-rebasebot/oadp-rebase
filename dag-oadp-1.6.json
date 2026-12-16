@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -318,8 +318,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "56 passing"
+          "status": "warn",
+          "summary": "10 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -334,8 +334,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+          "status": "ok",
+          "summary": "2/2"
         },
         "go_version": {
           "status": "ok",
@@ -347,15 +347,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#622"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -367,7 +367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -379,108 +379,75 @@
           "module": "github.com/migtools/kopia",
           "org": "migtools",
           "repo": "kopia",
-          "have": "47fc4a34751a",
+          "have": "edc0f1c343b1",
           "head": "edc0f1c343b1238c4ac30c0df150d93195207780",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "c698479f7fdaedcd0f884769bf1193e83bf1591d",
-              "message": "ci: disable quay binaries push workflow"
-            },
-            {
-              "sha": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-              "message": "Merge pull request #62 from migtools/ci/disable-quay-push-1.6"
-            },
-            {
-              "sha": "870faaef8bc059aeca12886e30c7b344a0a9b79e",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "9582f78fbeb0635925bad9b049a2c38e374cfc74",
-              "message": "Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "0b8155cc459453bebdc7c23783657c82204ee2f5",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "3e62d15b4ad99ff69dc013100344bb19a3e611be",
-              "message": "Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1"
-            },
-            {
-              "sha": "214a888b4d62d9e3f3235fe93532eb63fadaa334",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "edc0f1c343b1238c4ac30c0df150d93195207780",
-              "message": "Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1"
-            }
-          ]
+          "in_sync": true
         },
         {
           "module": "https://github.com/openshift/restic",
           "org": "openshift",
           "repo": "restic",
-          "have": "616512f2dee8",
+          "have": "ad8af5afc382",
           "head": "ad8af5afc382decd513825d613fdbf871a30a5fb",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "31e761b3436d1627e607df3d46dace9e9bd15382",
-              "message": "ci: disable upstream tests workflow"
-            },
-            {
-              "sha": "e808d4d5a3b2033a4163cf7b9b97717fc61c0c2a",
-              "message": "Merge pull request #76 from kaovilai/ci/disable-tests-workflow-oadp-1.6"
-            },
-            {
-              "sha": "d8ed74e5fbb5320a4e4c6a351e03677269d87e4c",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "30ea6052087d2915cc61d6a8622941f063d3768e",
-              "message": "Merge pull request #83 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261210-1"
-            },
-            {
-              "sha": "9a6cff94549f17ed031b143b427c82a851df511a",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "ad8af5afc382decd513825d613fdbf871a30a5fb",
-              "message": "Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1"
-            }
-          ]
+          "in_sync": true
         }
       ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "2 internal dep(s) out of sync"
-        }
-      ],
-      "pr_checks": {
-        "pr": 622,
-        "total": 68,
-        "passing": 59,
+      "branch_checks": {
+        "total": 56,
+        "passing": 46,
         "failing": [],
         "pending": [
           {
-            "name": "ci/prow/e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/622/pull-ci-openshift-velero-oadp-1.6-e2e-test-aws/2133123865457463296",
+            "name": "run-e2e-test (1.35.8, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390121586",
             "e2e": true
           },
           {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
-            "e2e": false
+            "name": "run-e2e-test (1.34.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390121684",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390121831",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390121933",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390121864",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390122105",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390122153",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390122202",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390122219",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49787313678/job/153390122127",
+            "e2e": true
           }
         ]
-      },
-      "branch_checks": {
-        "total": 56,
-        "passing": 56,
-        "failing": [],
-        "pending": []
       },
       "cves": {
         "critical": 0,
@@ -582,7 +549,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -595,7 +562,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -621,6 +588,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -715,7 +698,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -728,7 +711,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -754,6 +737,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -855,7 +854,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -868,7 +867,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -894,6 +893,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -1155,7 +1170,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1168,7 +1183,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -1194,6 +1209,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -1288,7 +1319,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1301,7 +1332,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -1327,6 +1358,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -1422,7 +1469,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1435,7 +1482,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -1461,6 +1508,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -1562,7 +1625,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1575,7 +1638,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -1601,6 +1664,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -1702,7 +1781,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1793,7 +1872,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -1819,6 +1898,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -1913,7 +2008,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2004,7 +2099,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2030,6 +2125,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -2166,7 +2277,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2179,7 +2290,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2205,6 +2316,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -2313,7 +2440,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2326,7 +2453,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2352,6 +2479,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
@@ -2446,7 +2589,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2545,7 +2688,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2571,6 +2714,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -2579,7 +2738,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2605,6 +2764,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -2775,7 +2950,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2874,7 +3049,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -2900,6 +3075,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -3036,7 +3227,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "59m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3057,7 +3248,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
+          "head": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
           "in_sync": false,
           "commits": [
             {
@@ -3083,6 +3274,22 @@
             {
               "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
               "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
+            },
+            {
+              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
+              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
+            },
+            {
+              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
+              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         }
