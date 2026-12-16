@@ -205,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -285,7 +285,7 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#118"
+          "summary": "#119"
         },
         "pr_ci": {
           "status": "fail",
@@ -301,7 +301,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -387,17 +387,23 @@
         }
       ],
       "pr_checks": {
-        "pr": 118,
+        "pr": 119,
         "total": 4,
-        "passing": 2,
+        "passing": 1,
         "failing": [
           {
             "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkubevirt-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkubevirt-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkubevirt-velero-plugin%2Foadp-1.4%2F20261216-1",
             "e2e": false
           }
         ],
-        "pending": []
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-velero-plugin/119/pull-ci-migtools-kubevirt-velero-plugin-oadp-1.4-images/2133171055718567936",
+            "e2e": false
+          }
+        ]
       },
       "branch_checks": {
         "total": 3,
@@ -407,9 +413,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 3,
+        "fixable": 3,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-78661",
@@ -417,6 +423,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -467,7 +487,7 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#2575"
+          "summary": "#2576"
         },
         "pr_ci": {
           "status": "fail",
@@ -483,7 +503,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -595,50 +615,25 @@
         }
       ],
       "pr_checks": {
-        "pr": 2575,
-        "total": 11,
-        "passing": 2,
+        "pr": 2576,
+        "total": 4,
+        "passing": 0,
         "failing": [
           {
             "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Foadp-operator%2Foadp-1.4%2F20261216-1",
             "e2e": false
           }
         ],
         "pending": [
           {
-            "name": "ci/prow/4.18-ci-index",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-ci-index/2133169586999136256",
+            "name": "make-test_submitcoverage",
+            "url": "https://github.com/openshift/oadp-operator/actions/runs/49792373876/job/153402978431",
             "e2e": false
           },
           {
-            "name": "ci/prow/4.18-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws/2133169587032690688",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/4.18-e2e-test-cli-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws/2133169587074633728",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/4.18-images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-images/2133169587133353984",
-            "e2e": false
-          },
-          {
-            "name": "ci/prow/ci-bundle-oadp-operator-bundle",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-ci-bundle-oadp-operator-bundle/2133169587158519808",
-            "e2e": false
-          },
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-images/2133169587192074240",
-            "e2e": false
-          },
-          {
-            "name": "ci/prow/unit-test",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-unit-test/2133169587225628672",
+            "name": "podman-build",
+            "url": "https://github.com/openshift/oadp-operator/actions/runs/49792373876/job/153402979268",
             "e2e": false
           }
         ]
@@ -670,9 +665,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 3,
-        "fixable": 3,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 5,
+        "fixable": 5,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -694,6 +689,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -745,11 +754,11 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#199"
+          "summary": "#200"
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "warn",
+          "summary": "2 pending"
         },
         "productized": {
           "status": "ok",
@@ -761,7 +770,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -847,25 +856,19 @@
         }
       ],
       "pr_checks": {
-        "pr": 199,
-        "total": 5,
+        "pr": 200,
+        "total": 4,
         "passing": 1,
-        "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-aws+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
-            "e2e": false
-          }
-        ],
+        "failing": [],
         "pending": [
           {
             "name": "ci/prow/e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-aws/199/pull-ci-openshift-velero-plugin-for-aws-oadp-1.4-e2e-test-aws/2133168753783869440",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-aws/200/pull-ci-openshift-velero-plugin-for-aws-oadp-1.4-e2e-test-aws/2133171707370803200",
             "e2e": true
           },
           {
             "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-aws/199/pull-ci-openshift-velero-plugin-for-aws-oadp-1.4-images/2133168753846784000",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-aws/200/pull-ci-openshift-velero-plugin-for-aws-oadp-1.4-images/2133171707400163328",
             "e2e": false
           }
         ]
@@ -878,9 +881,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 3,
+        "fixable": 3,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-78661",
@@ -888,6 +891,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -954,7 +971,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1071,9 +1088,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 3,
+        "fixable": 3,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-78661",
@@ -1081,6 +1098,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -1132,11 +1163,11 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#201"
+          "summary": "#202"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -1148,7 +1179,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1234,14 +1265,20 @@
         }
       ],
       "pr_checks": {
-        "pr": 201,
+        "pr": 202,
         "total": 4,
-        "passing": 2,
-        "failing": [],
-        "pending": [
+        "passing": 1,
+        "failing": [
           {
             "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-microsoft-azure+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-microsoft-azure+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fvelero-plugin-for-microsoft-azure%2Foadp-1.4%2F20261216-1",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-microsoft-azure/202/pull-ci-openshift-velero-plugin-for-microsoft-azure-oadp-1.4-images/2133171661015355392",
             "e2e": false
           }
         ]
@@ -1254,9 +1291,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 3,
+        "fixable": 3,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-78661",
@@ -1264,6 +1301,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -1315,7 +1366,7 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#201"
+          "summary": "#202"
         },
         "pr_ci": {
           "status": "fail",
@@ -1331,7 +1382,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1417,20 +1468,20 @@
         }
       ],
       "pr_checks": {
-        "pr": 201,
+        "pr": 202,
         "total": 3,
         "passing": 0,
         "failing": [
           {
             "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-gcp+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-gcp+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fvelero-plugin-for-gcp%2Foadp-1.4%2F20261216-1",
             "e2e": false
           }
         ],
         "pending": [
           {
             "name": "Run CI",
-            "url": "https://github.com/openshift/velero-plugin-for-gcp/actions/runs/49791556492/job/153400191299",
+            "url": "https://github.com/openshift/velero-plugin-for-gcp/actions/runs/49792341692/job/153402870296",
             "e2e": false
           }
         ]
@@ -1443,9 +1494,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 4,
+        "fixable": 4,
+        "scanned_at": "2026-12-16T12:05:09Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -1460,6 +1511,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -1526,7 +1591,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1771,7 +1836,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2110,7 +2175,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "just now"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2259,6 +2324,47 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [],
-  "cve_generated_at": "2026-12-16T08:06:03Z"
+  "cve_prs": [
+    {
+      "org": "migtools",
+      "repo": "kubevirt-velero-plugin",
+      "number": 119,
+      "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
+      "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/119",
+      "created": "2026-12-16"
+    },
+    {
+      "org": "openshift",
+      "repo": "oadp-operator",
+      "number": 2576,
+      "title": "fix(deps): Fix 5 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, ...)",
+      "url": "https://github.com/openshift/oadp-operator/pull/2576",
+      "created": "2026-12-16"
+    },
+    {
+      "org": "openshift",
+      "repo": "velero-plugin-for-aws",
+      "number": 200,
+      "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
+      "url": "https://github.com/openshift/velero-plugin-for-aws/pull/200",
+      "created": "2026-12-16"
+    },
+    {
+      "org": "openshift",
+      "repo": "velero-plugin-for-microsoft-azure",
+      "number": 202,
+      "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
+      "url": "https://github.com/openshift/velero-plugin-for-microsoft-azure/pull/202",
+      "created": "2026-12-16"
+    },
+    {
+      "org": "openshift",
+      "repo": "velero-plugin-for-gcp",
+      "number": 202,
+      "title": "fix(deps): Fix 4 CVEs (CVE-2026-116587, CVE-2026-78661, CVE-2026-97044, ...)",
+      "url": "https://github.com/openshift/velero-plugin-for-gcp/pull/202",
+      "created": "2026-12-16"
+    }
+  ],
+  "cve_generated_at": "2026-12-16T12:05:09Z"
 }
