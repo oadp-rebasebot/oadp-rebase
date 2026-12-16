@@ -192,8 +192,8 @@
           "summary": "#621"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "5 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -205,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -258,34 +258,230 @@
       ],
       "pr_checks": {
         "pr": 621,
-        "total": 13,
-        "passing": 6,
-        "failing": [],
+        "total": 63,
+        "passing": 17,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "e2e": false
+          }
+        ],
         "pending": [
           {
-            "name": "Run CI",
-            "url": "https://github.com/openshift/velero/actions/runs/49749678789/job/153257708473",
-            "e2e": false
+            "name": "run-e2e-test (1.23.17, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769316",
+            "e2e": true
           },
           {
-            "name": "Run Linter Check",
-            "url": "https://github.com/openshift/velero/actions/runs/49749678731/job/153257708526",
-            "e2e": false
+            "name": "run-e2e-test (1.23.17, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769358",
+            "e2e": true
           },
           {
-            "name": "build",
-            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153257708434",
-            "e2e": false
+            "name": "run-e2e-test (1.23.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769350",
+            "e2e": true
           },
           {
-            "name": "crd-check (1.24.17)",
-            "url": "https://github.com/openshift/velero/actions/runs/49749678618/job/153258929581",
-            "e2e": false
+            "name": "run-e2e-test (1.23.17, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769336",
+            "e2e": true
           },
           {
-            "name": "crd-check (1.25.16)",
-            "url": "https://github.com/openshift/velero/actions/runs/49749678618/job/153258929489",
-            "e2e": false
+            "name": "run-e2e-test (1.23.17, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769275",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.23.17, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769373",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769425",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769396",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769416",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769361",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769323",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769643",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.24.17, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769473",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769476",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769450",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769363",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769632",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, NamespaceMapping\\]\\[Single\\]\\[Restic|NamespaceMapping\\]\\[Multiple\\]\\[Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769314",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769339",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769472",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769482",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769445",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769501",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769508",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769403",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.13, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769477",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.10, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769483",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.10, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769490",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.10, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769589",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.10, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769579",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.10, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769639",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769522",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769517",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769738",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769760",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769642",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.6, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769791",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, Basic\\]\\[ClusterResource)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769656",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, ResourceFiltering)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769688",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, ResourceModifier|Backups|PrivilegesMgmt\\]\\[SSR)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769722",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, Schedule\\]\\[OrderedResources)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769682",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, Basic\\]\\[Nodeport)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769803",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.1, Basic\\]\\[StorageClass)",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153260769700",
+            "e2e": true
           }
         ]
       },
@@ -360,7 +556,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -517,7 +713,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -734,7 +930,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -891,7 +1087,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1049,7 +1245,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1207,7 +1403,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1371,7 +1567,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1604,7 +1800,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1919,7 +2115,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "12m ago"
         },
         "upstream_sync": {
           "status": "na",
