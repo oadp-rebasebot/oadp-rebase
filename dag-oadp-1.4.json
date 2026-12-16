@@ -225,8 +225,8 @@
           "summary": "#619"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -301,16 +301,17 @@
         "pr": 619,
         "total": 65,
         "passing": 61,
-        "failing": [],
-        "pending": [
-          {
-            "name": "ci/prow/e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/619/pull-ci-openshift-velero-oadp-1.4-e2e-test-aws/2133001039090028544",
-            "e2e": true
-          },
+        "failing": [
           {
             "name": "tide",
             "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/619/pull-ci-openshift-velero-oadp-1.4-images/2133051537541304320",
             "e2e": false
           }
         ]
@@ -482,8 +483,8 @@
           "summary": "4 passing"
         },
         "branch_e2e": {
-          "status": "warn",
-          "summary": "1/2 passing"
+          "status": "fail",
+          "summary": "1/2 failing"
         },
         "ci_config": {
           "status": "ok",
@@ -610,18 +611,18 @@
       },
       "branch_e2e": {
         "total": 2,
-        "passing": 1,
-        "failing": 0,
+        "passing": 0,
+        "failing": 1,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-15T04:01:13Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2132687386453217280"
+            "result": "PENDING",
+            "started": "2026-12-16T04:01:13Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2133049766643240960"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "FAILURE",
             "started": "2026-12-16T02:01:12Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic/2133019569000812544"
           }
@@ -1579,48 +1580,6 @@
           ]
         },
         {
-          "module": "https://github.com/openshift/velero",
-          "org": "openshift",
-          "repo": "velero",
-          "have": "872792ffd31c",
-          "head": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "ac548065ea39a3f0a8883245e5fda0384b9e34a3",
-              "message": "UPSTREAM: <carry>: Fix non-constant format string go vet violations"
-            },
-            {
-              "sha": "142a1dc71ceacb79b92c716de8d1fcecb833cba3",
-              "message": "Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings"
-            },
-            {
-              "sha": "b7e237f1356443f76f5beb37c9a3755fb59df7a2",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "7b231f53d653471cc1fe4e70bc1480078bb4de97",
-              "message": "Merge pull request #612 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.4"
-            },
-            {
-              "sha": "2a9d2a6764b432820aa66206f7b525c37780f55e",
-              "message": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations"
-            },
-            {
-              "sha": "fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2",
-              "message": "Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive"
-            },
-            {
-              "sha": "755f3e186082515364257ffd0bdab3ba7db630a0",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
-              "message": "Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1"
-            }
-          ]
-        },
-        {
           "module": "https://github.com/migtools/kopia",
           "org": "migtools",
           "repo": "kopia",
@@ -1661,6 +1620,48 @@
             {
               "sha": "e18d2b89334df49b983b90170dc951adfdc9fbae",
               "message": "Merge pull request #86 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261215-1"
+            }
+          ]
+        },
+        {
+          "module": "https://github.com/openshift/velero",
+          "org": "openshift",
+          "repo": "velero",
+          "have": "872792ffd31c",
+          "head": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "ac548065ea39a3f0a8883245e5fda0384b9e34a3",
+              "message": "UPSTREAM: <carry>: Fix non-constant format string go vet violations"
+            },
+            {
+              "sha": "142a1dc71ceacb79b92c716de8d1fcecb833cba3",
+              "message": "Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings"
+            },
+            {
+              "sha": "b7e237f1356443f76f5beb37c9a3755fb59df7a2",
+              "message": "dnf install/reinstall on one line"
+            },
+            {
+              "sha": "7b231f53d653471cc1fe4e70bc1480078bb4de97",
+              "message": "Merge pull request #612 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.4"
+            },
+            {
+              "sha": "2a9d2a6764b432820aa66206f7b525c37780f55e",
+              "message": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations"
+            },
+            {
+              "sha": "fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2",
+              "message": "Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive"
+            },
+            {
+              "sha": "755f3e186082515364257ffd0bdab3ba7db630a0",
+              "message": "Fix 3 CVEs"
+            },
+            {
+              "sha": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
+              "message": "Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1"
             }
           ]
         }
