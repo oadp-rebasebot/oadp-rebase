@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -310,8 +310,8 @@
       "branch": "oadp-1.6",
       "wave": 2,
       "skip": false,
-      "upstream": "velero-io/velero @ v1.18.4",
-      "upstream_behind_by": 0,
+      "upstream": "velero-io/velero @ v1.18.5",
+      "upstream_behind_by": 18,
       "checks": {
         "art_config": {
           "status": "ok",
@@ -342,20 +342,20 @@
           "summary": "1.26.0"
         },
         "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "5"
         },
         "konflux": {
           "status": "ok",
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#623"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "2 pending"
         },
         "productized": {
           "status": "ok",
@@ -367,11 +367,11 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -392,6 +392,61 @@
           "in_sync": true
         }
       ],
+      "gomod_drifts": [
+        {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.43.0",
+          "upstream": "v0.44.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.49.0",
+          "upstream": "v0.50.0"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "upstream https://github.com/velero-io/velero:v1.18.5 has 18 commit(s) not in openshift/velero:oadp-1.6"
+        },
+        {
+          "severity": "error",
+          "message": "5 direct deps downgraded vs upstream"
+        }
+      ],
+      "pr_checks": {
+        "pr": 623,
+        "total": 11,
+        "passing": 3,
+        "failing": [],
+        "pending": [
+          {
+            "name": "Run Linter Check",
+            "url": "https://github.com/openshift/velero/actions/runs/49910147089/job/153820943731",
+            "e2e": false
+          },
+          {
+            "name": "build",
+            "url": "https://github.com/openshift/velero/actions/runs/49910147292/job/153820912276",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 56,
         "passing": 56,
@@ -498,7 +553,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -647,7 +702,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -803,7 +858,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "32m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1062,8 +1117,8 @@
       "branch": "oadp-1.6",
       "wave": 3,
       "skip": false,
-      "upstream": "velero-io/velero-plugin-for-aws @ v1.14.4",
-      "upstream_behind_by": 0,
+      "upstream": "velero-io/velero-plugin-for-aws @ v1.14.5",
+      "upstream_behind_by": 4,
       "checks": {
         "art_config": {
           "status": "ok",
@@ -1119,11 +1174,11 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -1179,6 +1234,10 @@
         }
       ],
       "issues": [
+        {
+          "severity": "error",
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-aws:v1.14.5 has 4 commit(s) not in openshift/velero-plugin-for-aws:oadp-1.6"
+        },
         {
           "severity": "error",
           "message": "1 internal dep(s) out of sync"
@@ -1268,7 +1327,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1361,8 +1420,8 @@
       "branch": "oadp-1.6",
       "wave": 3,
       "skip": false,
-      "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.14.4",
-      "upstream_behind_by": 0,
+      "upstream": "velero-io/velero-plugin-for-microsoft-azure @ v1.14.5",
+      "upstream_behind_by": 5,
       "checks": {
         "art_config": {
           "status": "ok",
@@ -1418,11 +1477,11 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -1478,6 +1537,10 @@
         }
       ],
       "issues": [
+        {
+          "severity": "error",
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-microsoft-azure:v1.14.5 has 5 commit(s) not in openshift/velero-plugin-for-microsoft-azure:oadp-1.6"
+        },
         {
           "severity": "error",
           "message": "1 internal dep(s) out of sync"
@@ -1517,8 +1580,8 @@
       "branch": "oadp-1.6",
       "wave": 3,
       "skip": false,
-      "upstream": "velero-io/velero-plugin-for-gcp @ v1.14.4",
-      "upstream_behind_by": 0,
+      "upstream": "velero-io/velero-plugin-for-gcp @ v1.14.5",
+      "upstream_behind_by": 2,
       "checks": {
         "art_config": {
           "status": "ok",
@@ -1549,8 +1612,8 @@
           "summary": "1.26.0"
         },
         "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "1"
         },
         "konflux": {
           "status": "ok",
@@ -1574,11 +1637,11 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "diverged"
         }
       },
       "dep_syncs": [
@@ -1633,10 +1696,25 @@
           ]
         }
       ],
+      "gomod_drifts": [
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        }
+      ],
       "issues": [
         {
           "severity": "error",
+          "message": "upstream https://github.com/velero-io/velero-plugin-for-gcp:v1.14.5 has 2 commit(s) not in openshift/velero-plugin-for-gcp:oadp-1.6"
+        },
+        {
+          "severity": "error",
           "message": "1 internal dep(s) out of sync"
+        },
+        {
+          "severity": "error",
+          "message": "1 direct deps downgraded vs upstream"
         }
       ],
       "branch_checks": {
@@ -1730,7 +1808,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1957,7 +2035,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2226,7 +2304,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2389,7 +2467,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2538,7 +2616,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2899,7 +2977,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3176,7 +3254,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
