@@ -420,7 +420,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -429,14 +429,9 @@
       },
       "gomod_drifts": [
         {
-          "module": "github.com/asticode/go-astisub",
-          "downstream": "v0.41.0",
-          "upstream": "v0.42.0"
-        },
-        {
-          "module": "golang.org/x/image",
-          "downstream": "v0.43.0",
-          "upstream": "v0.44.0"
+          "module": "golang.org/x/text",
+          "downstream": "v0.38.0",
+          "upstream": "v0.40.0"
         },
         {
           "module": "golang.org/x/crypto",
@@ -444,9 +439,14 @@
           "upstream": "v0.54.0"
         },
         {
-          "module": "golang.org/x/text",
-          "downstream": "v0.38.0",
-          "upstream": "v0.40.0"
+          "module": "golang.org/x/image",
+          "downstream": "v0.43.0",
+          "upstream": "v0.44.0"
+        },
+        {
+          "module": "github.com/asticode/go-astisub",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
         }
       ],
       "issues": [
@@ -683,7 +683,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -789,7 +789,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -922,7 +922,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1418,7 +1418,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1595,7 +1595,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1619,14 +1619,14 @@
           "upstream": "v1.48.0"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
-          "downstream": "v1.101.0",
-          "upstream": "v1.116.0"
-        },
-        {
           "module": "github.com/aws/aws-sdk-go-v2/config",
           "downstream": "v1.32.17",
           "upstream": "v1.33.21"
+        },
+        {
+          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
+          "downstream": "v1.101.0",
+          "upstream": "v1.116.0"
         },
         {
           "module": "github.com/aws/smithy-go",
@@ -1720,7 +1720,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1808,7 +1808,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1902,7 +1902,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1995,7 +1995,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2124,7 +2124,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2271,7 +2271,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2358,7 +2358,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2445,7 +2445,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3619,8 +3619,8 @@
           "summary": ""
         },
         "branch_ci": {
-          "status": "warn",
-          "summary": "4 pending"
+          "status": "ok",
+          "summary": "12 passing"
         },
         "branch_e2e": {
           "status": "na",
@@ -3668,7 +3668,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3726,31 +3726,10 @@
         }
       ],
       "branch_checks": {
-        "total": 11,
-        "passing": 7,
+        "total": 12,
+        "passing": 12,
         "failing": [],
-        "pending": [
-          {
-            "name": "Test macOS (macos-15-intel, amd64, kubectl-oadp_darwin_amd64)",
-            "url": "https://github.com/migtools/oadp-cli/actions/runs/49888919975/job/153753669392",
-            "e2e": false
-          },
-          {
-            "name": "Test macOS (macos-latest, arm64, kubectl-oadp_darwin_arm64)",
-            "url": "https://github.com/migtools/oadp-cli/actions/runs/49888919975/job/153753669340",
-            "e2e": false
-          },
-          {
-            "name": "Test Windows (windows-latest, amd64, kubectl-oadp_windows_amd64.exe)",
-            "url": "https://github.com/migtools/oadp-cli/actions/runs/49888919975/job/153753669663",
-            "e2e": false
-          },
-          {
-            "name": "Test Windows (windows-11-arm, arm64, kubectl-oadp_windows_arm64.exe)",
-            "url": "https://github.com/migtools/oadp-cli/actions/runs/49888919975/job/153753669207",
-            "e2e": false
-          }
-        ]
+        "pending": []
       },
       "cves": {
         "critical": 0,
@@ -3907,7 +3886,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
