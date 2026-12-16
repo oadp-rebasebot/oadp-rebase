@@ -45,12 +45,12 @@
           "summary": ""
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#74"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "na",
@@ -69,41 +69,8 @@
           "summary": ""
         }
       },
-      "pr_checks": {
-        "pr": 74,
-        "total": 11,
-        "passing": 7,
-        "failing": [
-          {
-            "name": "Check PR Title",
-            "url": "https://github.com/migtools/kopia/actions/runs/49567539910/job/152623784911",
-            "e2e": false
-          }
-        ],
-        "pending": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkopia+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkopia%2Foadp-1.4%2F20261215-1",
-            "e2e": false
-          }
-        ]
-      },
-      "cves": {
-        "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T14:48:43Z",
-        "findings": [
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.7",
-            "fixed_version": "1.20.2"
-          }
-        ]
-      },
-      "clean_scanned_at": null
+      "cves": null,
+      "clean_scanned_at": "2026-12-16T08:02:46Z"
     },
     {
       "repo": "openshift/restic",
@@ -206,7 +173,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/2"
+          "summary": "0/2"
         },
         "go_version": {
           "status": "ok",
@@ -221,12 +188,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#621"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "4 pending"
         },
         "productized": {
           "status": "ok",
@@ -238,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -251,8 +218,18 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "7d05b94d812f",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
-          "in_sync": true
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
+            }
+          ]
         },
         {
           "module": "https://github.com/openshift/restic",
@@ -276,9 +253,37 @@
       "issues": [
         {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "2 internal dep(s) out of sync"
         }
       ],
+      "pr_checks": {
+        "pr": 621,
+        "total": 6,
+        "passing": 0,
+        "failing": [],
+        "pending": [
+          {
+            "name": "Run CI",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678789/job/153257708473",
+            "e2e": false
+          },
+          {
+            "name": "Run Linter Check",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678731/job/153257708526",
+            "e2e": false
+          },
+          {
+            "name": "build",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678806/job/153257708434",
+            "e2e": false
+          },
+          {
+            "name": "build-cli",
+            "url": "https://github.com/openshift/velero/actions/runs/49749678618/job/153257708437",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 51,
         "passing": 51,
@@ -350,7 +355,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -507,7 +512,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -578,7 +583,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "cac232fd9119",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": false,
           "commits": [
             {
@@ -588,6 +593,14 @@
             {
               "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
               "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
@@ -606,12 +619,12 @@
       },
       "branch_e2e": {
         "total": 2,
-        "passing": 0,
+        "passing": 1,
         "failing": 1,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-16T04:01:13Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2133049766643240960"
           },
@@ -716,7 +729,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -873,7 +886,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1031,7 +1044,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1189,7 +1202,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1353,7 +1366,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1432,7 +1445,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "cac232fd9119",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": false,
           "commits": [
             {
@@ -1442,6 +1455,14 @@
             {
               "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
               "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
@@ -1578,7 +1599,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1657,7 +1678,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "cac232fd9119",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": false,
           "commits": [
             {
@@ -1667,6 +1688,14 @@
             {
               "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
               "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         },
@@ -1759,7 +1788,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "cac232fd9119",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": false,
           "commits": [
             {
@@ -1769,6 +1798,14 @@
             {
               "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
               "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
@@ -1877,7 +1914,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1948,7 +1985,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "cac232fd9119",
-          "head": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": false,
           "commits": [
             {
@@ -1958,6 +1995,14 @@
             {
               "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
               "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
@@ -2006,15 +2051,6 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [
-    {
-      "org": "migtools",
-      "repo": "kopia",
-      "number": 74,
-      "title": "Fix CVE-2026-116591",
-      "url": "https://github.com/migtools/kopia/pull/74",
-      "created": "2026-12-15"
-    }
-  ],
-  "cve_generated_at": "2026-12-15T15:03:04Z"
+  "cve_prs": [],
+  "cve_generated_at": "2026-12-16T08:02:46Z"
 }
