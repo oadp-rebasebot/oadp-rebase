@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -354,8 +354,8 @@
           "summary": "#622"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "4 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -367,7 +367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -460,19 +460,210 @@
       ],
       "pr_checks": {
         "pr": 622,
-        "total": 13,
-        "passing": 4,
-        "failing": [],
+        "total": 66,
+        "passing": 19,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "e2e": false
+          }
+        ],
         "pending": [
           {
-            "name": "Run Linter Check",
-            "url": "https://github.com/openshift/velero/actions/runs/49758172706/job/153286197693",
-            "e2e": false
+            "name": "run-e2e-test (1.37.0, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795710",
+            "e2e": true
           },
           {
-            "name": "build",
-            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153286203477",
-            "e2e": false
+            "name": "run-e2e-test (1.37.0, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795776",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.37.0, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795814",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795679",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795728",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795744",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795789",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795826",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795702",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795696",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795767",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795863",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795846",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795848",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795669",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795841",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795857",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795778",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795899",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796173",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795876",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795960",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796151",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796086",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796149",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796025",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.14, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796135",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796162",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796148",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796298",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796181",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796072",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796107",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289795969",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796069",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.15, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796140",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796179",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796200",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/49758174369/job/153289796259",
+            "e2e": true
           },
           {
             "name": "ci/prow/e2e-test-aws",
@@ -592,7 +783,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -725,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -865,7 +1056,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1165,7 +1356,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1298,7 +1489,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1432,7 +1623,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1572,7 +1763,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1712,7 +1903,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1923,7 +2114,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2176,7 +2367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2323,7 +2514,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2456,7 +2647,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2785,7 +2976,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3046,7 +3237,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "54m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
