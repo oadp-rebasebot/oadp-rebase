@@ -205,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -301,7 +301,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -503,7 +503,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -616,8 +616,8 @@
       ],
       "pr_checks": {
         "pr": 2576,
-        "total": 4,
-        "passing": 0,
+        "total": 11,
+        "passing": 2,
         "failing": [
           {
             "name": "tide",
@@ -627,13 +627,38 @@
         ],
         "pending": [
           {
-            "name": "make-test_submitcoverage",
-            "url": "https://github.com/openshift/oadp-operator/actions/runs/49792373876/job/153402978431",
+            "name": "ci/prow/4.18-ci-index",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-ci-index/2133172181159383040",
             "e2e": false
           },
           {
-            "name": "podman-build",
-            "url": "https://github.com/openshift/oadp-operator/actions/runs/49792373876/job/153402979268",
+            "name": "ci/prow/4.18-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws/2133172183675965440",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.18-e2e-test-cli-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws/2133172186200936448",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.18-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-images/2133172188717518848",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-ci-bundle-oadp-operator-bundle/2133172191225712640",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-images/2133172193754877952",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/unit-test",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2576/pull-ci-openshift-oadp-operator-oadp-1.4-unit-test/2133172197110321152",
             "e2e": false
           }
         ]
@@ -757,8 +782,8 @@
           "summary": "#200"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -770,7 +795,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -857,9 +882,15 @@
       ],
       "pr_checks": {
         "pr": 200,
-        "total": 4,
+        "total": 5,
         "passing": 1,
-        "failing": [],
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-aws+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fvelero-plugin-for-aws%2Foadp-1.4%2F20261216-1",
+            "e2e": false
+          }
+        ],
         "pending": [
           {
             "name": "ci/prow/e2e-test-aws",
@@ -971,7 +1002,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1059,7 +1090,7 @@
       "pr_checks": {
         "pr": 142,
         "total": 7,
-        "passing": 3,
+        "passing": 4,
         "failing": [
           {
             "name": "tide",
@@ -1072,11 +1103,6 @@
             "name": "ci/prow/e2e-test-aws",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-legacy-aws/142/pull-ci-openshift-velero-plugin-for-legacy-aws-oadp-1.4-e2e-test-aws/2133169458854760448",
             "e2e": true
-          },
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-legacy-aws/142/pull-ci-openshift-velero-plugin-for-legacy-aws-oadp-1.4-images/2133169460524093440",
-            "e2e": false
           }
         ]
       },
@@ -1179,7 +1205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1267,7 +1293,7 @@
       "pr_checks": {
         "pr": 202,
         "total": 4,
-        "passing": 1,
+        "passing": 2,
         "failing": [
           {
             "name": "tide",
@@ -1275,13 +1301,7 @@
             "e2e": false
           }
         ],
-        "pending": [
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-microsoft-azure/202/pull-ci-openshift-velero-plugin-for-microsoft-azure-oadp-1.4-images/2133171661015355392",
-            "e2e": false
-          }
-        ]
+        "pending": []
       },
       "branch_checks": {
         "total": 1,
@@ -1382,7 +1402,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1469,8 +1489,8 @@
       ],
       "pr_checks": {
         "pr": 202,
-        "total": 3,
-        "passing": 0,
+        "total": 4,
+        "passing": 1,
         "failing": [
           {
             "name": "tide",
@@ -1480,8 +1500,8 @@
         ],
         "pending": [
           {
-            "name": "Run CI",
-            "url": "https://github.com/openshift/velero-plugin-for-gcp/actions/runs/49792341692/job/153402870296",
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-gcp/202/pull-ci-openshift-velero-plugin-for-gcp-oadp-1.4-images/2133172076012376064",
             "e2e": false
           }
         ]
@@ -1591,7 +1611,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1836,7 +1856,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2175,7 +2195,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
