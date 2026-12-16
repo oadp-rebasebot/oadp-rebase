@@ -258,7 +258,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -266,6 +266,16 @@
         }
       },
       "gomod_drifts": [
+        {
+          "module": "golang.org/x/image",
+          "downstream": "v0.43.0",
+          "upstream": "v0.44.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.38.0",
+          "upstream": "v0.40.0"
+        },
         {
           "module": "github.com/asticode/go-astisub",
           "downstream": "v0.41.0",
@@ -275,16 +285,6 @@
           "module": "golang.org/x/crypto",
           "downstream": "v0.53.0",
           "upstream": "v0.54.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.38.0",
-          "upstream": "v0.40.0"
-        },
-        {
-          "module": "golang.org/x/image",
-          "downstream": "v0.43.0",
-          "upstream": "v0.44.0"
         }
       ],
       "issues": [
@@ -435,7 +435,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -547,7 +547,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -602,14 +602,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/api",
@@ -617,24 +612,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
-        },
-        {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
-        },
-        {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -647,14 +627,34 @@
           "upstream": "v1.36.12"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
+        },
+        {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
         },
         {
           "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
         }
       ],
       "issues": [
@@ -900,7 +900,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1003,7 +1003,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1065,8 +1065,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "ok",
-          "summary": "10/10 passing"
+          "status": "warn",
+          "summary": "8/10 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -1110,7 +1110,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1989,7 +1989,7 @@
       },
       "branch_e2e": {
         "total": 10,
-        "passing": 10,
+        "passing": 8,
         "failing": 0,
         "jobs": [
           {
@@ -2000,9 +2000,9 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-15T02:01:17Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic/2132657197153259520"
+            "result": "PENDING",
+            "started": "2026-12-16T02:01:17Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic/2133019582422585344"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic",
@@ -2030,9 +2030,9 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-15T02:01:17Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic/2132657199640481792"
+            "result": "PENDING",
+            "started": "2026-12-16T02:01:16Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic/2133019584947556352"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic",
@@ -2196,7 +2196,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -3217,9 +3217,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -3227,9 +3227,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/client-go",
@@ -3402,7 +3402,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4600,7 +4600,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -5621,14 +5621,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -5809,7 +5809,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6830,6 +6830,11 @@
       ],
       "gomod_drifts": [
         {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -6838,11 +6843,6 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -7017,7 +7017,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -9207,7 +9207,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10369,7 +10369,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11545,7 +11545,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12742,7 +12742,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -16121,7 +16121,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -19157,7 +19157,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "na",
