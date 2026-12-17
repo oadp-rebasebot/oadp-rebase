@@ -46,11 +46,11 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#75"
+          "summary": "#76"
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "2 failing"
+          "summary": "1 failing"
         },
         "productized": {
           "status": "na",
@@ -76,22 +76,38 @@
         }
       ],
       "pr_checks": {
-        "pr": 75,
-        "total": 7,
-        "passing": 4,
+        "pr": 76,
+        "total": 6,
+        "passing": 0,
         "failing": [
           {
             "name": "Lint (ubuntu-latest)",
-            "url": "https://github.com/migtools/kopia/actions/runs/50092885827/job/154443535703",
-            "e2e": false
-          },
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkopia+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkopia%2Foadp-1.7%2F20261217-1",
+            "url": "https://github.com/migtools/kopia/actions/runs/50109537201/job/154502476750",
             "e2e": false
           }
         ],
-        "pending": []
+        "pending": [
+          {
+            "name": "Tests (ubuntu-latest)",
+            "url": "https://github.com/migtools/kopia/actions/runs/50109537156/job/154502481614",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/build",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kopia/76/pull-ci-migtools-kopia-oadp-1.7-build/2133609930245017600",
+            "e2e": false
+          },
+          {
+            "name": "license/snyk ( Hybrid Platforms - OpenShift API for Data Protection)",
+            "url": "https://app.snyk.io/org/hybrid-platforms-openshift-api-for-data-protection/pr-checks/28f74633-d3a1-45a5-8fe7-62f54fc0b300/license",
+            "e2e": false
+          },
+          {
+            "name": "security/snyk ( Hybrid Platforms - OpenShift API for Data Protection)",
+            "url": "https://app.snyk.io/org/hybrid-platforms-openshift-api-for-data-protection/pr-checks/28f74633-d3a1-45a5-8fe7-62f54fc0b300",
+            "e2e": false
+          }
+        ]
       },
       "branch_checks": {
         "total": 2,
@@ -260,11 +276,11 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#68"
+          "summary": "#69"
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "4 failing"
+          "summary": "3 failing"
         },
         "productized": {
           "status": "ok",
@@ -276,7 +292,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -284,32 +300,33 @@
         }
       },
       "pr_checks": {
-        "pr": 68,
-        "total": 8,
-        "passing": 3,
+        "pr": 69,
+        "total": 7,
+        "passing": 2,
         "failing": [
           {
             "name": "Lint Backend",
-            "url": "https://github.com/migtools/filebrowser/actions/runs/50092801159/job/154443237557",
+            "url": "https://github.com/migtools/filebrowser/actions/runs/50109299081/job/154501634828",
             "e2e": false
           },
           {
             "name": "Test",
-            "url": "https://github.com/migtools/filebrowser/actions/runs/50092801159/job/154443237788",
+            "url": "https://github.com/migtools/filebrowser/actions/runs/50109299081/job/154501634610",
             "e2e": false
           },
           {
             "name": "Build",
-            "url": "https://github.com/migtools/filebrowser/actions/runs/50092801159/job/154443236907",
-            "e2e": false
-          },
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Ffilebrowser+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Ffilebrowser%2Foadp-1.7%2F20261217-1",
+            "url": "https://github.com/migtools/filebrowser/actions/runs/50109299081/job/154501634854",
             "e2e": false
           }
         ],
-        "pending": []
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_filebrowser/69/pull-ci-migtools-filebrowser-oadp-1.7-images/2133609653781663744",
+            "e2e": false
+          }
+        ]
       },
       "branch_checks": {
         "total": 9,
@@ -445,7 +462,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -557,7 +574,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -612,6 +629,46 @@
       ],
       "gomod_drifts": [
         {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
+        },
+        {
+          "module": "google.golang.org/protobuf",
+          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
+          "upstream": "v1.36.12"
+        },
+        {
           "module": "google.golang.org/grpc",
           "downstream": "v1.82.1",
           "upstream": "v1.83.2"
@@ -622,49 +679,9 @@
           "upstream": "v0.49.0"
         },
         {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
           "module": "go.yaml.in/yaml/v3",
           "downstream": "v3.0.4",
           "upstream": "v3.0.5"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "google.golang.org/protobuf",
-          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
-          "upstream": "v1.36.12"
-        },
-        {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
         }
       ],
       "issues": [
@@ -910,7 +927,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1013,7 +1030,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1120,7 +1137,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2206,7 +2223,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -3227,9 +3244,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/api",
@@ -3242,9 +3259,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -3412,7 +3429,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4610,7 +4627,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -5636,12 +5653,12 @@
           "upstream": "v1.12.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -5819,7 +5836,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6840,11 +6857,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -6853,6 +6865,11 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -7027,7 +7044,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -9217,7 +9234,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10379,7 +10396,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10563,7 +10580,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11760,7 +11777,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -16133,7 +16150,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -19169,7 +19186,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -20439,17 +20456,17 @@
     {
       "org": "migtools",
       "repo": "kopia",
-      "number": 75,
+      "number": 76,
       "title": "fix(deps): Fix 17 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-63209, ...)",
-      "url": "https://github.com/migtools/kopia/pull/75",
+      "url": "https://github.com/migtools/kopia/pull/76",
       "created": "2026-12-17"
     },
     {
       "org": "migtools",
       "repo": "filebrowser",
-      "number": 68,
+      "number": 69,
       "title": "fix(deps): Fix 8 CVEs (CVE-2026-116591, CVE-2026-56854, CVE-2026-46603, ...)",
-      "url": "https://github.com/migtools/filebrowser/pull/68",
+      "url": "https://github.com/migtools/filebrowser/pull/69",
       "created": "2026-12-17"
     }
   ],
