@@ -14,7 +14,7 @@
         },
         "branch_ci": {
           "status": "ok",
-          "summary": "2 passing"
+          "summary": "1 passing"
         },
         "branch_e2e": {
           "status": "na",
@@ -50,7 +50,7 @@
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "2 failing"
+          "summary": "1 failing"
         },
         "productized": {
           "status": "na",
@@ -84,18 +84,19 @@
             "name": "Lint (ubuntu-latest)",
             "url": "https://github.com/migtools/kopia/actions/runs/50109537201/job/154502476750",
             "e2e": false
-          },
+          }
+        ],
+        "pending": [
           {
             "name": "tide",
             "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkopia+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkopia%2Foadp-1.7%2F20261217-2",
             "e2e": false
           }
-        ],
-        "pending": []
+        ]
       },
       "branch_checks": {
-        "total": 2,
-        "passing": 2,
+        "total": 1,
+        "passing": 1,
         "failing": [],
         "pending": []
       },
@@ -264,7 +265,7 @@
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "4 failing"
+          "summary": "3 failing"
         },
         "productized": {
           "status": "ok",
@@ -276,7 +277,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -302,14 +303,15 @@
             "name": "Build",
             "url": "https://github.com/migtools/filebrowser/actions/runs/50109299081/job/154501634854",
             "e2e": false
-          },
+          }
+        ],
+        "pending": [
           {
             "name": "tide",
             "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Ffilebrowser+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Ffilebrowser%2Foadp-1.7%2F20261217-2",
             "e2e": false
           }
-        ],
-        "pending": []
+        ]
       },
       "branch_checks": {
         "total": 9,
@@ -445,7 +447,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -557,7 +559,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -570,7 +572,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "81dddf4e925a",
-          "head": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
+          "head": "6566168cc647348cda70651168250bbeda89ad0d",
           "in_sync": false,
           "commits": [
             {
@@ -588,6 +590,22 @@
             {
               "sha": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
+            },
+            {
+              "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
+              "message": "ci: bump golangci-lint to 2.15.0"
+            },
+            {
+              "sha": "ea7d0d88723aa645279795e5ccc6d1963b7e86f3",
+              "message": "ci: add golangci-lint 2.15.0 release checksums"
+            },
+            {
+              "sha": "c1e36e0e9c68d42783e69ff63a80dd6c56f574e4",
+              "message": "ci: use golangci-lint 2.9.0 to match oadp-1.6"
+            },
+            {
+              "sha": "6566168cc647348cda70651168250bbeda89ad0d",
+              "message": "Merge pull request #77 from migtools/ci-golangci-lint"
             }
           ]
         },
@@ -617,12 +635,37 @@
           "upstream": "v1.36.12"
         },
         {
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        },
+        {
           "module": "golang.org/x/mod",
           "downstream": "v0.36.0",
           "upstream": "v0.41.0"
         },
         {
-          "module": "k8s.io/client-go",
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
+        },
+        {
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -632,39 +675,14 @@
           "upstream": "v0.43.0"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
-        },
-        {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
         },
         {
           "module": "google.golang.org/grpc",
           "downstream": "v1.82.1",
           "upstream": "v1.83.2"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
         }
       ],
       "issues": [
@@ -910,7 +928,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1013,7 +1031,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1120,7 +1138,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1183,7 +1201,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "b68c22afd36d",
-          "head": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
+          "head": "6566168cc647348cda70651168250bbeda89ad0d",
           "in_sync": false,
           "commits": [
             {
@@ -1977,6 +1995,22 @@
             {
               "sha": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
+            },
+            {
+              "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
+              "message": "ci: bump golangci-lint to 2.15.0"
+            },
+            {
+              "sha": "ea7d0d88723aa645279795e5ccc6d1963b7e86f3",
+              "message": "ci: add golangci-lint 2.15.0 release checksums"
+            },
+            {
+              "sha": "c1e36e0e9c68d42783e69ff63a80dd6c56f574e4",
+              "message": "ci: use golangci-lint 2.9.0 to match oadp-1.6"
+            },
+            {
+              "sha": "6566168cc647348cda70651168250bbeda89ad0d",
+              "message": "Merge pull request #77 from migtools/ci-golangci-lint"
             }
           ]
         }
@@ -2206,7 +2240,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -3412,7 +3446,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4610,7 +4644,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -5631,14 +5665,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -5819,7 +5853,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7027,7 +7061,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -9217,7 +9251,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10379,7 +10413,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10563,7 +10597,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11760,7 +11794,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -16133,7 +16167,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -18208,7 +18242,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "30d2789aa138",
-          "head": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
+          "head": "6566168cc647348cda70651168250bbeda89ad0d",
           "in_sync": false,
           "commits": [
             {
@@ -18994,6 +19028,22 @@
             {
               "sha": "9484815ab194b4a62dc24d0ab643e523c6c250b6",
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
+            },
+            {
+              "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
+              "message": "ci: bump golangci-lint to 2.15.0"
+            },
+            {
+              "sha": "ea7d0d88723aa645279795e5ccc6d1963b7e86f3",
+              "message": "ci: add golangci-lint 2.15.0 release checksums"
+            },
+            {
+              "sha": "c1e36e0e9c68d42783e69ff63a80dd6c56f574e4",
+              "message": "ci: use golangci-lint 2.9.0 to match oadp-1.6"
+            },
+            {
+              "sha": "6566168cc647348cda70651168250bbeda89ad0d",
+              "message": "Merge pull request #77 from migtools/ci-golangci-lint"
             }
           ]
         }
@@ -19169,7 +19219,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
