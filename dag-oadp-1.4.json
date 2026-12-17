@@ -205,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -301,7 +301,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -448,8 +448,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "4 passing"
+          "status": "warn",
+          "summary": "2 pending"
         },
         "branch_e2e": {
           "status": "warn",
@@ -481,7 +481,7 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#2576"
+          "summary": "#2575"
         },
         "pr_ci": {
           "status": "fail",
@@ -497,7 +497,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -609,13 +609,13 @@
         }
       ],
       "pr_checks": {
-        "pr": 2576,
+        "pr": 2575,
         "total": 12,
         "passing": 10,
         "failing": [
           {
             "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Foadp-operator%2Foadp-1.4%2F20261216-1",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
             "e2e": false
           }
         ],
@@ -623,9 +623,20 @@
       },
       "branch_checks": {
         "total": 4,
-        "passing": 4,
+        "passing": 2,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-openshift-oadp-operator-oadp-1.4-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-oadp-operator-oadp-1.4-images/2133438081875841024",
+            "e2e": false
+          },
+          {
+            "name": "branch-ci-openshift-oadp-operator-oadp-1.4-unit-test-post",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-oadp-operator-oadp-1.4-unit-test-post/2133438081921978368",
+            "e2e": false
+          }
+        ]
       },
       "branch_e2e": {
         "total": 2,
@@ -646,50 +657,8 @@
           }
         ]
       },
-      "cves": {
-        "critical": 0,
-        "high": 5,
-        "fixable": 5,
-        "scanned_at": "2026-12-16T12:05:09Z",
-        "findings": [
-          {
-            "id": "CVE-2026-116587",
-            "severity": "HIGH",
-            "package": "github.com/go-jose/go-jose/v4",
-            "installed_version": "v4.1.4",
-            "fixed_version": "4.1.6"
-          },
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.7",
-            "fixed_version": "1.20.2"
-          },
-          {
-            "id": "CVE-2026-78661",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.62.0"
-          },
-          {
-            "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.64.0"
-          }
-        ]
-      },
-      "clean_scanned_at": null
+      "cves": null,
+      "clean_scanned_at": "2026-12-17T05:46:57Z"
     },
     {
       "repo": "openshift/velero-plugin-for-aws",
@@ -753,7 +722,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -921,7 +890,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1118,7 +1087,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1287,7 +1256,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1423,7 +1392,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/3"
+          "summary": "0/3"
         },
         "go_version": {
           "status": "ok",
@@ -1455,7 +1424,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1468,8 +1437,18 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "f0d21591a936",
-          "head": "f0d21591a936facd80c686ce401d73a7d3db06ff",
-          "in_sync": true
+          "head": "44e538b67aa0afcd962a652f8a30fe8f47f2a306",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "7967890eeed08667ad7db026acc8d134657dffdb",
+              "message": "fix(deps): Fix 5 CVEs"
+            },
+            {
+              "sha": "44e538b67aa0afcd962a652f8a30fe8f47f2a306",
+              "message": "Merge pull request #2576 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.4/20261216-1"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/velero",
@@ -1571,7 +1550,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "message": "3 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -1668,7 +1647,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/6"
+          "summary": "0/6"
         },
         "go_version": {
           "status": "ok",
@@ -1700,7 +1679,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1713,8 +1692,18 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "f0d21591a936",
-          "head": "f0d21591a936facd80c686ce401d73a7d3db06ff",
-          "in_sync": true
+          "head": "44e538b67aa0afcd962a652f8a30fe8f47f2a306",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "7967890eeed08667ad7db026acc8d134657dffdb",
+              "message": "fix(deps): Fix 5 CVEs"
+            },
+            {
+              "sha": "44e538b67aa0afcd962a652f8a30fe8f47f2a306",
+              "message": "Merge pull request #2576 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.4/20261216-1"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/velero",
@@ -1938,7 +1927,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "5 internal dep(s) out of sync"
+          "message": "6 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -2039,7 +2028,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2196,15 +2185,7 @@
       "title": "fix(deps): Fix CVE-2026-78661, CVE-2026-97044, CVE-2026-97047",
       "url": "https://github.com/migtools/kubevirt-velero-plugin/pull/119",
       "created": "2026-12-16"
-    },
-    {
-      "org": "openshift",
-      "repo": "oadp-operator",
-      "number": 2576,
-      "title": "fix(deps): Fix 5 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-78661, ...)",
-      "url": "https://github.com/openshift/oadp-operator/pull/2576",
-      "created": "2026-12-16"
     }
   ],
-  "cve_generated_at": "2026-12-16T17:02:31Z"
+  "cve_generated_at": "2026-12-17T05:46:57Z"
 }
