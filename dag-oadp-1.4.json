@@ -205,7 +205,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -268,8 +268,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
@@ -281,15 +281,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.24"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#118"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -301,7 +301,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -313,98 +313,11 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "872792ffd31c",
+          "have": "b18cdc4c91df",
           "head": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "ac548065ea39a3f0a8883245e5fda0384b9e34a3",
-              "message": "UPSTREAM: <carry>: Fix non-constant format string go vet violations"
-            },
-            {
-              "sha": "142a1dc71ceacb79b92c716de8d1fcecb833cba3",
-              "message": "Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings"
-            },
-            {
-              "sha": "b7e237f1356443f76f5beb37c9a3755fb59df7a2",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "7b231f53d653471cc1fe4e70bc1480078bb4de97",
-              "message": "Merge pull request #612 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.4"
-            },
-            {
-              "sha": "2a9d2a6764b432820aa66206f7b525c37780f55e",
-              "message": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations"
-            },
-            {
-              "sha": "fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2",
-              "message": "Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive"
-            },
-            {
-              "sha": "dde984b207fda461f4e404082401434753d8fe5c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "1f22d7be8b504e1c90ef3689e2d346f355e31851",
-              "message": "UPSTREAM: <drop>: update restic @ 741090851 (branch oadp-1.4)"
-            },
-            {
-              "sha": "d1e8075c3fe467222ea87c81b8e619ec35011a7f",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "755f3e186082515364257ffd0bdab3ba7db630a0",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
-              "message": "Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1"
-            },
-            {
-              "sha": "6a2a2df4a79755596aaf098dde813e485970ec69",
-              "message": "Merge pull request #619 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            },
-            {
-              "sha": "8de1e6c9a07b42f00c6302e89e073ca8b6dccb15",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "56d4fb2b1be31ccdcb4f88c89a9d101075de011f",
-              "message": "UPSTREAM: <drop>: update restic @ e18d2b893 (branch oadp-1.4)"
-            },
-            {
-              "sha": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-              "message": "Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            }
-          ]
+          "in_sync": true
         }
       ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "1 internal dep(s) out of sync"
-        }
-      ],
-      "pr_checks": {
-        "pr": 118,
-        "total": 4,
-        "passing": 1,
-        "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkubevirt-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
-            "e2e": false
-          }
-        ],
-        "pending": [
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-velero-plugin/118/pull-ci-migtools-kubevirt-velero-plugin-oadp-1.4-images/2133481802185052160",
-            "e2e": false
-          }
-        ]
-      },
       "branch_checks": {
         "total": 3,
         "passing": 3,
@@ -462,8 +375,8 @@
           "summary": "#2575"
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "warn",
+          "summary": "3 pending"
         },
         "productized": {
           "status": "ok",
@@ -475,7 +388,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -588,15 +501,9 @@
       ],
       "pr_checks": {
         "pr": 2575,
-        "total": 11,
-        "passing": 7,
-        "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
-            "e2e": false
-          }
-        ],
+        "total": 12,
+        "passing": 8,
+        "failing": [],
         "pending": [
           {
             "name": "ci/prow/4.18-e2e-test-aws",
@@ -607,6 +514,11 @@
             "name": "ci/prow/4.18-e2e-test-cli-aws",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2575/pull-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws/2133483406586023936",
             "e2e": true
+          },
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "e2e": false
           }
         ]
       },
@@ -700,7 +612,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -841,8 +753,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
@@ -854,15 +766,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#142"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -874,7 +786,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -886,92 +798,11 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "872792ffd31c",
+          "have": "b18cdc4c91df",
           "head": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "ac548065ea39a3f0a8883245e5fda0384b9e34a3",
-              "message": "UPSTREAM: <carry>: Fix non-constant format string go vet violations"
-            },
-            {
-              "sha": "142a1dc71ceacb79b92c716de8d1fcecb833cba3",
-              "message": "Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings"
-            },
-            {
-              "sha": "b7e237f1356443f76f5beb37c9a3755fb59df7a2",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "7b231f53d653471cc1fe4e70bc1480078bb4de97",
-              "message": "Merge pull request #612 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.4"
-            },
-            {
-              "sha": "2a9d2a6764b432820aa66206f7b525c37780f55e",
-              "message": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations"
-            },
-            {
-              "sha": "fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2",
-              "message": "Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive"
-            },
-            {
-              "sha": "dde984b207fda461f4e404082401434753d8fe5c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "1f22d7be8b504e1c90ef3689e2d346f355e31851",
-              "message": "UPSTREAM: <drop>: update restic @ 741090851 (branch oadp-1.4)"
-            },
-            {
-              "sha": "d1e8075c3fe467222ea87c81b8e619ec35011a7f",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "755f3e186082515364257ffd0bdab3ba7db630a0",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
-              "message": "Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1"
-            },
-            {
-              "sha": "6a2a2df4a79755596aaf098dde813e485970ec69",
-              "message": "Merge pull request #619 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            },
-            {
-              "sha": "8de1e6c9a07b42f00c6302e89e073ca8b6dccb15",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "56d4fb2b1be31ccdcb4f88c89a9d101075de011f",
-              "message": "UPSTREAM: <drop>: update restic @ e18d2b893 (branch oadp-1.4)"
-            },
-            {
-              "sha": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-              "message": "Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            }
-          ]
+          "in_sync": true
         }
       ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "1 internal dep(s) out of sync"
-        }
-      ],
-      "pr_checks": {
-        "pr": 142,
-        "total": 7,
-        "passing": 5,
-        "failing": [],
-        "pending": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-legacy-aws+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
-            "e2e": false
-          }
-        ]
-      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
@@ -1071,7 +902,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1207,8 +1038,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
@@ -1220,15 +1051,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#201"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -1240,7 +1071,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1252,98 +1083,11 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "872792ffd31c",
+          "have": "b18cdc4c91df",
           "head": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "ac548065ea39a3f0a8883245e5fda0384b9e34a3",
-              "message": "UPSTREAM: <carry>: Fix non-constant format string go vet violations"
-            },
-            {
-              "sha": "142a1dc71ceacb79b92c716de8d1fcecb833cba3",
-              "message": "Merge pull request #610 from redhat-chai-bot/velero-fix-govet-nonconstant-fmtstrings"
-            },
-            {
-              "sha": "b7e237f1356443f76f5beb37c9a3755fb59df7a2",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "7b231f53d653471cc1fe4e70bc1480078bb4de97",
-              "message": "Merge pull request #612 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.4"
-            },
-            {
-              "sha": "2a9d2a6764b432820aa66206f7b525c37780f55e",
-              "message": "UPSTREAM: <carry>: Fix remaining non-constant format string go vet violations"
-            },
-            {
-              "sha": "fc6f73fc0e32f21788c537ea5c0bc7a8303d6fa2",
-              "message": "Merge pull request #615 from redhat-chai-bot/velero-fix-govet-comprehensive"
-            },
-            {
-              "sha": "dde984b207fda461f4e404082401434753d8fe5c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "1f22d7be8b504e1c90ef3689e2d346f355e31851",
-              "message": "UPSTREAM: <drop>: update restic @ 741090851 (branch oadp-1.4)"
-            },
-            {
-              "sha": "d1e8075c3fe467222ea87c81b8e619ec35011a7f",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "755f3e186082515364257ffd0bdab3ba7db630a0",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "4dafbfde73fc4df3bce36f01f01b3ce3631d665c",
-              "message": "Merge pull request #620 from oadp-rebasebot/cve-fix/velero/oadp-1.4/20261215-1"
-            },
-            {
-              "sha": "6a2a2df4a79755596aaf098dde813e485970ec69",
-              "message": "Merge pull request #619 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            },
-            {
-              "sha": "8de1e6c9a07b42f00c6302e89e073ca8b6dccb15",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "56d4fb2b1be31ccdcb4f88c89a9d101075de011f",
-              "message": "UPSTREAM: <drop>: update restic @ e18d2b893 (branch oadp-1.4)"
-            },
-            {
-              "sha": "b18cdc4c91dfc71c2d69d9da886248c950347383",
-              "message": "Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            }
-          ]
+          "in_sync": true
         }
       ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "1 internal dep(s) out of sync"
-        }
-      ],
-      "pr_checks": {
-        "pr": 201,
-        "total": 3,
-        "passing": 0,
-        "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-gcp+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
-            "e2e": false
-          }
-        ],
-        "pending": [
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-gcp/201/pull-ci-openshift-velero-plugin-for-gcp-oadp-1.4-images/2133484108502798336",
-            "e2e": false
-          }
-        ]
-      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
@@ -1414,7 +1158,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1669,7 +1413,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2018,7 +1762,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
