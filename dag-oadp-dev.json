@@ -429,14 +429,14 @@
       },
       "gomod_drifts": [
         {
-          "module": "golang.org/x/crypto",
-          "downstream": "v0.53.0",
-          "upstream": "v0.54.0"
-        },
-        {
           "module": "golang.org/x/image",
           "downstream": "v0.43.0",
           "upstream": "v0.44.0"
+        },
+        {
+          "module": "github.com/asticode/go-astisub",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
         },
         {
           "module": "golang.org/x/text",
@@ -444,9 +444,9 @@
           "upstream": "v0.40.0"
         },
         {
-          "module": "github.com/asticode/go-astisub",
-          "downstream": "v0.41.0",
-          "upstream": "v0.42.0"
+          "module": "golang.org/x/crypto",
+          "downstream": "v0.53.0",
+          "upstream": "v0.54.0"
         }
       ],
       "issues": [
@@ -733,7 +733,7 @@
       "wave": 2,
       "skip": false,
       "upstream": "velero-io/velero @ main",
-      "upstream_behind_by": 36,
+      "upstream_behind_by": 39,
       "checks": {
         "art_config": {
           "status": "na",
@@ -824,7 +824,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "upstream https://github.com/velero-io/velero:main has 36 commit(s) not in openshift/velero:oadp-dev"
+          "message": "upstream https://github.com/velero-io/velero:main has 39 commit(s) not in openshift/velero:oadp-dev"
         },
         {
           "severity": "error",
@@ -1373,8 +1373,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "fail",
-          "summary": "2/10 failing"
+          "status": "warn",
+          "summary": "4/10 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -1451,18 +1451,18 @@
       },
       "branch_e2e": {
         "total": 10,
-        "passing": 6,
-        "failing": 2,
+        "passing": 4,
+        "failing": 0,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-16T04:01:41Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic/2133049818652610560"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:34Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic/2133412243130290176"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-17T02:01:24Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic/2133382007730737152"
           },
@@ -1474,25 +1474,25 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic",
-            "result": "FAILURE",
-            "started": "2026-12-16T04:01:43Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic/2133049820321943552"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic/2133412245651066880"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-16T04:01:43Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic/2133049822003859456"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic/2133412249832787968"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-16T04:01:38Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic/2133049824516247552"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:38Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic/2133412258393362432"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-17T02:01:24Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic/2133382009404264448"
           },
@@ -1504,15 +1504,15 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic",
-            "result": "FAILURE",
-            "started": "2026-12-16T04:01:41Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic/2133049827045412864"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:39Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic/2133412265754365952"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-16T04:01:43Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic/2133049828727328768"
+            "result": "PENDING",
+            "started": "2026-12-17T04:02:00Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic/2133412274134585344"
           }
         ]
       },
@@ -1614,11 +1614,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/aws/aws-sdk-go-v2",
-          "downstream": "v1.41.12",
-          "upstream": "v1.48.0"
-        },
-        {
           "module": "github.com/aws/aws-sdk-go-v2/config",
           "downstream": "v1.32.17",
           "upstream": "v1.33.21"
@@ -1632,6 +1627,11 @@
           "module": "github.com/aws/smithy-go",
           "downstream": "v1.27.1",
           "upstream": "v1.28.9"
+        },
+        {
+          "module": "github.com/aws/aws-sdk-go-v2",
+          "downstream": "v1.41.12",
+          "upstream": "v1.48.0"
         }
       ],
       "issues": [

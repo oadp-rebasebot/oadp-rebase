@@ -453,7 +453,7 @@
         },
         "branch_e2e": {
           "status": "warn",
-          "summary": "1/2 passing"
+          "summary": "0/2 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -629,14 +629,14 @@
       },
       "branch_e2e": {
         "total": 2,
-        "passing": 1,
+        "passing": 0,
         "failing": 0,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-16T04:01:13Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2133049766643240960"
+            "result": "PENDING",
+            "started": "2026-12-17T04:01:19Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2133412185206951936"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic",
@@ -1813,6 +1813,32 @@
           ]
         },
         {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "cac232fd9119",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "232d3fde1243de78fa019942380e209de2bb347d",
+              "message": "Fix 2 CVEs"
+            },
+            {
+              "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+              "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
+            }
+          ]
+        },
+        {
           "module": "https://github.com/openshift/restic",
           "org": "openshift",
           "repo": "restic",
@@ -1905,32 +1931,6 @@
             {
               "sha": "b18cdc4c91dfc71c2d69d9da886248c950347383",
               "message": "Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            }
-          ]
-        },
-        {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "cac232fd9119",
-          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "232d3fde1243de78fa019942380e209de2bb347d",
-              "message": "Fix 2 CVEs"
-            },
-            {
-              "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
-              "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
-            },
-            {
-              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
-              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
