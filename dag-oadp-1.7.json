@@ -277,7 +277,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -355,7 +355,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -467,7 +467,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -538,17 +538,22 @@
       ],
       "gomod_drifts": [
         {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
         },
         {
           "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -558,19 +563,19 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
-        },
-        {
           "module": "google.golang.org/grpc",
           "downstream": "v1.82.1",
           "upstream": "v1.83.2"
+        },
+        {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
         },
         {
           "module": "golang.org/x/mod",
@@ -578,19 +583,14 @@
           "upstream": "v0.41.0"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "google.golang.org/protobuf",
           "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
           "upstream": "v1.36.12"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         }
       ],
       "issues": [
@@ -836,7 +836,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -939,7 +939,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1002,7 +1002,7 @@
         },
         "branch_e2e": {
           "status": "fail",
-          "summary": "1/10 failing"
+          "summary": "2/10 failing"
         },
         "ci_config": {
           "status": "ok",
@@ -1046,7 +1046,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1942,7 +1942,7 @@
       "branch_e2e": {
         "total": 10,
         "passing": 1,
-        "failing": 1,
+        "failing": 2,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-aws-periodic",
@@ -1970,7 +1970,7 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "FAILURE",
             "started": "2026-12-18T04:01:34Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic/2133774627321679872"
           },
@@ -2148,7 +2148,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -3354,7 +3354,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4552,7 +4552,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -5573,11 +5573,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -5586,6 +5581,11 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -5761,7 +5761,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6782,11 +6782,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -6795,6 +6790,11 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -6969,7 +6969,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -9159,7 +9159,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10321,7 +10321,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10505,7 +10505,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11702,7 +11702,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -16075,7 +16075,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -19127,7 +19127,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "11m ago"
         },
         "upstream_sync": {
           "status": "na",
