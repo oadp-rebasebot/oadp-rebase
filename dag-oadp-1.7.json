@@ -271,7 +271,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -349,7 +349,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -433,7 +433,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -509,9 +509,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
         },
         {
           "module": "golang.org/x/sys",
@@ -519,7 +519,22 @@
           "upstream": "v0.49.0"
         },
         {
-          "module": "k8s.io/client-go",
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
+        },
+        {
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
+        },
+        {
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -534,29 +549,14 @@
           "upstream": "v3.0.5"
         },
         {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
-        },
-        {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
-        },
-        {
           "module": "google.golang.org/protobuf",
           "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
           "upstream": "v1.36.12"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         }
       ],
       "issues": [
@@ -746,7 +746,7 @@
       "wave": 3,
       "skip": false,
       "upstream": "kubevirt/kubevirt-velero-plugin @ release-v0.10",
-      "upstream_behind_by": 14,
+      "upstream_behind_by": 15,
       "checks": {
         "art_config": {
           "status": "ok",
@@ -802,7 +802,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1823,9 +1823,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
         },
         {
           "module": "kubevirt.io/client-go",
@@ -1836,41 +1841,6 @@
           "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
           "downstream": "v0.0.0-20191119172530-79f836b90111",
           "upstream": "v1.7.7"
-        },
-        {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
-        },
-        {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "kubevirt.io/api",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
-        },
-        {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
-        },
-        {
-          "module": "github.com/onsi/gomega",
-          "downstream": "v1.37.0",
-          "upstream": "v1.40.0"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
         },
         {
           "module": "github.com/sirupsen/logrus",
@@ -1886,6 +1856,36 @@
           "module": "k8s.io/klog/v2",
           "downstream": "v2.130.1",
           "upstream": "v2.140.0"
+        },
+        {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
+          "module": "github.com/onsi/gomega",
+          "downstream": "v1.37.0",
+          "upstream": "v1.40.0"
         }
       ],
       "issues": [
@@ -1895,7 +1895,7 @@
         },
         {
           "severity": "error",
-          "message": "upstream https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.10 has 14 commit(s) not in migtools/kubevirt-velero-plugin:oadp-1.7"
+          "message": "upstream https://github.com/kubevirt/kubevirt-velero-plugin:release-v0.10 has 15 commit(s) not in migtools/kubevirt-velero-plugin:oadp-1.7"
         },
         {
           "severity": "error",
@@ -1990,7 +1990,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2097,7 +2097,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3199,7 +3199,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4220,14 +4220,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -4405,7 +4405,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5603,7 +5603,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6624,14 +6624,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/api",
@@ -6812,7 +6812,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7833,6 +7833,11 @@
       ],
       "gomod_drifts": [
         {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -7841,11 +7846,6 @@
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
         }
       ],
       "issues": [
@@ -8020,7 +8020,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10210,7 +10210,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11372,7 +11372,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11556,7 +11556,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12753,7 +12753,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -17126,7 +17126,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -20178,7 +20178,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "52m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -21456,5 +21456,5 @@
       "created": "2026-12-17"
     }
   ],
-  "cve_generated_at": "2026-12-18T16:32:32Z"
+  "cve_generated_at": "2026-12-18T18:54:12Z"
 }
