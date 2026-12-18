@@ -312,7 +312,7 @@
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "1 e2e failing (+1 other)"
+          "summary": "1 e2e failing"
         },
         "productized": {
           "status": "ok",
@@ -411,29 +411,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "google.golang.org/protobuf",
-          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
-          "upstream": "v1.36.12"
-        },
-        {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
           "module": "golang.org/x/sys",
           "downstream": "v0.46.0",
           "upstream": "v0.49.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
         },
         {
           "module": "google.golang.org/grpc",
@@ -441,9 +421,24 @@
           "upstream": "v1.83.2"
         },
         {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
         },
         {
           "module": "golang.org/x/mod",
@@ -451,14 +446,19 @@
           "upstream": "v0.41.0"
         },
         {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
+          "module": "google.golang.org/protobuf",
+          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
+          "upstream": "v1.36.12"
         },
         {
           "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
@@ -483,13 +483,8 @@
       "pr_checks": {
         "pr": 624,
         "total": 87,
-        "passing": 44,
+        "passing": 81,
         "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.7",
-            "e2e": false
-          },
           {
             "name": "ci/prow/e2e-test-aws",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/624/pull-ci-openshift-velero-oadp-1.7-e2e-test-aws/2134027999094247424",
@@ -498,188 +493,8 @@
         ],
         "pending": [
           {
-            "name": "run-e2e-test (1.37.0, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875676",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.37.0, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875792",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.36.4, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875817",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.36.4, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875698",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.36.4, (NamespaceMapping && Single && FSBackup) || (NamespaceMapping && Multiple &...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875808",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.35.8, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875807",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.35.8, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875766",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.34.11, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875797",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.34.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875730",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.33.12, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875729",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.33.12, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875768",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.32.11, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875763",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.32.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875696",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.31.14, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875988",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.31.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875867",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.30.13, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875754",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.30.13, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875869",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.29.14, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875748",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.29.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875818",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.28.15, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875838",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.28.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875949",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.27.16, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875846",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.27.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450875874",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.26.15, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450876078",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.26.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450876277",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.25.16, ResourceFiltering && !FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450876198",
-            "e2e": true
-          },
-          {
-            "name": "run-e2e-test (1.25.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450876113",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.35.8, Basic && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874661",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.35.8, NamespaceMapping && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874685",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.35.8, Basic && FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874600",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.36.4, Basic && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874649",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.36.4, NamespaceMapping && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874709",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.36.4, Basic && FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874774",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.37.0, Basic && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874723",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.37.0, NamespaceMapping && Snapshot)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874762",
-            "e2e": true
-          },
-          {
-            "name": "run-csi-e2e-test (1.37.0, Basic && FSBackup)",
-            "url": "https://github.com/openshift/velero/actions/runs/50385013885/job/155450874797",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/624/pull-ci-openshift-velero-oadp-1.7-images/2134027999131996160",
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.7",
             "e2e": false
           }
         ]
@@ -1930,59 +1745,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
-        },
-        {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
-        },
-        {
-          "module": "kubevirt.io/api",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
-        },
-        {
-          "module": "kubevirt.io/client-go",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
-        },
-        {
-          "module": "k8s.io/klog/v2",
-          "downstream": "v2.130.1",
-          "upstream": "v2.140.0"
-        },
-        {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
-        },
-        {
           "module": "github.com/onsi/gomega",
           "downstream": "v1.37.0",
           "upstream": "v1.40.0"
-        },
-        {
-          "module": "github.com/sirupsen/logrus",
-          "downstream": "v1.9.3",
-          "upstream": "v1.9.4"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
-          "downstream": "v0.0.0-20191119172530-79f836b90111",
-          "upstream": "v1.7.7"
         },
         {
           "module": "github.com/stretchr/testify",
@@ -1993,6 +1758,56 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
+        },
+        {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
+          "downstream": "v0.0.0-20191119172530-79f836b90111",
+          "upstream": "v1.7.7"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
+          "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/sirupsen/logrus",
+          "downstream": "v1.9.3",
+          "upstream": "v1.9.4"
+        },
+        {
+          "module": "kubevirt.io/client-go",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
+          "module": "k8s.io/klog/v2",
+          "downstream": "v2.130.1",
+          "upstream": "v2.140.0"
+        },
+        {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
         }
       ],
       "issues": [
@@ -4348,17 +4163,17 @@
           "upstream": "v1.12.1"
         },
         {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -6747,9 +6562,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -6757,9 +6572,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -7956,9 +7771,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -7966,9 +7781,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
