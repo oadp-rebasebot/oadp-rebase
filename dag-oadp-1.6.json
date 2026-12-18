@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -367,7 +367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -519,7 +519,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -620,7 +620,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1241,7 +1241,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2022,7 +2022,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -2123,7 +2123,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2225,7 +2225,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2837,7 +2837,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -2945,7 +2945,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3624,7 +3624,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4296,8 +4296,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "6 passing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -4345,7 +4345,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4864,9 +4864,15 @@
       ],
       "branch_checks": {
         "total": 6,
-        "passing": 6,
+        "passing": 5,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-migtools-kubevirt-datamover-controller-oadp-1.6-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-kubevirt-datamover-controller-oadp-1.6-images/2133736173481234432",
+            "e2e": false
+          }
+        ]
       },
       "cves": {
         "critical": 0,
@@ -4960,7 +4966,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5561,7 +5567,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6826,7 +6832,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "45m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -7523,7 +7529,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/2"
+          "summary": "0/2"
         },
         "go_version": {
           "status": "ok",
@@ -7555,7 +7561,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "44m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -7568,8 +7574,22 @@
           "org": "migtools",
           "repo": "kubevirt-datamover-controller",
           "have": "80e27eca886d",
-          "head": "80e27eca886d28ba84f8a14aa91909b511b59c41",
-          "in_sync": true
+          "head": "f56b93b2b262cc6455c2ca31db0401ae4efb0130",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "0eb8076ca1aa8464ed4af33bd1eb3cac34230ef0",
+              "message": "Only reconcile DataUploads/DataDownloads in the OADP namespace"
+            },
+            {
+              "sha": "71c3b945f94c2c301ec0c7fe2432cdba629485a2",
+              "message": "[oadp-1.6] Adapt backport: Velero import path and e2e CRD install"
+            },
+            {
+              "sha": "f56b93b2b262cc6455c2ca31db0401ae4efb0130",
+              "message": "Merge pull request #277 from shubham-pampattiwar/backport/oadp-1.6-scope-du-dd"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/velero",
@@ -8077,7 +8097,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "2 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -8119,5 +8139,5 @@
     }
   ],
   "cve_prs": [],
-  "cve_generated_at": "2026-12-17T07:18:15Z"
+  "cve_generated_at": "2026-12-18T01:47:10Z"
 }
