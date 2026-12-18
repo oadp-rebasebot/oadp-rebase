@@ -34,7 +34,7 @@
         },
         "go_version": {
           "status": "ok",
-          "summary": "1.25.8"
+          "summary": "1.26.0"
         },
         "gomod_drift": {
           "status": "ok",
@@ -45,12 +45,12 @@
           "summary": ""
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#76"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "na",
@@ -75,139 +75,14 @@
           "message": "branch rebase-bot-oadp-1.7 not found in oadp-rebasebot/kopia"
         }
       ],
-      "pr_checks": {
-        "pr": 76,
-        "total": 7,
-        "passing": 5,
-        "failing": [
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkopia+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkopia%2Foadp-1.7%2F20261217-2",
-            "e2e": false
-          }
-        ],
-        "pending": []
-      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
         "failing": [],
         "pending": []
       },
-      "cves": {
-        "critical": 0,
-        "high": 15,
-        "fixable": 15,
-        "scanned_at": "2026-12-15T07:31:00Z",
-        "findings": [
-          {
-            "id": "CVE-2026-116587",
-            "severity": "HIGH",
-            "package": "github.com/go-jose/go-jose/v4",
-            "installed_version": "v4.1.4",
-            "fixed_version": "4.1.6"
-          },
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.6",
-            "fixed_version": "1.20.2"
-          },
-          {
-            "id": "CVE-2026-63209",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.6",
-            "fixed_version": "1.18.7"
-          },
-          {
-            "id": "CVE-2026-56854",
-            "severity": "HIGH",
-            "package": "golang.org/x/crypto",
-            "installed_version": "v0.52.0",
-            "fixed_version": "0.55.0"
-          },
-          {
-            "id": "CVE-2026-56864",
-            "severity": "HIGH",
-            "package": "golang.org/x/mod",
-            "installed_version": "v0.36.0",
-            "fixed_version": "0.40.0"
-          },
-          {
-            "id": "CVE-2026-56865",
-            "severity": "HIGH",
-            "package": "golang.org/x/mod",
-            "installed_version": "v0.36.0",
-            "fixed_version": "0.40.0"
-          },
-          {
-            "id": "CVE-2026-39821",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.55.0",
-            "fixed_version": "0.57.0"
-          },
-          {
-            "id": "CVE-2026-46600",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.55.0",
-            "fixed_version": "0.56.0"
-          },
-          {
-            "id": "CVE-2026-78661",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.55.0",
-            "fixed_version": "0.62.0"
-          },
-          {
-            "id": "CVE-2026-78669",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.55.0",
-            "fixed_version": "0.60.0"
-          },
-          {
-            "id": "CVE-2026-56851",
-            "severity": "HIGH",
-            "package": "golang.org/x/text",
-            "installed_version": "v0.37.0",
-            "fixed_version": "0.41.0"
-          },
-          {
-            "id": "CVE-2026-56852",
-            "severity": "HIGH",
-            "package": "golang.org/x/text",
-            "installed_version": "v0.37.0",
-            "fixed_version": "0.39.0"
-          },
-          {
-            "id": "CVE-2026-84304",
-            "severity": "HIGH",
-            "package": "google.golang.org/grpc",
-            "installed_version": "v1.81.1",
-            "fixed_version": "1.83.1"
-          },
-          {
-            "id": "CVE-2026-84445",
-            "severity": "HIGH",
-            "package": "google.golang.org/grpc",
-            "installed_version": "v1.81.1",
-            "fixed_version": "1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e"
-          },
-          {
-            "id": "GHSA-hrxh-6v49-42gf",
-            "severity": "HIGH",
-            "package": "google.golang.org/grpc",
-            "installed_version": "v1.81.1",
-            "fixed_version": "1.82.1"
-          }
-        ]
-      },
-      "clean_scanned_at": null
+      "cves": null,
+      "clean_scanned_at": "2026-12-18T19:32:25Z"
     },
     {
       "repo": "migtools/filebrowser",
@@ -271,7 +146,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -324,8 +199,8 @@
           "summary": "1.26.0"
         },
         "gomod_drift": {
-          "status": "ok",
-          "summary": ""
+          "status": "fail",
+          "summary": "2"
         },
         "konflux": {
           "status": "ok",
@@ -349,17 +224,33 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "ok",
           "summary": ""
         }
       },
+      "gomod_drifts": [
+        {
+          "module": "google.golang.org/api",
+          "downstream": "v0.283.0",
+          "upstream": "v0.293.0"
+        },
+        {
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.83.2",
+          "upstream": "v1.85.0-dev.0.20260825072537-93e31b48545e"
+        }
+      ],
       "issues": [
         {
           "severity": "error",
           "message": "branch rebase-bot-oadp-1.7 not found in oadp-rebasebot/oadp-vmdp"
+        },
+        {
+          "severity": "error",
+          "message": "2 direct deps downgraded vs upstream"
         }
       ],
       "branch_checks": {
@@ -433,7 +324,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -446,7 +337,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "81dddf4e925a",
-          "head": "6566168cc647348cda70651168250bbeda89ad0d",
+          "head": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
           "in_sync": false,
           "commits": [
             {
@@ -466,6 +357,10 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             },
             {
+              "sha": "f5c6d00a3406a08c0ec916ea5766bdfe67ea8b5c",
+              "message": "fix(deps): Fix 17 CVEs"
+            },
+            {
               "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
               "message": "ci: bump golangci-lint to 2.15.0"
             },
@@ -480,6 +375,18 @@
             {
               "sha": "6566168cc647348cda70651168250bbeda89ad0d",
               "message": "Merge pull request #77 from migtools/ci-golangci-lint"
+            },
+            {
+              "sha": "fc12fc08eca95154376aa90dc9ffc3dc190826ae",
+              "message": "Merge branch 'oadp-1.7' into cve-fix/kopia/oadp-1.7/20261217-2"
+            },
+            {
+              "sha": "bd3bd1882a1d15ce725829e6a52d2e72a0e18059",
+              "message": "UPSTREAM: <carry>: disable modernize newexpr/stditerators for go 1.26 go.mod"
+            },
+            {
+              "sha": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
+              "message": "Merge pull request #76 from oadp-rebasebot/cve-fix/kopia/oadp-1.7/20261217-2"
             }
           ]
         },
@@ -504,9 +411,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "go.yaml.in/yaml/v3",
@@ -514,39 +421,9 @@
           "upstream": "v3.0.5"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
-          "module": "google.golang.org/protobuf",
-          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
-          "upstream": "v1.36.12"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
-        },
-        {
           "module": "golang.org/x/mod",
           "downstream": "v0.36.0",
           "upstream": "v0.41.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
         },
         {
           "module": "k8s.io/client-go",
@@ -554,9 +431,39 @@
           "upstream": "v0.36.1"
         },
         {
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
+        },
+        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
+        },
+        {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "google.golang.org/protobuf",
+          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
+          "upstream": "v1.36.12"
+        },
+        {
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
         }
       ],
       "issues": [
@@ -802,7 +709,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1823,29 +1730,44 @@
       ],
       "gomod_drifts": [
         {
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
+          "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
           "module": "kubevirt.io/client-go",
           "downstream": "v1.7.1",
           "upstream": "v1.10.0"
         },
         {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
+          "downstream": "v0.0.0-20191119172530-79f836b90111",
+          "upstream": "v1.7.7"
         },
         {
           "module": "github.com/onsi/ginkgo/v2",
           "downstream": "v2.23.4",
           "upstream": "v2.28.3"
-        },
-        {
-          "module": "k8s.io/klog/v2",
-          "downstream": "v2.130.1",
-          "upstream": "v2.140.0"
-        },
-        {
-          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
-          "downstream": "v0.0.0-20191119172530-79f836b90111",
-          "upstream": "v1.7.7"
         },
         {
           "module": "github.com/onsi/gomega",
@@ -1858,24 +1780,9 @@
           "upstream": "v1.9.4"
         },
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
+          "module": "k8s.io/klog/v2",
+          "downstream": "v2.130.1",
+          "upstream": "v2.140.0"
         },
         {
           "module": "k8s.io/client-go",
@@ -1883,9 +1790,9 @@
           "upstream": "v0.36.4"
         },
         {
-          "module": "kubevirt.io/api",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
         }
       ],
       "issues": [
@@ -1990,7 +1897,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2097,7 +2004,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2160,7 +2067,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "b68c22afd36d",
-          "head": "6566168cc647348cda70651168250bbeda89ad0d",
+          "head": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
           "in_sync": false,
           "commits": [
             {
@@ -2956,6 +2863,10 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             },
             {
+              "sha": "f5c6d00a3406a08c0ec916ea5766bdfe67ea8b5c",
+              "message": "fix(deps): Fix 17 CVEs"
+            },
+            {
               "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
               "message": "ci: bump golangci-lint to 2.15.0"
             },
@@ -2970,6 +2881,18 @@
             {
               "sha": "6566168cc647348cda70651168250bbeda89ad0d",
               "message": "Merge pull request #77 from migtools/ci-golangci-lint"
+            },
+            {
+              "sha": "fc12fc08eca95154376aa90dc9ffc3dc190826ae",
+              "message": "Merge branch 'oadp-1.7' into cve-fix/kopia/oadp-1.7/20261217-2"
+            },
+            {
+              "sha": "bd3bd1882a1d15ce725829e6a52d2e72a0e18059",
+              "message": "UPSTREAM: <carry>: disable modernize newexpr/stditerators for go 1.26 go.mod"
+            },
+            {
+              "sha": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
+              "message": "Merge pull request #76 from oadp-rebasebot/cve-fix/kopia/oadp-1.7/20261217-2"
             }
           ]
         }
@@ -3199,7 +3122,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4220,12 +4143,12 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -4235,9 +4158,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -4405,7 +4328,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5603,7 +5526,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6812,7 +6735,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7838,12 +7761,12 @@
           "upstream": "v1.12.1"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -8020,7 +7943,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10210,7 +10133,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11372,7 +11295,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11556,7 +11479,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12753,7 +12676,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -17126,7 +17049,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -19201,7 +19124,7 @@
           "org": "migtools",
           "repo": "kopia",
           "have": "30d2789aa138",
-          "head": "6566168cc647348cda70651168250bbeda89ad0d",
+          "head": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
           "in_sync": false,
           "commits": [
             {
@@ -19989,6 +19912,10 @@
               "message": "Merge pull request #49 from redhat-chai-bot/add-PrasadJoshi12-owners-kopia"
             },
             {
+              "sha": "f5c6d00a3406a08c0ec916ea5766bdfe67ea8b5c",
+              "message": "fix(deps): Fix 17 CVEs"
+            },
+            {
               "sha": "3fba6a4fa741aea8564c6b9e6b0af969c34aad1b",
               "message": "ci: bump golangci-lint to 2.15.0"
             },
@@ -20003,6 +19930,18 @@
             {
               "sha": "6566168cc647348cda70651168250bbeda89ad0d",
               "message": "Merge pull request #77 from migtools/ci-golangci-lint"
+            },
+            {
+              "sha": "fc12fc08eca95154376aa90dc9ffc3dc190826ae",
+              "message": "Merge branch 'oadp-1.7' into cve-fix/kopia/oadp-1.7/20261217-2"
+            },
+            {
+              "sha": "bd3bd1882a1d15ce725829e6a52d2e72a0e18059",
+              "message": "UPSTREAM: <carry>: disable modernize newexpr/stditerators for go 1.26 go.mod"
+            },
+            {
+              "sha": "72b2d80d1f362eb8e807561b07f3a7b0a6884249",
+              "message": "Merge pull request #76 from oadp-rebasebot/cve-fix/kopia/oadp-1.7/20261217-2"
             }
           ]
         }
@@ -20178,7 +20117,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "31m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -21446,15 +21385,6 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [
-    {
-      "org": "migtools",
-      "repo": "kopia",
-      "number": 76,
-      "title": "fix(deps): Fix 17 CVEs (CVE-2026-116587, CVE-2026-116591, CVE-2026-63209, ...)",
-      "url": "https://github.com/migtools/kopia/pull/76",
-      "created": "2026-12-17"
-    }
-  ],
-  "cve_generated_at": "2026-12-18T18:54:12Z"
+  "cve_prs": [],
+  "cve_generated_at": "2026-12-18T19:32:25Z"
 }
