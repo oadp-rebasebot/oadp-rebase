@@ -69,8 +69,29 @@
           "summary": ""
         }
       },
-      "cves": null,
-      "clean_scanned_at": "2026-12-16T08:02:46Z"
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "scanned_at": "2026-12-20T07:26:16Z",
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      },
+      "clean_scanned_at": null
     },
     {
       "repo": "openshift/restic",
@@ -140,8 +161,29 @@
           "summary": ""
         }
       },
-      "cves": null,
-      "clean_scanned_at": "2026-12-15T15:03:04Z"
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "scanned_at": "2026-12-20T07:26:16Z",
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      },
+      "clean_scanned_at": null
     },
     {
       "repo": "openshift/velero",
@@ -205,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -236,8 +278,29 @@
         "failing": [],
         "pending": []
       },
-      "cves": null,
-      "clean_scanned_at": "2026-12-16T08:06:03Z"
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "scanned_at": "2026-12-20T07:26:16Z",
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      },
+      "clean_scanned_at": null
     },
     {
       "repo": "migtools/kubevirt-velero-plugin",
@@ -301,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -325,7 +388,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T08:14:36Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/oadp-operator",
@@ -343,8 +406,8 @@
           "summary": "4 passing"
         },
         "branch_e2e": {
-          "status": "ok",
-          "summary": "2/2 passing"
+          "status": "fail",
+          "summary": "1/2 failing"
         },
         "ci_config": {
           "status": "ok",
@@ -388,7 +451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -421,25 +484,25 @@
       },
       "branch_e2e": {
         "total": 2,
-        "passing": 2,
-        "failing": 0,
+        "passing": 1,
+        "failing": 1,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-19T04:01:09Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2134136915820023808"
+            "result": "FAILURE",
+            "started": "2026-12-20T04:01:15Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-aws-periodic/2134499330755661824"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T02:01:16Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic/2134106747474808832"
+            "started": "2026-12-20T02:01:16Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.4-4.18-e2e-test-cli-aws-periodic/2134469132274372608"
           }
         ]
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T08:14:36Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/velero-plugin-for-aws",
@@ -503,7 +566,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -527,7 +590,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T08:14:36Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/velero-plugin-for-legacy-aws",
@@ -590,7 +653,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -614,7 +677,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T11:47:17Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/velero-plugin-for-microsoft-azure",
@@ -678,7 +741,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -702,7 +765,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T08:14:36Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/velero-plugin-for-gcp",
@@ -766,7 +829,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -790,7 +853,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T08:14:36Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/openshift-velero-plugin",
@@ -853,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -909,7 +972,7 @@
         "critical": 0,
         "high": 4,
         "fixable": 1,
-        "scanned_at": "2026-12-18T18:54:12Z",
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -1004,7 +1067,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1139,6 +1202,32 @@
           ]
         },
         {
+          "module": "https://github.com/openshift/restic",
+          "org": "openshift",
+          "repo": "restic",
+          "have": "b8772004fb30",
+          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "c47b4c0053f252bf668d9d0208f9a36d0e42d73f",
+              "message": "Fix 2 CVEs"
+            },
+            {
+              "sha": "7410908517f77ad418043ea60cb3b94b55db00e3",
+              "message": "Merge pull request #82 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "222ad7d7bd61f26838055c94bfc92b06479c053a",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "e18d2b89334df49b983b90170dc951adfdc9fbae",
+              "message": "Merge pull request #86 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261215-1"
+            }
+          ]
+        },
+        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -1233,32 +1322,6 @@
               "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
-        },
-        {
-          "module": "https://github.com/openshift/restic",
-          "org": "openshift",
-          "repo": "restic",
-          "have": "b8772004fb30",
-          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "c47b4c0053f252bf668d9d0208f9a36d0e42d73f",
-              "message": "Fix 2 CVEs"
-            },
-            {
-              "sha": "7410908517f77ad418043ea60cb3b94b55db00e3",
-              "message": "Merge pull request #82 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261207-1"
-            },
-            {
-              "sha": "222ad7d7bd61f26838055c94bfc92b06479c053a",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "e18d2b89334df49b983b90170dc951adfdc9fbae",
-              "message": "Merge pull request #86 from oadp-rebasebot/cve-fix/restic/oadp-1.4/20261215-1"
-            }
-          ]
         }
       ],
       "issues": [
@@ -1275,9 +1338,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 3,
-        "fixable": 3,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 5,
+        "fixable": 5,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -1299,6 +1362,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -1365,7 +1442,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "24m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1484,9 +1561,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 3,
-        "fixable": 3,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 5,
+        "fixable": 5,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -1508,6 +1585,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.60.0",
             "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.60.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -1524,5 +1615,5 @@
       "created": "2026-12-18"
     }
   ],
-  "cve_generated_at": "2026-12-18T19:32:25Z"
+  "cve_generated_at": "2026-12-20T07:26:16Z"
 }

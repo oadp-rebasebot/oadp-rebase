@@ -82,7 +82,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T19:32:25Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "migtools/filebrowser",
@@ -146,7 +146,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -160,7 +160,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T01:47:10Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "migtools/oadp-vmdp",
@@ -224,7 +224,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -260,7 +260,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-18T16:32:32Z"
+      "clean_scanned_at": "2026-12-20T07:26:16Z"
     },
     {
       "repo": "openshift/velero",
@@ -324,7 +324,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -411,24 +411,19 @@
       ],
       "gomod_drifts": [
         {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        },
+        {
           "module": "golang.org/x/sys",
           "downstream": "v0.46.0",
           "upstream": "v0.49.0"
         },
         {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
-        },
-        {
-          "module": "google.golang.org/protobuf",
-          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
-          "upstream": "v1.36.12"
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
         },
         {
           "module": "k8s.io/api",
@@ -436,9 +431,14 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/client-go",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
         },
         {
           "module": "github.com/stretchr/testify",
@@ -451,17 +451,17 @@
           "upstream": "v0.41.0"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
+          "module": "google.golang.org/protobuf",
+          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
+          "upstream": "v1.36.12"
         },
         {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -507,9 +507,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 21,
-        "fixable": 21,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 25,
+        "fixable": 25,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -589,6 +589,20 @@
             "fixed_version": "0.60.0"
           },
           {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
             "id": "CVE-2026-56851",
             "severity": "HIGH",
             "package": "golang.org/x/text",
@@ -643,6 +657,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -724,7 +752,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1745,6 +1773,41 @@
       ],
       "gomod_drifts": [
         {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "kubevirt.io/client-go",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
+        },
+        {
           "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
           "downstream": "v0.0.0-20191119172530-79f836b90111",
           "upstream": "v1.7.7"
@@ -1760,34 +1823,9 @@
           "upstream": "v1.0.10"
         },
         {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/api",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
-        },
-        {
-          "module": "kubevirt.io/api",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
-        },
-        {
-          "module": "kubevirt.io/client-go",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
+          "module": "k8s.io/klog/v2",
+          "downstream": "v2.130.1",
+          "upstream": "v2.140.0"
         },
         {
           "module": "github.com/sirupsen/logrus",
@@ -1795,19 +1833,9 @@
           "upstream": "v1.9.4"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/client-go",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
-        },
-        {
-          "module": "k8s.io/klog/v2",
-          "downstream": "v2.130.1",
-          "upstream": "v2.140.0"
-        },
-        {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
         }
       ],
       "issues": [
@@ -1836,16 +1864,107 @@
       },
       "cves": {
         "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 14,
+        "fixable": 14,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
-            "id": "CVE-2026-85280",
+            "id": "CVE-2026-25681",
             "severity": "HIGH",
-            "package": "github.com/go-openapi/swag/yamlutils",
-            "installed_version": "v0.26.0",
-            "fixed_version": "0.27.1"
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.55.0"
+          },
+          {
+            "id": "CVE-2026-27136",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.55.0"
+          },
+          {
+            "id": "CVE-2026-33814",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.53.0"
+          },
+          {
+            "id": "CVE-2026-39821",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.57.0"
+          },
+          {
+            "id": "CVE-2026-46600",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.56.0"
+          },
+          {
+            "id": "CVE-2026-78661",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.62.0"
+          },
+          {
+            "id": "CVE-2026-78669",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-56851",
+            "severity": "HIGH",
+            "package": "golang.org/x/text",
+            "installed_version": "v0.35.0",
+            "fixed_version": "0.41.0"
+          },
+          {
+            "id": "CVE-2026-56852",
+            "severity": "HIGH",
+            "package": "golang.org/x/text",
+            "installed_version": "v0.35.0",
+            "fixed_version": "0.39.0"
+          },
+          {
+            "id": "CVE-2026-84304",
+            "severity": "HIGH",
+            "package": "google.golang.org/grpc",
+            "installed_version": "v1.79.3",
+            "fixed_version": "1.83.1"
+          },
+          {
+            "id": "CVE-2026-84445",
+            "severity": "HIGH",
+            "package": "google.golang.org/grpc",
+            "installed_version": "v1.79.3",
+            "fixed_version": "1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e"
+          },
+          {
+            "id": "GHSA-hrxh-6v49-42gf",
+            "severity": "HIGH",
+            "package": "google.golang.org/grpc",
+            "installed_version": "v1.79.3",
+            "fixed_version": "1.82.1"
           }
         ]
       },
@@ -1912,7 +2031,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1955,8 +2074,29 @@
         "failing": [],
         "pending": []
       },
-      "cves": null,
-      "clean_scanned_at": "2026-12-15T07:31:00Z"
+      "cves": {
+        "critical": 0,
+        "high": 2,
+        "fixable": 2,
+        "scanned_at": "2026-12-20T07:26:16Z",
+        "findings": [
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
+          }
+        ]
+      },
+      "clean_scanned_at": null
     },
     {
       "repo": "openshift/oadp-operator",
@@ -2019,7 +2159,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2936,70 +3076,70 @@
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:16Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-aws-periodic/2134136945184346112"
+            "started": "2026-12-20T04:01:26Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-aws-periodic/2134499364331065344"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T02:01:28Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic/2134106795294068736"
+            "started": "2026-12-20T02:01:19Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-cli-aws-periodic/2134469143175368704"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T05:01:00Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic/2134151979436347392"
+            "started": "2026-12-20T05:01:16Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic/2134514420338921472"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-kdm-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:18Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-kdm-e2e-test-aws-periodic/2134136947705122816"
+            "started": "2026-12-20T04:01:29Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-kdm-e2e-test-aws-periodic/2134499366017175552"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:17Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic/2134136951089926144"
+            "started": "2026-12-20T04:01:29Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic/2134499368529563648"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:20Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-aws-periodic/2134136954432786432"
+            "started": "2026-12-20T04:01:30Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-aws-periodic/2134499371893395456"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T02:01:29Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic/2134106800318844928"
+            "started": "2026-12-20T02:01:18Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-cli-aws-periodic/2134469144857284608"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T05:01:00Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic/2134151981965512704"
+            "started": "2026-12-20T05:01:17Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic/2134514422020837376"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-kdm-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:21Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-kdm-e2e-test-aws-periodic/2134136956123090944"
+            "started": "2026-12-20T04:01:34Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-kdm-e2e-test-aws-periodic/2134499373562728448"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-nokdm-e2e-test-aws-periodic",
             "result": "SUCCESS",
-            "started": "2026-12-19T04:01:21Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-nokdm-e2e-test-aws-periodic/2134136957805006848"
+            "started": "2026-12-20T04:01:32Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-nokdm-e2e-test-aws-periodic/2134499375236255744"
           }
         ]
       },
       "cves": {
         "critical": 0,
-        "high": 10,
-        "fixable": 10,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 12,
+        "fixable": 12,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -3056,6 +3196,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.57.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.57.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.57.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-84304",
@@ -3137,7 +3291,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4204,9 +4358,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 10,
-        "fixable": 10,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 12,
+        "fixable": 12,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -4242,6 +4396,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -4343,7 +4511,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5380,9 +5548,9 @@
       },
       "cves": {
         "critical": 1,
-        "high": 12,
-        "fixable": 13,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 14,
+        "fixable": 15,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-25681",
@@ -5432,6 +5600,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.47.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.47.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.47.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -5541,7 +5723,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6562,17 +6744,17 @@
       ],
       "gomod_drifts": [
         {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -6603,9 +6785,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 11,
-        "fixable": 11,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 13,
+        "fixable": 13,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -6648,6 +6830,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -6750,7 +6946,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7812,9 +8008,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 11,
-        "fixable": 11,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 13,
+        "fixable": 13,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -7864,6 +8060,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -7958,7 +8168,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10016,9 +10226,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 9,
-        "fixable": 9,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 11,
+        "fixable": 11,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -10068,6 +10278,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -10148,7 +10372,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11185,9 +11409,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 8,
-        "fixable": 6,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 10,
+        "fixable": 8,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -11244,6 +11468,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.58.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.58.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.58.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -11310,7 +11548,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11355,79 +11593,23 @@
       },
       "cves": {
         "critical": 0,
-        "high": 10,
-        "fixable": 10,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 2,
+        "fixable": 2,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
-            "id": "CVE-2026-116587",
-            "severity": "HIGH",
-            "package": "github.com/go-jose/go-jose/v4",
-            "installed_version": "v4.1.4",
-            "fixed_version": "4.1.6"
-          },
-          {
-            "id": "CVE-2026-85280",
-            "severity": "HIGH",
-            "package": "github.com/go-openapi/swag/yamlutils",
-            "installed_version": "v0.25.5",
-            "fixed_version": "0.27.1"
-          },
-          {
-            "id": "CVE-2026-56854",
-            "severity": "HIGH",
-            "package": "golang.org/x/crypto",
-            "installed_version": "v0.54.0",
-            "fixed_version": "0.55.0"
-          },
-          {
-            "id": "CVE-2026-56864",
-            "severity": "HIGH",
-            "package": "golang.org/x/mod",
-            "installed_version": "v0.37.0",
-            "fixed_version": "0.40.0"
-          },
-          {
-            "id": "CVE-2026-56865",
-            "severity": "HIGH",
-            "package": "golang.org/x/mod",
-            "installed_version": "v0.37.0",
-            "fixed_version": "0.40.0"
-          },
-          {
-            "id": "CVE-2026-78661",
+            "id": "CVE-2026-97044",
             "severity": "HIGH",
             "package": "golang.org/x/net",
-            "installed_version": "v0.57.0",
-            "fixed_version": "0.62.0"
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
           },
           {
-            "id": "CVE-2026-78669",
+            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
-            "installed_version": "v0.57.0",
-            "fixed_version": "0.60.0"
-          },
-          {
-            "id": "CVE-2026-56851",
-            "severity": "HIGH",
-            "package": "golang.org/x/text",
-            "installed_version": "v0.40.0",
-            "fixed_version": "0.41.0"
-          },
-          {
-            "id": "CVE-2026-84304",
-            "severity": "HIGH",
-            "package": "google.golang.org/grpc",
-            "installed_version": "v1.82.1",
-            "fixed_version": "1.83.1"
-          },
-          {
-            "id": "CVE-2026-84445",
-            "severity": "HIGH",
-            "package": "google.golang.org/grpc",
-            "installed_version": "v1.82.1",
-            "fixed_version": "1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e"
+            "installed_version": "v0.62.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -11494,7 +11676,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "24m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12531,9 +12713,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 13,
-        "fixable": 13,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 15,
+        "fixable": 15,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -12590,6 +12772,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -12691,7 +12887,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -16932,9 +17128,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 9,
-        "fixable": 9,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 11,
+        "fixable": 11,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-25681",
@@ -16984,6 +17180,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.52.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.52.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -17064,7 +17274,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -19979,9 +20189,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 12,
-        "fixable": 12,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 14,
+        "fixable": 14,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -20031,6 +20241,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.55.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.55.0",
+            "fixed_version": "0.64.0"
           },
           {
             "id": "CVE-2026-56851",
@@ -20132,7 +20356,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "25m ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -21363,9 +21587,9 @@
       },
       "cves": {
         "critical": 0,
-        "high": 4,
-        "fixable": 4,
-        "scanned_at": "2026-12-15T07:31:00Z",
+        "high": 6,
+        "fixable": 6,
+        "scanned_at": "2026-12-20T07:26:16Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -21394,6 +21618,20 @@
             "package": "golang.org/x/net",
             "installed_version": "v0.58.0",
             "fixed_version": "0.60.0"
+          },
+          {
+            "id": "CVE-2026-97044",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.58.0",
+            "fixed_version": "0.64.0"
+          },
+          {
+            "id": "CVE-2026-97047",
+            "severity": "HIGH",
+            "package": "golang.org/x/net",
+            "installed_version": "v0.58.0",
+            "fixed_version": "0.64.0"
           }
         ]
       },
@@ -21401,5 +21639,5 @@
     }
   ],
   "cve_prs": [],
-  "cve_generated_at": "2026-12-18T19:32:25Z"
+  "cve_generated_at": "2026-12-20T07:26:16Z"
 }
