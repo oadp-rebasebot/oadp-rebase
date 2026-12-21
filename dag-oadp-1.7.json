@@ -146,7 +146,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -224,7 +224,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -233,14 +233,14 @@
       },
       "gomod_drifts": [
         {
-          "module": "google.golang.org/api",
-          "downstream": "v0.283.0",
-          "upstream": "v0.293.0"
-        },
-        {
           "module": "google.golang.org/grpc",
           "downstream": "v1.83.2",
           "upstream": "v1.85.0-dev.0.20260825072537-93e31b48545e"
+        },
+        {
+          "module": "google.golang.org/api",
+          "downstream": "v0.283.0",
+          "upstream": "v0.293.0"
         }
       ],
       "issues": [
@@ -324,7 +324,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -411,7 +411,22 @@
       ],
       "gomod_drifts": [
         {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
+        },
+        {
           "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -421,14 +436,9 @@
           "upstream": "v1.36.12"
         },
         {
-          "module": "k8s.io/client-go",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
-        },
-        {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
         },
         {
           "module": "go.yaml.in/yaml/v3",
@@ -439,16 +449,6 @@
           "module": "golang.org/x/mod",
           "downstream": "v0.36.0",
           "upstream": "v0.41.0"
-        },
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
         },
         {
           "module": "github.com/stretchr/testify",
@@ -752,7 +752,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1773,49 +1773,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
-          "downstream": "v0.0.0-20191119172530-79f836b90111",
-          "upstream": "v1.7.7"
-        },
-        {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
-        },
-        {
-          "module": "github.com/sirupsen/logrus",
-          "downstream": "v1.9.3",
-          "upstream": "v1.9.4"
-        },
-        {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
-        },
-        {
-          "module": "kubevirt.io/client-go",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
-        },
-        {
           "module": "github.com/onsi/gomega",
           "downstream": "v1.37.0",
           "upstream": "v1.40.0"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/klog/v2",
-          "downstream": "v2.130.1",
-          "upstream": "v2.140.0"
-        },
-        {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
+          "module": "github.com/sirupsen/logrus",
+          "downstream": "v1.9.3",
+          "upstream": "v1.9.4"
         },
         {
           "module": "k8s.io/api",
@@ -1828,6 +1793,16 @@
           "upstream": "v1.10.0"
         },
         {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
@@ -1836,6 +1811,31 @@
           "module": "k8s.io/client-go",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
+        },
+        {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "kubevirt.io/client-go",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "github.com/k8snetworkplumbingwg/network-attachment-definition-client",
+          "downstream": "v0.0.0-20191119172530-79f836b90111",
+          "upstream": "v1.7.7"
+        },
+        {
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
+          "module": "k8s.io/klog/v2",
+          "downstream": "v2.130.1",
+          "upstream": "v2.140.0"
         }
       ],
       "issues": [
@@ -2031,7 +2031,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2114,8 +2114,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "warn",
-          "summary": "3/10 passing"
+          "status": "ok",
+          "summary": "10/10 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -2159,7 +2159,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3070,7 +3070,7 @@
       },
       "branch_e2e": {
         "total": 10,
-        "passing": 3,
+        "passing": 10,
         "failing": 0,
         "jobs": [
           {
@@ -3087,25 +3087,25 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T05:01:25Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-e2e-test-hcp-aws-periodic/2134876853301678080"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-kdm-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T04:01:47Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-kdm-e2e-test-aws-periodic/2134861806970081280"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T04:01:51Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.1-virt-nokdm-e2e-test-aws-periodic/2134861808651997184"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T04:01:51Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-aws-periodic/2134861811160190976"
           },
@@ -3117,19 +3117,19 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T05:02:30Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-e2e-test-hcp-aws-periodic/2134876855818260480"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-kdm-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T04:01:55Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-kdm-e2e-test-aws-periodic/2134861812850495488"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-nokdm-e2e-test-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-21T04:01:54Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.7-5.2-virt-nokdm-e2e-test-aws-periodic/2134861815354494976"
           }
@@ -3291,7 +3291,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4312,22 +4312,22 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/client-go",
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
@@ -4511,7 +4511,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5723,7 +5723,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6946,7 +6946,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7967,14 +7967,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -8168,7 +8168,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10372,7 +10372,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11548,7 +11548,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11676,7 +11676,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12887,7 +12887,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -17274,7 +17274,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -20356,7 +20356,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "16m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
