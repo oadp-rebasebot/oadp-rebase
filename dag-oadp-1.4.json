@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -451,7 +451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -566,7 +566,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -653,7 +653,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -741,7 +741,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -829,7 +829,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -916,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1034,8 +1034,8 @@
           "summary": "#191"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -1047,7 +1047,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1312,9 +1312,15 @@
       ],
       "pr_checks": {
         "pr": 191,
-        "total": 2,
+        "total": 3,
         "passing": 0,
-        "failing": [],
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-must-gather+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.4",
+            "e2e": false
+          }
+        ],
         "pending": [
           {
             "name": "ci/prow/images",
@@ -1333,7 +1339,7 @@
         "critical": 0,
         "high": 5,
         "fixable": 5,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "scanned_at": "2026-12-21T08:33:21Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -1435,7 +1441,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "31m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1549,7 +1555,7 @@
       "pr_checks": {
         "pr": 297,
         "total": 3,
-        "passing": 0,
+        "passing": 1,
         "failing": [
           {
             "name": "tide",
@@ -1557,13 +1563,7 @@
             "e2e": false
           }
         ],
-        "pending": [
-          {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_oadp-cli/297/pull-ci-migtools-oadp-cli-oadp-1.4-images/2134928703656824832",
-            "e2e": false
-          }
-        ]
+        "pending": []
       },
       "branch_checks": {
         "total": 3,
@@ -1575,7 +1575,7 @@
         "critical": 0,
         "high": 5,
         "fixable": 5,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "scanned_at": "2026-12-21T08:33:21Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -1618,5 +1618,5 @@
     }
   ],
   "cve_prs": [],
-  "cve_generated_at": "2026-12-21T07:20:34Z"
+  "cve_generated_at": "2026-12-21T08:33:21Z"
 }
