@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -451,7 +451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -566,7 +566,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -653,7 +653,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -741,7 +741,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -829,7 +829,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -867,8 +867,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "ok",
+          "summary": "1 passing"
         },
         "branch_e2e": {
           "status": "na",
@@ -916,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -951,21 +951,15 @@
       ],
       "branch_checks": {
         "total": 1,
-        "passing": 0,
+        "passing": 1,
         "failing": [],
-        "pending": [
-          {
-            "name": "branch-ci-openshift-openshift-velero-plugin-oadp-1.4-images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-openshift-velero-plugin-oadp-1.4-images/2134908099062927360",
-            "e2e": false
-          }
-        ]
+        "pending": []
       },
       "cves": {
         "critical": 0,
-        "high": 4,
-        "fixable": 1,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 3,
+        "fixable": 0,
+        "scanned_at": "2026-12-21T07:20:34Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -987,13 +981,6 @@
             "package": "github.com/go-jose/go-jose/v3",
             "installed_version": "v3.0.5",
             "fixed_version": ""
-          },
-          {
-            "id": "CVE-2026-85280",
-            "severity": "HIGH",
-            "package": "github.com/go-openapi/swag/yamlutils",
-            "installed_version": "v0.26.0",
-            "fixed_version": "0.27.1"
           }
         ]
       },
@@ -1060,7 +1047,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1195,6 +1182,32 @@
           ]
         },
         {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "cac232fd9119",
+          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "232d3fde1243de78fa019942380e209de2bb347d",
+              "message": "Fix 2 CVEs"
+            },
+            {
+              "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
+              "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
+            },
+            {
+              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
+              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
+            }
+          ]
+        },
+        {
           "module": "https://github.com/openshift/restic",
           "org": "openshift",
           "repo": "restic",
@@ -1287,32 +1300,6 @@
             {
               "sha": "b18cdc4c91dfc71c2d69d9da886248c950347383",
               "message": "Merge pull request #621 from oadp-rebasebot/rebase-bot-oadp-1.4"
-            }
-          ]
-        },
-        {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "cac232fd9119",
-          "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "232d3fde1243de78fa019942380e209de2bb347d",
-              "message": "Fix 2 CVEs"
-            },
-            {
-              "sha": "7d05b94d812f46cc94e6468c17463d54db42c57c",
-              "message": "Merge pull request #68 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261207-1"
-            },
-            {
-              "sha": "014c03e946fd2a0ee3d436d9a4eefdd867d794ff",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "2daf5dc75808f2c1e95eb1205197c0316315543c",
-              "message": "Merge pull request #74 from oadp-rebasebot/cve-fix/kopia/oadp-1.4/20261215-1"
             }
           ]
         }
@@ -1435,7 +1422,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "20m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1599,5 +1586,5 @@
     }
   ],
   "cve_prs": [],
-  "cve_generated_at": "2026-12-20T07:26:16Z"
+  "cve_generated_at": "2026-12-21T07:20:34Z"
 }
