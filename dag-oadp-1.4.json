@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "32m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -451,7 +451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -566,7 +566,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "34m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -653,7 +653,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "34m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -741,7 +741,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -829,7 +829,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "34m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -916,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1047,7 +1047,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1080,6 +1080,14 @@
           "in_sync": true
         },
         {
+          "module": "https://github.com/openshift/restic",
+          "org": "openshift",
+          "repo": "restic",
+          "have": "e18d2b89334d",
+          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
+          "in_sync": true
+        },
+        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -1093,14 +1101,6 @@
           "repo": "kopia",
           "have": "2daf5dc75808",
           "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
-          "in_sync": true
-        },
-        {
-          "module": "https://github.com/openshift/restic",
-          "org": "openshift",
-          "repo": "restic",
-          "have": "e18d2b89334d",
-          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
           "in_sync": true
         }
       ],
@@ -1161,8 +1161,8 @@
           "summary": "#298"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -1174,7 +1174,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "33m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1201,16 +1201,16 @@
       ],
       "pr_checks": {
         "pr": 298,
-        "total": 2,
-        "passing": 0,
-        "failing": [],
-        "pending": [
+        "total": 3,
+        "passing": 1,
+        "failing": [
           {
-            "name": "ci/prow/images",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_oadp-cli/298/pull-ci-migtools-oadp-cli-oadp-1.4-images/2135036182021541888",
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Foadp-cli+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Foadp-cli%2Foadp-1.4%2F20261221-1",
             "e2e": false
           }
-        ]
+        ],
+        "pending": []
       },
       "branch_checks": {
         "total": 3,
