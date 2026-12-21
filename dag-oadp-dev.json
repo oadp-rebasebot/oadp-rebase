@@ -448,7 +448,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -462,6 +462,11 @@
           "upstream": "v0.54.0"
         },
         {
+          "module": "github.com/asticode/go-astisub",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
+        },
+        {
           "module": "golang.org/x/image",
           "downstream": "v0.43.0",
           "upstream": "v0.44.0"
@@ -470,11 +475,6 @@
           "module": "golang.org/x/text",
           "downstream": "v0.38.0",
           "upstream": "v0.40.0"
-        },
-        {
-          "module": "github.com/asticode/go-astisub",
-          "downstream": "v0.41.0",
-          "upstream": "v0.42.0"
         }
       ],
       "issues": [
@@ -725,7 +725,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -845,7 +845,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -992,7 +992,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1502,7 +1502,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "6m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1693,7 +1693,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1839,7 +1839,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1948,7 +1948,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2063,7 +2063,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2128,8 +2128,8 @@
           "summary": ""
         },
         "branch_ci": {
-          "status": "fail",
-          "summary": "1 failing"
+          "status": "ok",
+          "summary": "6 passing"
         },
         "branch_e2e": {
           "status": "na",
@@ -2177,7 +2177,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2464,14 +2464,8 @@
       ],
       "branch_checks": {
         "total": 6,
-        "passing": 5,
-        "failing": [
-          {
-            "name": "oadp-compatibility-check",
-            "url": "https://github.com/migtools/oadp-non-admin/actions/runs/50845151104/job/156927327109",
-            "e2e": false
-          }
-        ],
+        "passing": 6,
+        "failing": [],
         "pending": []
       },
       "cves": {
@@ -2559,7 +2553,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2952,7 +2946,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3060,7 +3054,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3168,7 +3162,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3181,7 +3175,7 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "ee868ce53043",
-          "head": "0266bcdeea8f369fa58219b40075479cd285ab2b",
+          "head": "21d9d57b7b5b7d09bf88e71efc4672c24c192364",
           "in_sync": false,
           "commits": [
             {
@@ -3195,6 +3189,50 @@
             {
               "sha": "0266bcdeea8f369fa58219b40075479cd285ab2b",
               "message": "Merge pull request #405 from shubham-pampattiwar/fix/nabsl-credential-validation"
+            },
+            {
+              "sha": "6b9a3929ec31be9acf04ec5327a86140e020e654",
+              "message": "RFE-9751: Add non-admin backup schedules"
+            },
+            {
+              "sha": "cd27f4cf2a55975af9fbcc81837a69bf812d75d7",
+              "message": "RFE-9751: Harden NonAdminSchedule ownership, naming, and validation"
+            },
+            {
+              "sha": "d9cf6c18cc627df05ba76534677667d3c584c326",
+              "message": "RFE-9751: Reap schedule child NonAdminBackups independent of the schedule"
+            },
+            {
+              "sha": "8daad68f4a91f75dd0ad5a22ed2c8a23c2467a03",
+              "message": "RFE-9751: Handle schedules without a tenant storage location"
+            },
+            {
+              "sha": "4dabb99e016d61a92dbe6d0918768aa57e793ca6",
+              "message": "RFE-9751: Reap pre-Created schedule children on confirmed backup deletion"
+            },
+            {
+              "sha": "bf41cec9b85fb168ec1108075256b5b28719cc12",
+              "message": "RFE-9751: Add NonAdminSchedule naming convention examples"
+            },
+            {
+              "sha": "7a9f33e2920e44d73b47b37aba56191ece6008a4",
+              "message": "RFE-9751: Address review of NonAdminSchedule controller"
+            },
+            {
+              "sha": "d950d4c57be0dc1b77bc98f875a16cd0ec4f866e",
+              "message": "RFE-9751: Adapt NonAdminSchedule to velero-io import path and Velero 1.19"
+            },
+            {
+              "sha": "e7884e42ec42f4ea8bfd96aa020aeb8efd4d4328",
+              "message": "RFE-9751: Sync bundled Velero CRDs via update-velero-manifests"
+            },
+            {
+              "sha": "27ad1fa52ecd3b943120f1b89209fe258056fa43",
+              "message": "RFE-9751: Address review feedback on NonAdminSchedule"
+            },
+            {
+              "sha": "21d9d57b7b5b7d09bf88e71efc4672c24c192364",
+              "message": "Merge pull request #385 from shubham-pampattiwar/rfe-9751-nonadminschedule"
             }
           ]
         },
@@ -5624,7 +5662,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5637,7 +5675,7 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "ee868ce53043",
-          "head": "0266bcdeea8f369fa58219b40075479cd285ab2b",
+          "head": "21d9d57b7b5b7d09bf88e71efc4672c24c192364",
           "in_sync": false,
           "commits": [
             {
@@ -5651,6 +5689,50 @@
             {
               "sha": "0266bcdeea8f369fa58219b40075479cd285ab2b",
               "message": "Merge pull request #405 from shubham-pampattiwar/fix/nabsl-credential-validation"
+            },
+            {
+              "sha": "6b9a3929ec31be9acf04ec5327a86140e020e654",
+              "message": "RFE-9751: Add non-admin backup schedules"
+            },
+            {
+              "sha": "cd27f4cf2a55975af9fbcc81837a69bf812d75d7",
+              "message": "RFE-9751: Harden NonAdminSchedule ownership, naming, and validation"
+            },
+            {
+              "sha": "d9cf6c18cc627df05ba76534677667d3c584c326",
+              "message": "RFE-9751: Reap schedule child NonAdminBackups independent of the schedule"
+            },
+            {
+              "sha": "8daad68f4a91f75dd0ad5a22ed2c8a23c2467a03",
+              "message": "RFE-9751: Handle schedules without a tenant storage location"
+            },
+            {
+              "sha": "4dabb99e016d61a92dbe6d0918768aa57e793ca6",
+              "message": "RFE-9751: Reap pre-Created schedule children on confirmed backup deletion"
+            },
+            {
+              "sha": "bf41cec9b85fb168ec1108075256b5b28719cc12",
+              "message": "RFE-9751: Add NonAdminSchedule naming convention examples"
+            },
+            {
+              "sha": "7a9f33e2920e44d73b47b37aba56191ece6008a4",
+              "message": "RFE-9751: Address review of NonAdminSchedule controller"
+            },
+            {
+              "sha": "d950d4c57be0dc1b77bc98f875a16cd0ec4f866e",
+              "message": "RFE-9751: Adapt NonAdminSchedule to velero-io import path and Velero 1.19"
+            },
+            {
+              "sha": "e7884e42ec42f4ea8bfd96aa020aeb8efd4d4328",
+              "message": "RFE-9751: Sync bundled Velero CRDs via update-velero-manifests"
+            },
+            {
+              "sha": "27ad1fa52ecd3b943120f1b89209fe258056fa43",
+              "message": "RFE-9751: Address review feedback on NonAdminSchedule"
+            },
+            {
+              "sha": "21d9d57b7b5b7d09bf88e71efc4672c24c192364",
+              "message": "Merge pull request #385 from shubham-pampattiwar/rfe-9751-nonadminschedule"
             }
           ]
         },
@@ -6025,7 +6107,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "4m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
