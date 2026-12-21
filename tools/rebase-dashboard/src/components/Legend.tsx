@@ -18,6 +18,7 @@ export function Legend() {
       <span style={{ color: colors.border }}>|</span>
       <span>Columns = dependency depth</span>
       <span>✓✗ = inline dep status</span>
+      <span>checks strip = PR / post-merge / nightly CI</span>
       <span style={{ marginLeft: 'auto' }}>
         Click card for details
       </span>

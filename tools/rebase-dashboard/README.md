@@ -24,8 +24,8 @@ The dashboard and Dependency Graph consume the same JSON snapshots from the
 [`dashboard-data`](https://github.com/oadp-rebasebot/oadp-rebase/tree/dashboard-data)
 branch:
 
-- `dag-metadata.json` — branch list and generation timestamp
-- `dag-{branch}.json` — per-branch array of repo status objects with checks, dep syncs, CVE PRs
+- `metadata.json` — branch list and generation timestamp
+- `dag-{branch}.json` — per-branch array of repo status objects with checks, dep syncs, CVE PRs, `pr_checks` (check rollup on the open rebase PR's head), `branch_checks` (rollup on the branch tip — post-merge signal), and `branch_e2e` (latest prow periodic e2e builds for the branch)
 
 The [publish-dashboard-data workflow](../../.github/workflows/publish-dashboard-data.yaml)
 generates these files after Auto Rebase/CVE Scan completion and hourly on
@@ -48,7 +48,7 @@ for branch in oadp-1.3 oadp-1.4 oadp-1.5 oadp-1.6; do
     python3 -c "import json,sys; d=json.load(sys.stdin); print(json.dumps({'repos':d.get('repos',[]),'cve_prs':d.get('cve_prs',[])},indent=2))" \
     > "public/dag-${branch}.json"
 done
-cat > public/dag-metadata.json << 'EOF'
+cat > public/metadata.json << 'EOF'
 {"branches":["oadp-1.6","oadp-1.5","oadp-1.4","oadp-1.3"],"generated_at":"2026-01-01T00:00:00Z","default_branch":"oadp-1.6"}
 EOF
 
@@ -70,15 +70,21 @@ src/
   App.tsx               Top-level layout: header, summary bar, canvas, legend
   types.ts              TypeScript interfaces matching the JSON data contract
   dag-data.ts           Status classification and data transformation (shared with DAG page logic)
-  dag-data.test.ts      Tests for dag-data.ts (23 tests)
+  dag-data.test.ts      Tests for dag-data.ts
+  checksModel.ts        Model for the card checks strip: groups the three CI signals
+                        (rebase PR rollup, branch-tip rollup, nightly periodic e2e)
+  checksModel.test.ts   Tests for checksModel.ts
   layout.ts             Dependency depth computation and relationship queries
   layout.test.ts        Tests for layout.ts (11 tests)
   hooks/
     useDAGData.ts       Fetch metadata + branch JSON, manage loading state
+    useConnectorLines.ts  Hover-highlight + SVG connector line computation
   components/
     Header.tsx          Title, branch selector, "Run rebase" link, help modal
     SummaryBar.tsx      Synced/in-progress/outdated counts, progress bar, confetti
-    DAGCanvas.tsx       Column layout with repo cards and hover connector lines
+    DAGCanvas.tsx       Column layout with hover connector lines
+    RepoCard.tsx        Repo card: upstream strip, org/PR/Deps/CVE badges, dep markers
+    ChecksCard.tsx      Full-width checks strip: worst-of-signal + hover popover
     DetailPanel.tsx     Slide-out panel with full check table, deps, drifts, links
     Legend.tsx          Bottom status legend
   styles/

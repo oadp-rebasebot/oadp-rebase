@@ -40,6 +40,46 @@ WF_RETIRED=$(sed -n "s/^      RETIRED_STREAMS: '\(.*\)'$/\1/p" "$ROOT/.github/wo
   || { echo "FAIL: test RETIRED ($RETIRED) != chai-trigger.yaml RETIRED_STREAMS ($WF_RETIRED)"; exit 1; }
 echo "declared streams: ${DECLARED[*]}"
 
+# Build lookup tables for min_branch/max_branch from repos.yaml so we
+# only check branches a repo is configured for.
+declare -A REPO_MAX_BRANCH=()
+declare -A REPO_MIN_BRANCH=()
+while IFS='|' read -r key min_b max_b; do
+  [ -n "$min_b" ] && REPO_MIN_BRANCH["$key"]="$min_b"
+  [ -n "$max_b" ] && REPO_MAX_BRANCH["$key"]="$max_b"
+done < <(python3 -c "
+import yaml, sys
+with open(sys.argv[1]) as f:
+    data = yaml.safe_load(f)
+for r in data.get('repos', []):
+    org, repo = r.get('org', ''), r.get('repo', '')
+    min_b, max_b = r.get('min_branch', ''), r.get('max_branch', '')
+    if min_b or max_b:
+        print(f'{org}/{repo}|{min_b}|{max_b}')
+" "$ROOT/repos.yaml")
+
+# filter_branches_for_repo org/repo — prints the subset of DECLARED
+# branches that fall within the repo's min_branch..max_branch range.
+# Repos not in repos.yaml get the full DECLARED set.
+filter_branches_for_repo() {
+  local org_repo="$1"
+  local min_b="${REPO_MIN_BRANCH[$org_repo]:-}"
+  local max_b="${REPO_MAX_BRANCH[$org_repo]:-}"
+  for b in "${DECLARED[@]}"; do
+    if [ -n "$min_b" ]; then
+      local oldest
+      oldest=$(printf '%s\n%s\n' "$b" "$min_b" | sort -V | head -1)
+      [ "$oldest" = "$min_b" ] || continue
+    fi
+    if [ -n "$max_b" ]; then
+      local newest
+      newest=$(printf '%s\n%s\n' "$b" "$max_b" | sort -V | tail -1)
+      [ "$newest" = "$max_b" ] || continue
+    fi
+    printf '%s\n' "$b"
+  done
+}
+
 # Sparse-checkout only the prow config tree; find the author-scoped queries
 # by grep — no hardcoded repo list.
 DIR=$(mktemp -d)
@@ -56,7 +96,17 @@ git -C "$DIR/release" sparse-checkout set core-services/prow/02_config
 # candidate file must COUNT at least one query.
 VERIFIED=0
 while IFS= read -r f; do
-  if out=$(python3 "$(dirname "$0")/verify-tide-queries.py" "${DECLARED[@]}" < "$f"); then
+  # Extract org/repo from path: .../02_config/{org}/{repo}/_prowconfig.yaml
+  rel="${f#"$DIR/release/core-services/prow/02_config/"}"
+  org_repo="${rel%/_prowconfig.yaml}"
+
+  # Filter declared branches for this repo's min_branch/max_branch constraints
+  mapfile -t repo_branches < <(filter_branches_for_repo "$org_repo")
+  if [ "${#repo_branches[@]}" -eq 0 ]; then
+    continue   # all branches outside this repo's range — nothing to check
+  fi
+
+  if out=$(python3 "$(dirname "$0")/verify-tide-queries.py" "${repo_branches[@]}" < "$f"); then
     VERIFIED=$((VERIFIED + $(grep -o '[0-9]\+$' <<< "$out" | tail -1)))
   else
     while IFS= read -r line; do

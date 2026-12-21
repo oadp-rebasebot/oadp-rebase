@@ -11,6 +11,9 @@ import (
 // To add a new check: define a CheckFunc, add a Check entry here.
 var DefaultChecks = []Check{
 	{ID: "open_pr", Header: "PR", Run: checkOpenPR},
+	{ID: "pr_ci", Header: "PR CI", Run: checkPRCI, IndicatorOnly: true},
+	{ID: "branch_ci", Header: "Branch CI", Run: checkBranchCI, IndicatorOnly: true},
+	{ID: "branch_e2e", Header: "Branch e2e", Run: checkBranchE2E, IndicatorOnly: true},
 	{ID: "config", Header: "Rebase Cfg", Run: checkConfig},
 	{ID: "rebasebot", Header: "Rebase", Run: checkRebasebotBranch},
 	{ID: "go_version", Header: "Go", Run: checkGoVersion},
@@ -70,6 +73,18 @@ var (
 	openPRStore   = map[string]*OpenPRInfo{}
 	openPRStoreMu sync.Mutex
 
+	prChecksStore   = map[string]*PRChecksStatus{}
+	prChecksStoreMu sync.Mutex
+
+	branchChecksStore   = map[string]*PRChecksStatus{}
+	branchChecksStoreMu sync.Mutex
+
+	branchE2EStore   = map[string]*BranchE2EStatus{}
+	branchE2EStoreMu sync.Mutex
+
+	upstreamBehindStore   = map[string]int{}
+	upstreamBehindStoreMu sync.Mutex
+
 	// specBranchMap maps "org/repo" to its resolved branch for the current run.
 	// Populated once before checks run; read-only during checks (no mutex needed).
 	specBranchMap = map[string]string{}
@@ -96,6 +111,22 @@ func clearStores() {
 	openPRStoreMu.Lock()
 	openPRStore = map[string]*OpenPRInfo{}
 	openPRStoreMu.Unlock()
+
+	prChecksStoreMu.Lock()
+	prChecksStore = map[string]*PRChecksStatus{}
+	prChecksStoreMu.Unlock()
+
+	branchChecksStoreMu.Lock()
+	branchChecksStore = map[string]*PRChecksStatus{}
+	branchChecksStoreMu.Unlock()
+
+	branchE2EStoreMu.Lock()
+	branchE2EStore = map[string]*BranchE2EStatus{}
+	branchE2EStoreMu.Unlock()
+
+	upstreamBehindStoreMu.Lock()
+	upstreamBehindStore = map[string]int{}
+	upstreamBehindStoreMu.Unlock()
 
 	gomodDriftStoreMu.Lock()
 	gomodDriftStore = map[string][]GoModDrift{}
@@ -167,15 +198,19 @@ func checkUpstreamSync(client *GitHubClient, spec *RepoSpec) *CheckResult {
 		return &CheckResult{StatusWarn, "err", fmt.Sprintf("invalid upstream ref %q", spec.Upstream)}
 	}
 
-	status, err := client.CompareStatus(upstreamOrg, upstreamRepo, upstreamRef, spec.Org+":"+spec.Branch)
+	detail, err := client.CompareDetail(upstreamOrg, upstreamRepo, upstreamRef, spec.Org+":"+spec.Branch)
 	if err != nil {
 		return &CheckResult{StatusWarn, "err", fmt.Sprintf("could not compare upstream %s: %v", spec.Upstream, err)}
 	}
-	if status == "behind" || status == "diverged" {
+	upstreamBehindStoreMu.Lock()
+	behind := detail.BehindBy
+	upstreamBehindStore[spec.FullName()] = behind
+	upstreamBehindStoreMu.Unlock()
+	if detail.Status == "behind" || detail.Status == "diverged" {
 		return &CheckResult{
 			StatusFail,
-			status,
-			fmt.Sprintf("upstream %s has commits not in %s/%s:%s", spec.Upstream, spec.Org, spec.Repo, spec.Branch),
+			detail.Status,
+			fmt.Sprintf("upstream %s has %d commit(s) not in %s/%s:%s", spec.Upstream, detail.BehindBy, spec.Org, spec.Repo, spec.Branch),
 		}
 	}
 	return &CheckResult{StatusOK, "", "upstream ref is contained in downstream branch"}
