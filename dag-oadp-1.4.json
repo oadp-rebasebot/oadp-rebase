@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "32m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -451,7 +451,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -566,7 +566,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -653,7 +653,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -741,7 +741,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -829,7 +829,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "34m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -916,7 +916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1047,7 +1047,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1080,14 +1080,6 @@
           "in_sync": true
         },
         {
-          "module": "https://github.com/openshift/restic",
-          "org": "openshift",
-          "repo": "restic",
-          "have": "e18d2b89334d",
-          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
-          "in_sync": true
-        },
-        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -1102,6 +1094,14 @@
           "have": "2daf5dc75808",
           "head": "2daf5dc75808f2c1e95eb1205197c0316315543c",
           "in_sync": true
+        },
+        {
+          "module": "https://github.com/openshift/restic",
+          "org": "openshift",
+          "repo": "restic",
+          "have": "e18d2b89334d",
+          "head": "e18d2b89334df49b983b90170dc951adfdc9fbae",
+          "in_sync": true
         }
       ],
       "branch_checks": {
@@ -1110,50 +1110,8 @@
         "failing": [],
         "pending": []
       },
-      "cves": {
-        "critical": 0,
-        "high": 5,
-        "fixable": 5,
-        "scanned_at": "2026-12-21T08:33:21Z",
-        "findings": [
-          {
-            "id": "CVE-2026-116587",
-            "severity": "HIGH",
-            "package": "github.com/go-jose/go-jose/v4",
-            "installed_version": "v4.1.4",
-            "fixed_version": "4.1.6"
-          },
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.7",
-            "fixed_version": "1.20.2"
-          },
-          {
-            "id": "CVE-2026-78661",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.62.0"
-          },
-          {
-            "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.64.0"
-          }
-        ]
-      },
-      "clean_scanned_at": null
+      "cves": null,
+      "clean_scanned_at": "2026-12-21T15:34:31Z"
     },
     {
       "repo": "migtools/oadp-cli",
@@ -1199,12 +1157,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#298"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "1 pending"
         },
         "productized": {
           "status": "ok",
@@ -1216,7 +1174,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1241,6 +1199,19 @@
           "in_sync": true
         }
       ],
+      "pr_checks": {
+        "pr": 298,
+        "total": 2,
+        "passing": 0,
+        "failing": [],
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_oadp-cli/298/pull-ci-migtools-oadp-cli-oadp-1.4-images/2135036182021541888",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 3,
         "passing": 3,
@@ -1249,43 +1220,15 @@
       },
       "cves": {
         "critical": 0,
-        "high": 5,
-        "fixable": 5,
-        "scanned_at": "2026-12-21T08:33:21Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-21T15:34:31Z",
         "findings": [
-          {
-            "id": "CVE-2026-116587",
-            "severity": "HIGH",
-            "package": "github.com/go-jose/go-jose/v4",
-            "installed_version": "v4.1.4",
-            "fixed_version": "4.1.6"
-          },
-          {
-            "id": "CVE-2026-116591",
-            "severity": "HIGH",
-            "package": "github.com/klauspost/compress",
-            "installed_version": "v1.18.7",
-            "fixed_version": "1.20.2"
-          },
-          {
-            "id": "CVE-2026-78661",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.62.0"
-          },
           {
             "id": "CVE-2026-97044",
             "severity": "HIGH",
             "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.60.0",
+            "installed_version": "v0.62.0",
             "fixed_version": "0.64.0"
           }
         ]
@@ -1293,6 +1236,15 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [],
-  "cve_generated_at": "2026-12-21T08:33:21Z"
+  "cve_prs": [
+    {
+      "org": "migtools",
+      "repo": "oadp-cli",
+      "number": 298,
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/oadp-cli/pull/298",
+      "created": "2026-12-21"
+    }
+  ],
+  "cve_generated_at": "2026-12-21T15:34:31Z"
 }
