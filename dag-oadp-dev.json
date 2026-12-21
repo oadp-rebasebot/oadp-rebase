@@ -448,7 +448,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -456,11 +456,6 @@
         }
       },
       "gomod_drifts": [
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.38.0",
-          "upstream": "v0.40.0"
-        },
         {
           "module": "golang.org/x/crypto",
           "downstream": "v0.53.0",
@@ -475,6 +470,11 @@
           "module": "github.com/asticode/go-astisub",
           "downstream": "v0.41.0",
           "upstream": "v0.42.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.38.0",
+          "upstream": "v0.40.0"
         }
       ],
       "issues": [
@@ -725,7 +725,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -845,7 +845,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -992,7 +992,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1502,7 +1502,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1693,7 +1693,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1712,9 +1712,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
-          "downstream": "v1.101.0",
-          "upstream": "v1.116.0"
+          "module": "github.com/aws/aws-sdk-go-v2",
+          "downstream": "v1.41.12",
+          "upstream": "v1.48.0"
         },
         {
           "module": "github.com/aws/aws-sdk-go-v2/config",
@@ -1722,9 +1722,9 @@
           "upstream": "v1.33.21"
         },
         {
-          "module": "github.com/aws/aws-sdk-go-v2",
-          "downstream": "v1.41.12",
-          "upstream": "v1.48.0"
+          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
+          "downstream": "v1.101.0",
+          "upstream": "v1.116.0"
         },
         {
           "module": "github.com/aws/smithy-go",
@@ -1839,7 +1839,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1948,7 +1948,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2063,7 +2063,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "5m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2177,7 +2177,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2190,9 +2190,201 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
+          "head": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
           "in_sync": false,
           "commits": [
+            {
+              "sha": "5232502708a89ba130609bd8d269c5a6b88ecf0d",
+              "message": "docs: add design proposal for AllNamespaces install mode"
+            },
+            {
+              "sha": "58f36a79624b71cc93dd18e813e372fa2e627a44",
+              "message": "docs: present channels and packages as open delivery options"
+            },
+            {
+              "sha": "c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6",
+              "message": "docs: simplify plan — AllNamespaces as install mode only"
+            },
+            {
+              "sha": "3bd49f077831147712519adc946e19159326d213",
+              "message": "docs: merge CSV change into build infra phase"
+            },
+            {
+              "sha": "4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3",
+              "message": "docs: commit to channel approach, add upgrade path rationale"
+            },
+            {
+              "sha": "ba0713e845e9a10db029bd872cac7a3079c1f404",
+              "message": "docs: add deploy+CI phase before test scenarios"
+            },
+            {
+              "sha": "d1c375657dcef902307933db4fe62fcf56e831eb",
+              "message": "docs: address CodeRabbit review feedback"
+            },
+            {
+              "sha": "87b287e3b333608eadab2e09d4a34b0f0b8d0ee1",
+              "message": "docs: rewrite plan for single-CSV approach"
+            },
+            {
+              "sha": "b6360a25e9380ec4b9b0f3735d95b69efe0de4b1",
+              "message": "docs: incorporate review feedback and dual-mode test results"
+            },
+            {
+              "sha": "a3469b153fb44d3ecad2d4938701d3824b1c43a6",
+              "message": "docs: add Phase 3 for AllNamespaces install e2e tests"
+            },
+            {
+              "sha": "ec5bcde1abacc793f287e9246eef40f5c2531a7b",
+              "message": "docs: tighten design doc structure and clarity"
+            },
+            {
+              "sha": "f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64",
+              "message": "docs: expand background with OLMv0/OLMv1 context and improve readability"
+            },
+            {
+              "sha": "91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221",
+              "message": "docs: add sources and address unsupported claims in design doc"
+            },
+            {
+              "sha": "94a45aa0098414c1c5fd780c0d6d37fc0634ff3a",
+              "message": "docs: correct WATCH_NAMESPACE approach based on SDK and OLM research"
+            },
+            {
+              "sha": "daa2d3f315655b261c45c0b43ca366d43e69a97f",
+              "message": "feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode"
+            },
+            {
+              "sha": "da1ca8e571436ff86d7852c98519d59012281758",
+              "message": "docs: update validation with confirmed AllNamespaces test results"
+            },
+            {
+              "sha": "b70795687575d2fee7b867d23d6b8de69900262a",
+              "message": "chore: revert implementation files, keep only design doc"
+            },
+            {
+              "sha": "1057f4e8257259f3adc3388aa99b504d739883c1",
+              "message": "docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented"
+            },
+            {
+              "sha": "b00dc815aa9e7495c60fde63cf4a455e1ca9dab3",
+              "message": "docs: move multi-tenant Velero from Non-Goals to Future Considerations"
+            },
+            {
+              "sha": "0f73e412e7786065e52eb9304610dc088ea7ca0a",
+              "message": "docs: expand design for multi-tenant DPA support"
+            },
+            {
+              "sha": "7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e",
+              "message": "docs: present both AllNamespaces install paths in Phase 2"
+            },
+            {
+              "sha": "f147dae22c4e7cb32e00e4a5437e07b75d2c7a41",
+              "message": "docs: record Change 5 velero RBAC design and live verification"
+            },
+            {
+              "sha": "2f798ca03f3aa351e3424281832bd7cb8c3c59a1",
+              "message": "docs: update commit references after history cleanup"
+            },
+            {
+              "sha": "e6e8d3a3c6141cee80a5bf83c73e5ae30503f189",
+              "message": "docs: update Change 5 commit reference to PR branch"
+            },
+            {
+              "sha": "8d978cf6408209011f61a9f01a71f4d85683a207",
+              "message": "docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams"
+            },
+            {
+              "sha": "aef0d58647c8fa4b8296d60b8794aaffe336a79b",
+              "message": "docs: record mutex removal, review fixes, and CI results"
+            },
+            {
+              "sha": "8080e7bcddd3fb3aeab7b47b05906f30b680d042",
+              "message": "docs: record AllNamespaces CI jobs passing on PR 2488"
+            },
+            {
+              "sha": "43f11b255b0e5df983d605f0e1f92d6a51824dac",
+              "message": "docs: record CI evidence chain for the AllNamespaces install"
+            },
+            {
+              "sha": "91f3e07f5392c0f8890cee01f51095cb2868e014",
+              "message": "Add OLMv1 timeline and install-mode wiring docs"
+            },
+            {
+              "sha": "41c93293938e574635917f3105fb70c945d57898",
+              "message": "docs: add AllNamespaces-only upgrade failure analysis"
+            },
+            {
+              "sha": "9b06e24584524424ac96bf3294642099ac16fdf2",
+              "message": "docs: record dual-mode 1.7 validation"
+            },
+            {
+              "sha": "8b065776d2febb32abe60cca760764f5710bc66f",
+              "message": "docs: rewrite AllNamespaces design for dual-mode multi-tenancy"
+            },
+            {
+              "sha": "fb6b3dbf2b4be0033ebaf80de51a13d76741e747",
+              "message": "docs: scope tenant allowlist to all three OADP CRDs"
+            },
+            {
+              "sha": "e0d2736a32819b49dced6ba1a423ca225495dd76",
+              "message": "docs: adopt reviewer feedback on AllNamespaces design"
+            },
+            {
+              "sha": "b921294efdbe5cadd02857b592775e201f0a6874",
+              "message": "docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation"
+            },
+            {
+              "sha": "0d724302093a8ac71776a24c34bc310a5014811f",
+              "message": "docs: record live verification of tenant boundary behavior"
+            },
+            {
+              "sha": "d2663f2416eafccd225944a5bd3183bd637eeddc",
+              "message": "docs: fix mermaid diagrams that fail to render on GitHub"
+            },
+            {
+              "sha": "3fde879b0c68840c7de466e4333c1edc0b45b6fa",
+              "message": "docs: add mermaid diagrams to tenant boundary layer and security sections"
+            },
+            {
+              "sha": "ef5a14c052fb34f102665cc258c55e0df67bfc8e",
+              "message": "docs: scope CloudStorage bucket-ownership diagram to tenant namespaces"
+            },
+            {
+              "sha": "be847cc6fa4b724117b595cabfe44b33128d8281",
+              "message": "docs: design-doc coherence pass — invariants, structure, new diagrams"
+            },
+            {
+              "sha": "e3f2cda8da07f29a79b5902f9f469e3bfd8e4602",
+              "message": "docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path"
+            },
+            {
+              "sha": "2081ed15c733bbe411ea16475fe0e1dd7bb66a88",
+              "message": "docs: draft slim v2 design with linked annexes (new dir, unpushed)"
+            },
+            {
+              "sha": "2dbca0838bf246b9db4708409a03b1010596b928",
+              "message": "docs: move all diagrams into the v2 working set"
+            },
+            {
+              "sha": "ab4a7cb04638a0edd7b8251c641f64a9e0061de5",
+              "message": "docs: v2 design — navigation block, pillar diagram, pillar sections"
+            },
+            {
+              "sha": "96c755a89a2f1e052d8b6b378a2884597f594abf",
+              "message": "docs: caption the four allowlist diagrams in §4"
+            },
+            {
+              "sha": "b3490ee902b8ba15cc07f3dfe92be4b98449b422",
+              "message": "docs: rewrite design doc as narrative; wire four-doc corpus"
+            },
+            {
+              "sha": "f58322c808c3488f2723192acb7b99f4bd442c9f",
+              "message": "docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary"
+            },
+            {
+              "sha": "5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af",
+              "message": "docs(allnamespaces): measure cache scoping alternatives; live-verify split client"
+            },
             {
               "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
               "message": "Only reconcile OADP CRs in the operator namespace"
@@ -2200,6 +2392,22 @@
             {
               "sha": "eb2ef60547cf8ed46570d6638dabb74f6941be9b",
               "message": "Add non-admin backup schedules user documentation"
+            },
+            {
+              "sha": "6203bd419f7d0281abdcbaf5328c15d71f85466f",
+              "message": "docs(allnamespaces): all optional operands are operator-namespace-only"
+            },
+            {
+              "sha": "5686cfce7298e14a805e842c02e45fa0911b61c5",
+              "message": "docs(allnamespaces): archive v1 design and OLM transition timeline"
+            },
+            {
+              "sha": "3775e4f1335604821fa1ac84cf88c2c1efac5097",
+              "message": "docs(allnamespaces): flatten corpus — v2 promoted to parent"
+            },
+            {
+              "sha": "67fc2d29cf4465dfe42daae2552e3d7cbac1bc83",
+              "message": "docs(allnamespaces): address shubham's two doc nits"
             },
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
@@ -2214,6 +2422,10 @@
               "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             },
             {
+              "sha": "4a2461c325b3abd7413deb3922b2d9be7f2ce743",
+              "message": "docs(allnamespaces): state the tenant credential rule explicitly"
+            },
+            {
               "sha": "2754fc2adee98b7d2b04a71cc3a25b47da436d03",
               "message": "Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs"
             },
@@ -2224,6 +2436,10 @@
             {
               "sha": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
               "message": "Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority"
+            },
+            {
+              "sha": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
+              "message": "Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan"
             }
           ]
         },
@@ -2343,7 +2559,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2356,9 +2572,201 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "173acb6f5b10",
-          "head": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
+          "head": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
           "in_sync": false,
           "commits": [
+            {
+              "sha": "5232502708a89ba130609bd8d269c5a6b88ecf0d",
+              "message": "docs: add design proposal for AllNamespaces install mode"
+            },
+            {
+              "sha": "58f36a79624b71cc93dd18e813e372fa2e627a44",
+              "message": "docs: present channels and packages as open delivery options"
+            },
+            {
+              "sha": "c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6",
+              "message": "docs: simplify plan — AllNamespaces as install mode only"
+            },
+            {
+              "sha": "3bd49f077831147712519adc946e19159326d213",
+              "message": "docs: merge CSV change into build infra phase"
+            },
+            {
+              "sha": "4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3",
+              "message": "docs: commit to channel approach, add upgrade path rationale"
+            },
+            {
+              "sha": "ba0713e845e9a10db029bd872cac7a3079c1f404",
+              "message": "docs: add deploy+CI phase before test scenarios"
+            },
+            {
+              "sha": "d1c375657dcef902307933db4fe62fcf56e831eb",
+              "message": "docs: address CodeRabbit review feedback"
+            },
+            {
+              "sha": "87b287e3b333608eadab2e09d4a34b0f0b8d0ee1",
+              "message": "docs: rewrite plan for single-CSV approach"
+            },
+            {
+              "sha": "b6360a25e9380ec4b9b0f3735d95b69efe0de4b1",
+              "message": "docs: incorporate review feedback and dual-mode test results"
+            },
+            {
+              "sha": "a3469b153fb44d3ecad2d4938701d3824b1c43a6",
+              "message": "docs: add Phase 3 for AllNamespaces install e2e tests"
+            },
+            {
+              "sha": "ec5bcde1abacc793f287e9246eef40f5c2531a7b",
+              "message": "docs: tighten design doc structure and clarity"
+            },
+            {
+              "sha": "f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64",
+              "message": "docs: expand background with OLMv0/OLMv1 context and improve readability"
+            },
+            {
+              "sha": "91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221",
+              "message": "docs: add sources and address unsupported claims in design doc"
+            },
+            {
+              "sha": "94a45aa0098414c1c5fd780c0d6d37fc0634ff3a",
+              "message": "docs: correct WATCH_NAMESPACE approach based on SDK and OLM research"
+            },
+            {
+              "sha": "daa2d3f315655b261c45c0b43ca366d43e69a97f",
+              "message": "feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode"
+            },
+            {
+              "sha": "da1ca8e571436ff86d7852c98519d59012281758",
+              "message": "docs: update validation with confirmed AllNamespaces test results"
+            },
+            {
+              "sha": "b70795687575d2fee7b867d23d6b8de69900262a",
+              "message": "chore: revert implementation files, keep only design doc"
+            },
+            {
+              "sha": "1057f4e8257259f3adc3388aa99b504d739883c1",
+              "message": "docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented"
+            },
+            {
+              "sha": "b00dc815aa9e7495c60fde63cf4a455e1ca9dab3",
+              "message": "docs: move multi-tenant Velero from Non-Goals to Future Considerations"
+            },
+            {
+              "sha": "0f73e412e7786065e52eb9304610dc088ea7ca0a",
+              "message": "docs: expand design for multi-tenant DPA support"
+            },
+            {
+              "sha": "7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e",
+              "message": "docs: present both AllNamespaces install paths in Phase 2"
+            },
+            {
+              "sha": "f147dae22c4e7cb32e00e4a5437e07b75d2c7a41",
+              "message": "docs: record Change 5 velero RBAC design and live verification"
+            },
+            {
+              "sha": "2f798ca03f3aa351e3424281832bd7cb8c3c59a1",
+              "message": "docs: update commit references after history cleanup"
+            },
+            {
+              "sha": "e6e8d3a3c6141cee80a5bf83c73e5ae30503f189",
+              "message": "docs: update Change 5 commit reference to PR branch"
+            },
+            {
+              "sha": "8d978cf6408209011f61a9f01a71f4d85683a207",
+              "message": "docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams"
+            },
+            {
+              "sha": "aef0d58647c8fa4b8296d60b8794aaffe336a79b",
+              "message": "docs: record mutex removal, review fixes, and CI results"
+            },
+            {
+              "sha": "8080e7bcddd3fb3aeab7b47b05906f30b680d042",
+              "message": "docs: record AllNamespaces CI jobs passing on PR 2488"
+            },
+            {
+              "sha": "43f11b255b0e5df983d605f0e1f92d6a51824dac",
+              "message": "docs: record CI evidence chain for the AllNamespaces install"
+            },
+            {
+              "sha": "91f3e07f5392c0f8890cee01f51095cb2868e014",
+              "message": "Add OLMv1 timeline and install-mode wiring docs"
+            },
+            {
+              "sha": "41c93293938e574635917f3105fb70c945d57898",
+              "message": "docs: add AllNamespaces-only upgrade failure analysis"
+            },
+            {
+              "sha": "9b06e24584524424ac96bf3294642099ac16fdf2",
+              "message": "docs: record dual-mode 1.7 validation"
+            },
+            {
+              "sha": "8b065776d2febb32abe60cca760764f5710bc66f",
+              "message": "docs: rewrite AllNamespaces design for dual-mode multi-tenancy"
+            },
+            {
+              "sha": "fb6b3dbf2b4be0033ebaf80de51a13d76741e747",
+              "message": "docs: scope tenant allowlist to all three OADP CRDs"
+            },
+            {
+              "sha": "e0d2736a32819b49dced6ba1a423ca225495dd76",
+              "message": "docs: adopt reviewer feedback on AllNamespaces design"
+            },
+            {
+              "sha": "b921294efdbe5cadd02857b592775e201f0a6874",
+              "message": "docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation"
+            },
+            {
+              "sha": "0d724302093a8ac71776a24c34bc310a5014811f",
+              "message": "docs: record live verification of tenant boundary behavior"
+            },
+            {
+              "sha": "d2663f2416eafccd225944a5bd3183bd637eeddc",
+              "message": "docs: fix mermaid diagrams that fail to render on GitHub"
+            },
+            {
+              "sha": "3fde879b0c68840c7de466e4333c1edc0b45b6fa",
+              "message": "docs: add mermaid diagrams to tenant boundary layer and security sections"
+            },
+            {
+              "sha": "ef5a14c052fb34f102665cc258c55e0df67bfc8e",
+              "message": "docs: scope CloudStorage bucket-ownership diagram to tenant namespaces"
+            },
+            {
+              "sha": "be847cc6fa4b724117b595cabfe44b33128d8281",
+              "message": "docs: design-doc coherence pass — invariants, structure, new diagrams"
+            },
+            {
+              "sha": "e3f2cda8da07f29a79b5902f9f469e3bfd8e4602",
+              "message": "docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path"
+            },
+            {
+              "sha": "2081ed15c733bbe411ea16475fe0e1dd7bb66a88",
+              "message": "docs: draft slim v2 design with linked annexes (new dir, unpushed)"
+            },
+            {
+              "sha": "2dbca0838bf246b9db4708409a03b1010596b928",
+              "message": "docs: move all diagrams into the v2 working set"
+            },
+            {
+              "sha": "ab4a7cb04638a0edd7b8251c641f64a9e0061de5",
+              "message": "docs: v2 design — navigation block, pillar diagram, pillar sections"
+            },
+            {
+              "sha": "96c755a89a2f1e052d8b6b378a2884597f594abf",
+              "message": "docs: caption the four allowlist diagrams in §4"
+            },
+            {
+              "sha": "b3490ee902b8ba15cc07f3dfe92be4b98449b422",
+              "message": "docs: rewrite design doc as narrative; wire four-doc corpus"
+            },
+            {
+              "sha": "f58322c808c3488f2723192acb7b99f4bd442c9f",
+              "message": "docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary"
+            },
+            {
+              "sha": "5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af",
+              "message": "docs(allnamespaces): measure cache scoping alternatives; live-verify split client"
+            },
             {
               "sha": "b763715d7d6f482f5833a2c39b91a47fecdaa5f7",
               "message": "Only reconcile OADP CRs in the operator namespace"
@@ -2366,6 +2774,22 @@
             {
               "sha": "eb2ef60547cf8ed46570d6638dabb74f6941be9b",
               "message": "Add non-admin backup schedules user documentation"
+            },
+            {
+              "sha": "6203bd419f7d0281abdcbaf5328c15d71f85466f",
+              "message": "docs(allnamespaces): all optional operands are operator-namespace-only"
+            },
+            {
+              "sha": "5686cfce7298e14a805e842c02e45fa0911b61c5",
+              "message": "docs(allnamespaces): archive v1 design and OLM transition timeline"
+            },
+            {
+              "sha": "3775e4f1335604821fa1ac84cf88c2c1efac5097",
+              "message": "docs(allnamespaces): flatten corpus — v2 promoted to parent"
+            },
+            {
+              "sha": "67fc2d29cf4465dfe42daae2552e3d7cbac1bc83",
+              "message": "docs(allnamespaces): address shubham's two doc nits"
             },
             {
               "sha": "d4ae74be1c9a52bfe6c091b4e1b373410125fb0a",
@@ -2380,6 +2804,10 @@
               "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
             },
             {
+              "sha": "4a2461c325b3abd7413deb3922b2d9be7f2ce743",
+              "message": "docs(allnamespaces): state the tenant credential rule explicitly"
+            },
+            {
               "sha": "2754fc2adee98b7d2b04a71cc3a25b47da436d03",
               "message": "Merge pull request #2571 from shubham-pampattiwar/nonadmin-schedule-user-docs"
             },
@@ -2390,6 +2818,10 @@
             {
               "sha": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
               "message": "Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority"
+            },
+            {
+              "sha": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
+              "message": "Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan"
             }
           ]
         },
@@ -2520,7 +2952,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2628,7 +3060,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2736,7 +3168,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2757,12 +3189,220 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "d4ae74be1c9a",
-          "head": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
+          "head": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
           "in_sync": false,
           "commits": [
             {
+              "sha": "5232502708a89ba130609bd8d269c5a6b88ecf0d",
+              "message": "docs: add design proposal for AllNamespaces install mode"
+            },
+            {
+              "sha": "58f36a79624b71cc93dd18e813e372fa2e627a44",
+              "message": "docs: present channels and packages as open delivery options"
+            },
+            {
+              "sha": "c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6",
+              "message": "docs: simplify plan — AllNamespaces as install mode only"
+            },
+            {
+              "sha": "3bd49f077831147712519adc946e19159326d213",
+              "message": "docs: merge CSV change into build infra phase"
+            },
+            {
+              "sha": "4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3",
+              "message": "docs: commit to channel approach, add upgrade path rationale"
+            },
+            {
+              "sha": "ba0713e845e9a10db029bd872cac7a3079c1f404",
+              "message": "docs: add deploy+CI phase before test scenarios"
+            },
+            {
+              "sha": "d1c375657dcef902307933db4fe62fcf56e831eb",
+              "message": "docs: address CodeRabbit review feedback"
+            },
+            {
+              "sha": "87b287e3b333608eadab2e09d4a34b0f0b8d0ee1",
+              "message": "docs: rewrite plan for single-CSV approach"
+            },
+            {
+              "sha": "b6360a25e9380ec4b9b0f3735d95b69efe0de4b1",
+              "message": "docs: incorporate review feedback and dual-mode test results"
+            },
+            {
+              "sha": "a3469b153fb44d3ecad2d4938701d3824b1c43a6",
+              "message": "docs: add Phase 3 for AllNamespaces install e2e tests"
+            },
+            {
+              "sha": "ec5bcde1abacc793f287e9246eef40f5c2531a7b",
+              "message": "docs: tighten design doc structure and clarity"
+            },
+            {
+              "sha": "f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64",
+              "message": "docs: expand background with OLMv0/OLMv1 context and improve readability"
+            },
+            {
+              "sha": "91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221",
+              "message": "docs: add sources and address unsupported claims in design doc"
+            },
+            {
+              "sha": "94a45aa0098414c1c5fd780c0d6d37fc0634ff3a",
+              "message": "docs: correct WATCH_NAMESPACE approach based on SDK and OLM research"
+            },
+            {
+              "sha": "daa2d3f315655b261c45c0b43ca366d43e69a97f",
+              "message": "feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode"
+            },
+            {
+              "sha": "da1ca8e571436ff86d7852c98519d59012281758",
+              "message": "docs: update validation with confirmed AllNamespaces test results"
+            },
+            {
+              "sha": "b70795687575d2fee7b867d23d6b8de69900262a",
+              "message": "chore: revert implementation files, keep only design doc"
+            },
+            {
+              "sha": "1057f4e8257259f3adc3388aa99b504d739883c1",
+              "message": "docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented"
+            },
+            {
+              "sha": "b00dc815aa9e7495c60fde63cf4a455e1ca9dab3",
+              "message": "docs: move multi-tenant Velero from Non-Goals to Future Considerations"
+            },
+            {
+              "sha": "0f73e412e7786065e52eb9304610dc088ea7ca0a",
+              "message": "docs: expand design for multi-tenant DPA support"
+            },
+            {
+              "sha": "7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e",
+              "message": "docs: present both AllNamespaces install paths in Phase 2"
+            },
+            {
+              "sha": "f147dae22c4e7cb32e00e4a5437e07b75d2c7a41",
+              "message": "docs: record Change 5 velero RBAC design and live verification"
+            },
+            {
+              "sha": "2f798ca03f3aa351e3424281832bd7cb8c3c59a1",
+              "message": "docs: update commit references after history cleanup"
+            },
+            {
+              "sha": "e6e8d3a3c6141cee80a5bf83c73e5ae30503f189",
+              "message": "docs: update Change 5 commit reference to PR branch"
+            },
+            {
+              "sha": "8d978cf6408209011f61a9f01a71f4d85683a207",
+              "message": "docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams"
+            },
+            {
+              "sha": "aef0d58647c8fa4b8296d60b8794aaffe336a79b",
+              "message": "docs: record mutex removal, review fixes, and CI results"
+            },
+            {
+              "sha": "8080e7bcddd3fb3aeab7b47b05906f30b680d042",
+              "message": "docs: record AllNamespaces CI jobs passing on PR 2488"
+            },
+            {
+              "sha": "43f11b255b0e5df983d605f0e1f92d6a51824dac",
+              "message": "docs: record CI evidence chain for the AllNamespaces install"
+            },
+            {
+              "sha": "91f3e07f5392c0f8890cee01f51095cb2868e014",
+              "message": "Add OLMv1 timeline and install-mode wiring docs"
+            },
+            {
+              "sha": "41c93293938e574635917f3105fb70c945d57898",
+              "message": "docs: add AllNamespaces-only upgrade failure analysis"
+            },
+            {
+              "sha": "9b06e24584524424ac96bf3294642099ac16fdf2",
+              "message": "docs: record dual-mode 1.7 validation"
+            },
+            {
+              "sha": "8b065776d2febb32abe60cca760764f5710bc66f",
+              "message": "docs: rewrite AllNamespaces design for dual-mode multi-tenancy"
+            },
+            {
+              "sha": "fb6b3dbf2b4be0033ebaf80de51a13d76741e747",
+              "message": "docs: scope tenant allowlist to all three OADP CRDs"
+            },
+            {
+              "sha": "e0d2736a32819b49dced6ba1a423ca225495dd76",
+              "message": "docs: adopt reviewer feedback on AllNamespaces design"
+            },
+            {
+              "sha": "b921294efdbe5cadd02857b592775e201f0a6874",
+              "message": "docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation"
+            },
+            {
+              "sha": "0d724302093a8ac71776a24c34bc310a5014811f",
+              "message": "docs: record live verification of tenant boundary behavior"
+            },
+            {
+              "sha": "d2663f2416eafccd225944a5bd3183bd637eeddc",
+              "message": "docs: fix mermaid diagrams that fail to render on GitHub"
+            },
+            {
+              "sha": "3fde879b0c68840c7de466e4333c1edc0b45b6fa",
+              "message": "docs: add mermaid diagrams to tenant boundary layer and security sections"
+            },
+            {
+              "sha": "ef5a14c052fb34f102665cc258c55e0df67bfc8e",
+              "message": "docs: scope CloudStorage bucket-ownership diagram to tenant namespaces"
+            },
+            {
+              "sha": "be847cc6fa4b724117b595cabfe44b33128d8281",
+              "message": "docs: design-doc coherence pass — invariants, structure, new diagrams"
+            },
+            {
+              "sha": "e3f2cda8da07f29a79b5902f9f469e3bfd8e4602",
+              "message": "docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path"
+            },
+            {
+              "sha": "2081ed15c733bbe411ea16475fe0e1dd7bb66a88",
+              "message": "docs: draft slim v2 design with linked annexes (new dir, unpushed)"
+            },
+            {
+              "sha": "2dbca0838bf246b9db4708409a03b1010596b928",
+              "message": "docs: move all diagrams into the v2 working set"
+            },
+            {
+              "sha": "ab4a7cb04638a0edd7b8251c641f64a9e0061de5",
+              "message": "docs: v2 design — navigation block, pillar diagram, pillar sections"
+            },
+            {
+              "sha": "96c755a89a2f1e052d8b6b378a2884597f594abf",
+              "message": "docs: caption the four allowlist diagrams in §4"
+            },
+            {
+              "sha": "b3490ee902b8ba15cc07f3dfe92be4b98449b422",
+              "message": "docs: rewrite design doc as narrative; wire four-doc corpus"
+            },
+            {
+              "sha": "f58322c808c3488f2723192acb7b99f4bd442c9f",
+              "message": "docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary"
+            },
+            {
+              "sha": "5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af",
+              "message": "docs(allnamespaces): measure cache scoping alternatives; live-verify split client"
+            },
+            {
               "sha": "eb2ef60547cf8ed46570d6638dabb74f6941be9b",
               "message": "Add non-admin backup schedules user documentation"
+            },
+            {
+              "sha": "6203bd419f7d0281abdcbaf5328c15d71f85466f",
+              "message": "docs(allnamespaces): all optional operands are operator-namespace-only"
+            },
+            {
+              "sha": "5686cfce7298e14a805e842c02e45fa0911b61c5",
+              "message": "docs(allnamespaces): archive v1 design and OLM transition timeline"
+            },
+            {
+              "sha": "3775e4f1335604821fa1ac84cf88c2c1efac5097",
+              "message": "docs(allnamespaces): flatten corpus — v2 promoted to parent"
+            },
+            {
+              "sha": "67fc2d29cf4465dfe42daae2552e3d7cbac1bc83",
+              "message": "docs(allnamespaces): address shubham's two doc nits"
             },
             {
               "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
@@ -2771,6 +3411,10 @@
             {
               "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
               "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
+            },
+            {
+              "sha": "4a2461c325b3abd7413deb3922b2d9be7f2ce743",
+              "message": "docs(allnamespaces): state the tenant credential rule explicitly"
             },
             {
               "sha": "2754fc2adee98b7d2b04a71cc3a25b47da436d03",
@@ -2783,6 +3427,10 @@
             {
               "sha": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
               "message": "Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority"
+            },
+            {
+              "sha": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
+              "message": "Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan"
             }
           ]
         },
@@ -4962,7 +5610,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "4m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4983,12 +5631,220 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "d4ae74be1c9a",
-          "head": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
+          "head": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
           "in_sync": false,
           "commits": [
             {
+              "sha": "5232502708a89ba130609bd8d269c5a6b88ecf0d",
+              "message": "docs: add design proposal for AllNamespaces install mode"
+            },
+            {
+              "sha": "58f36a79624b71cc93dd18e813e372fa2e627a44",
+              "message": "docs: present channels and packages as open delivery options"
+            },
+            {
+              "sha": "c195387cf5f51c9ecdf7d4c3cf4ed077837adaf6",
+              "message": "docs: simplify plan — AllNamespaces as install mode only"
+            },
+            {
+              "sha": "3bd49f077831147712519adc946e19159326d213",
+              "message": "docs: merge CSV change into build infra phase"
+            },
+            {
+              "sha": "4d9cb4feef32ba5ea6afd90edcda2c1903fd69e3",
+              "message": "docs: commit to channel approach, add upgrade path rationale"
+            },
+            {
+              "sha": "ba0713e845e9a10db029bd872cac7a3079c1f404",
+              "message": "docs: add deploy+CI phase before test scenarios"
+            },
+            {
+              "sha": "d1c375657dcef902307933db4fe62fcf56e831eb",
+              "message": "docs: address CodeRabbit review feedback"
+            },
+            {
+              "sha": "87b287e3b333608eadab2e09d4a34b0f0b8d0ee1",
+              "message": "docs: rewrite plan for single-CSV approach"
+            },
+            {
+              "sha": "b6360a25e9380ec4b9b0f3735d95b69efe0de4b1",
+              "message": "docs: incorporate review feedback and dual-mode test results"
+            },
+            {
+              "sha": "a3469b153fb44d3ecad2d4938701d3824b1c43a6",
+              "message": "docs: add Phase 3 for AllNamespaces install e2e tests"
+            },
+            {
+              "sha": "ec5bcde1abacc793f287e9246eef40f5c2531a7b",
+              "message": "docs: tighten design doc structure and clarity"
+            },
+            {
+              "sha": "f25f758aa0ca12d0be38b6ac56ba6ae4cdacea64",
+              "message": "docs: expand background with OLMv0/OLMv1 context and improve readability"
+            },
+            {
+              "sha": "91357ab5a3d1c8c32e1d5fe7fb30d02f4d9d1221",
+              "message": "docs: add sources and address unsupported claims in design doc"
+            },
+            {
+              "sha": "94a45aa0098414c1c5fd780c0d6d37fc0634ff3a",
+              "message": "docs: correct WATCH_NAMESPACE approach based on SDK and OLM research"
+            },
+            {
+              "sha": "daa2d3f315655b261c45c0b43ca366d43e69a97f",
+              "message": "feat: add OPERATOR_NAMESPACE env var and Go fallback for AllNamespaces mode"
+            },
+            {
+              "sha": "da1ca8e571436ff86d7852c98519d59012281758",
+              "message": "docs: update validation with confirmed AllNamespaces test results"
+            },
+            {
+              "sha": "b70795687575d2fee7b867d23d6b8de69900262a",
+              "message": "chore: revert implementation files, keep only design doc"
+            },
+            {
+              "sha": "1057f4e8257259f3adc3388aa99b504d739883c1",
+              "message": "docs: update Future Enhancements — OPERATOR_NAMESPACE already implemented"
+            },
+            {
+              "sha": "b00dc815aa9e7495c60fde63cf4a455e1ca9dab3",
+              "message": "docs: move multi-tenant Velero from Non-Goals to Future Considerations"
+            },
+            {
+              "sha": "0f73e412e7786065e52eb9304610dc088ea7ca0a",
+              "message": "docs: expand design for multi-tenant DPA support"
+            },
+            {
+              "sha": "7b49bf08eefcb7a6e243b025c5bf9909e8c40f3e",
+              "message": "docs: present both AllNamespaces install paths in Phase 2"
+            },
+            {
+              "sha": "f147dae22c4e7cb32e00e4a5437e07b75d2c7a41",
+              "message": "docs: record Change 5 velero RBAC design and live verification"
+            },
+            {
+              "sha": "2f798ca03f3aa351e3424281832bd7cb8c3c59a1",
+              "message": "docs: update commit references after history cleanup"
+            },
+            {
+              "sha": "e6e8d3a3c6141cee80a5bf83c73e5ae30503f189",
+              "message": "docs: update Change 5 commit reference to PR branch"
+            },
+            {
+              "sha": "8d978cf6408209011f61a9f01a71f4d85683a207",
+              "message": "docs: correct OLMv1 framing and add v0/v1 concept comparison diagrams"
+            },
+            {
+              "sha": "aef0d58647c8fa4b8296d60b8794aaffe336a79b",
+              "message": "docs: record mutex removal, review fixes, and CI results"
+            },
+            {
+              "sha": "8080e7bcddd3fb3aeab7b47b05906f30b680d042",
+              "message": "docs: record AllNamespaces CI jobs passing on PR 2488"
+            },
+            {
+              "sha": "43f11b255b0e5df983d605f0e1f92d6a51824dac",
+              "message": "docs: record CI evidence chain for the AllNamespaces install"
+            },
+            {
+              "sha": "91f3e07f5392c0f8890cee01f51095cb2868e014",
+              "message": "Add OLMv1 timeline and install-mode wiring docs"
+            },
+            {
+              "sha": "41c93293938e574635917f3105fb70c945d57898",
+              "message": "docs: add AllNamespaces-only upgrade failure analysis"
+            },
+            {
+              "sha": "9b06e24584524424ac96bf3294642099ac16fdf2",
+              "message": "docs: record dual-mode 1.7 validation"
+            },
+            {
+              "sha": "8b065776d2febb32abe60cca760764f5710bc66f",
+              "message": "docs: rewrite AllNamespaces design for dual-mode multi-tenancy"
+            },
+            {
+              "sha": "fb6b3dbf2b4be0033ebaf80de51a13d76741e747",
+              "message": "docs: scope tenant allowlist to all three OADP CRDs"
+            },
+            {
+              "sha": "e0d2736a32819b49dced6ba1a423ca225495dd76",
+              "message": "docs: adopt reviewer feedback on AllNamespaces design"
+            },
+            {
+              "sha": "b921294efdbe5cadd02857b592775e201f0a6874",
+              "message": "docs: add tenant trust model and CVE-2026-133354 reference; sync design with implementation"
+            },
+            {
+              "sha": "0d724302093a8ac71776a24c34bc310a5014811f",
+              "message": "docs: record live verification of tenant boundary behavior"
+            },
+            {
+              "sha": "d2663f2416eafccd225944a5bd3183bd637eeddc",
+              "message": "docs: fix mermaid diagrams that fail to render on GitHub"
+            },
+            {
+              "sha": "3fde879b0c68840c7de466e4333c1edc0b45b6fa",
+              "message": "docs: add mermaid diagrams to tenant boundary layer and security sections"
+            },
+            {
+              "sha": "ef5a14c052fb34f102665cc258c55e0df67bfc8e",
+              "message": "docs: scope CloudStorage bucket-ownership diagram to tenant namespaces"
+            },
+            {
+              "sha": "be847cc6fa4b724117b595cabfe44b33128d8281",
+              "message": "docs: design-doc coherence pass — invariants, structure, new diagrams"
+            },
+            {
+              "sha": "e3f2cda8da07f29a79b5902f9f469e3bfd8e4602",
+              "message": "docs: explain WATCH_NAMESPACE vs OPERATOR_NAMESPACE; add reading path"
+            },
+            {
+              "sha": "2081ed15c733bbe411ea16475fe0e1dd7bb66a88",
+              "message": "docs: draft slim v2 design with linked annexes (new dir, unpushed)"
+            },
+            {
+              "sha": "2dbca0838bf246b9db4708409a03b1010596b928",
+              "message": "docs: move all diagrams into the v2 working set"
+            },
+            {
+              "sha": "ab4a7cb04638a0edd7b8251c641f64a9e0061de5",
+              "message": "docs: v2 design — navigation block, pillar diagram, pillar sections"
+            },
+            {
+              "sha": "96c755a89a2f1e052d8b6b378a2884597f594abf",
+              "message": "docs: caption the four allowlist diagrams in §4"
+            },
+            {
+              "sha": "b3490ee902b8ba15cc07f3dfe92be4b98449b422",
+              "message": "docs: rewrite design doc as narrative; wire four-doc corpus"
+            },
+            {
+              "sha": "f58322c808c3488f2723192acb7b99f4bd442c9f",
+              "message": "docs(allnamespaces): rewrite v2 design as five-pillar narrative; drop glossary"
+            },
+            {
+              "sha": "5807cfd997de3d9c7d24ef6e4a654bfe3b37a5af",
+              "message": "docs(allnamespaces): measure cache scoping alternatives; live-verify split client"
+            },
+            {
               "sha": "eb2ef60547cf8ed46570d6638dabb74f6941be9b",
               "message": "Add non-admin backup schedules user documentation"
+            },
+            {
+              "sha": "6203bd419f7d0281abdcbaf5328c15d71f85466f",
+              "message": "docs(allnamespaces): all optional operands are operator-namespace-only"
+            },
+            {
+              "sha": "5686cfce7298e14a805e842c02e45fa0911b61c5",
+              "message": "docs(allnamespaces): archive v1 design and OLM transition timeline"
+            },
+            {
+              "sha": "3775e4f1335604821fa1ac84cf88c2c1efac5097",
+              "message": "docs(allnamespaces): flatten corpus — v2 promoted to parent"
+            },
+            {
+              "sha": "67fc2d29cf4465dfe42daae2552e3d7cbac1bc83",
+              "message": "docs(allnamespaces): address shubham's two doc nits"
             },
             {
               "sha": "55dd06a04c670b9cded0fc4c56b4f4f8101f1e7f",
@@ -4997,6 +5853,10 @@
             {
               "sha": "eeff4ac490b76e67a6f23be435475519b334b7e1",
               "message": "Merge pull request #2573 from shubham-pampattiwar/nonadmin-schedule-manifests-1.19"
+            },
+            {
+              "sha": "4a2461c325b3abd7413deb3922b2d9be7f2ce743",
+              "message": "docs(allnamespaces): state the tenant credential rule explicitly"
             },
             {
               "sha": "2754fc2adee98b7d2b04a71cc3a25b47da436d03",
@@ -5009,6 +5869,10 @@
             {
               "sha": "5e0ee42b01d8bd7c5f48ff9b59ae7e5d09e46b6a",
               "message": "Merge pull request #2579 from redhat-chai-bot/oadp-operator-add-volumeattributesclasses-restore-priority"
+            },
+            {
+              "sha": "d312bf9379ddf3c3717aec1dc4fa197305f91cbe",
+              "message": "Merge pull request #2371 from Joeavaikath/worktree-allnamespaces-plan"
             }
           ]
         },
@@ -5133,7 +5997,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "3m ago"
         },
         "upstream_sync": {
           "status": "na",
