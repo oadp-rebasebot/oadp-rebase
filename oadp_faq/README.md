@@ -3,7 +3,7 @@
 Common questions and answers collected from recurring OADP support discussions.
 
 <!-- BEGIN AUTO-MAINTAINED: forum-oadp -->
-Last content update: 2026-11-23
+Last content update: 2026-12-21
 
 ## Installation and configuration
 
@@ -353,6 +353,12 @@ When a restored virtual machine runs alongside the original, regenerate its mach
 
 A Windows virtual machine backup can end PartiallyFailed when the guest agent does not complete the freeze or thaw step in time. Re-run the backup, and if it keeps failing, back the virtual machine up with the freeze hooks skipped. See [OADP backup of Windows VMs ends with PartiallyFailed status](https://access.redhat.com/solutions/7101204).
 
+### Why does backing up one VM also include PVCs from another VM that shares an RWX volume?
+
+This is expected Velero behavior. When a PVC is included in a backup, Velero also includes every pod that mounts it. If the additional pod is a virtual machine, all of that VM's PVCs are backed up as well. This chain of inclusions can increase the backup item count when virtual machines share ReadWriteMany (RWX) volumes such as shared ISO or guest-tools disks.
+
+To prevent the shared volume from pulling in additional VMs, exclude that PVC by name in the backup specification or use a resource policy to skip it.
+
 ### Why is Ceph capacity higher than expected after restoring VMs?
 
 Restoring virtual machines into Ceph-backed storage can consume more capacity than the source cluster reported for the same virtual machines, because of how restored disks are provisioned. Plan for the difference; see [restoring a single virtual machine](https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/backup_and_restore/oadp-application-backup-and-restore#oadp-restore-single-vm_installing-oadp-kubevirt).
@@ -367,7 +373,37 @@ Yes. From OADP 1.5 onward, OADP supports self-service backup and restore, so use
 
 Yes. Multiple OADP deployments can run in one cluster, each in its own namespace, so different administrators manage their own instance. Every deployment must be the same OADP version, and each needs its own credentials and backup storage location configuration. Each deployment still has cluster-wide access by default.
 
+### How are NonAdminBackup objects cleaned up after the underlying Velero backup expires?
+
+When Velero's garbage collection removes a backup that has exceeded its time-to-live (TTL), the `NonAdminBackup` wrapper CR that created it is not automatically deleted. These orphaned objects remain in the user's namespace.
+
+Remove stale NonAdminBackup objects manually:
+
+```sh
+oc delete nonadminbackup <name> -n <namespace>
+```
+
+### Why does Kopia maintenance never run for non-admin backups?
+
+When using `NonAdminBackupStorageLocation` (NABSL), the generated `BackupStorageLocation` names include a UUID, which makes the resulting `BackupRepository` names longer than 63 characters. Velero places the full repository name in a Kubernetes label on the maintenance `Job`, and Kubernetes rejects labels longer than 63 characters. As a result, the maintenance `Job` is never created.
+
+The backed-up data remains intact. Maintenance will catch up once the issue is resolved. To work around the problem in OADP 1.5, use an admin-level `BackupStorageLocation` with a short name instead of a `NonAdminBackupStorageLocation`. This issue is fixed in OADP 1.6.
+
 ## Troubleshooting
+
+### How do I clean up orphaned BackupRepository CRs after deleting a BackupStorageLocation?
+
+Deleting a `BackupStorageLocation` does not automatically remove the `BackupRepository` custom resources that referenced it. These orphaned CRs cause repeated reconciliation errors in the Velero logs.
+
+Delete the orphaned BackupRepository objects by filtering on the BSL label:
+
+```sh
+oc delete backuprepository -n openshift-adp -l velero.io/storage-location=<bsl-name>
+```
+
+This removes only the cluster-side custom resources and does not affect data already stored in the object storage bucket.
+
+See [deleting a backup repository](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/backup_and_restore/oadp-application-backup-and-restore#oadp-deleting-backup-repository_deleting-backups).
 
 ### How do I collect OADP diagnostics with must-gather?
 
@@ -378,6 +414,32 @@ oc adm must-gather --image=registry.redhat.io/oadp/oadp-mustgather-rhel9:<oadp-v
 ```
 
 The `--skip-tls` argument is needed when the cluster does not trust the certificates that gather uses. See [running must-gather](https://docs.redhat.com/en/documentation/openshift_container_platform/latest/html/backup_and_restore/oadp-application-backup-and-restore#oadp-running-must-gather_using-the-must-gather-tool).
+
+### Why does backup deletion get stuck with an ENAMETOOLONG error?
+
+When Velero processes a `DeleteBackupRequest`, it extracts the backup tarball to a local temporary directory. If a Kubernetes resource has a fully qualified name long enough that the extracted filename component exceeds the Linux `NAME_MAX` limit of 255 bytes, the extraction fails with `ENAMETOOLONG`. This leaves the `DeleteBackupRequest` stuck in `InProgress` and the associated `Backup` stuck in `Deleting`, because garbage collection skips backups with pending deletion requests.
+
+Resources such as `identities.user.openshift.io` often produce paths that exceed this limit.
+
+To recover:
+
+1. Exclude the problematic resource type from future backups by adding it to `spec.excludedResources` in the `Backup` spec.
+2. Remove stuck `DeleteBackupRequest` objects:
+
+```sh
+oc delete deletebackuprequests.velero.io -n openshift-adp --all
+```
+
+3. Remove stuck `Backup` objects by clearing their finalizers:
+
+```sh
+oc patch backup <backup-name> -n openshift-adp --type merge -p '{"metadata":{"finalizers":null}}'
+oc delete backup <backup-name> -n openshift-adp
+```
+
+4. Clean up the corresponding backup data from object storage manually if needed.
+
+This is tracked in upstream Velero issue [#8434](https://github.com/velero-io/velero/issues/8434).
 
 ### Why do node agent pods crash on managed cloud platforms that relocate kubelet data?
 
