@@ -3,7 +3,7 @@
 Common questions and answers collected from recurring OADP support discussions.
 
 <!-- BEGIN AUTO-MAINTAINED: forum-oadp -->
-Last content update: 2026-12-14
+Last content update: 2026-12-21
 
 ## Installation and configuration
 
@@ -373,6 +373,16 @@ Yes. From OADP 1.5 onward, OADP supports self-service backup and restore, so use
 
 Yes. Multiple OADP deployments can run in one cluster, each in its own namespace, so different administrators manage their own instance. Every deployment must be the same OADP version, and each needs its own credentials and backup storage location configuration. Each deployment still has cluster-wide access by default.
 
+### How are NonAdminBackup objects cleaned up after the underlying Velero backup expires?
+
+When Velero's garbage collection removes a backup that has exceeded its time-to-live (TTL), the `NonAdminBackup` wrapper CR that created it is not automatically deleted. These orphaned objects remain in the user's namespace.
+
+Remove stale NonAdminBackup objects manually:
+
+```sh
+oc delete nonadminbackup <name> -n <namespace>
+```
+
 ### Why does Kopia maintenance never run for non-admin backups?
 
 When using `NonAdminBackupStorageLocation` (NABSL), the generated `BackupStorageLocation` names include a UUID, which makes the resulting `BackupRepository` names longer than 63 characters. Velero places the full repository name in a Kubernetes label on the maintenance `Job`, and Kubernetes rejects labels longer than 63 characters. As a result, the maintenance `Job` is never created.
@@ -380,6 +390,20 @@ When using `NonAdminBackupStorageLocation` (NABSL), the generated `BackupStorage
 The backed-up data remains intact. Maintenance will catch up once the issue is resolved. To work around the problem in OADP 1.5, use an admin-level `BackupStorageLocation` with a short name instead of a `NonAdminBackupStorageLocation`. This issue is fixed in OADP 1.6.
 
 ## Troubleshooting
+
+### How do I clean up orphaned BackupRepository CRs after deleting a BackupStorageLocation?
+
+Deleting a `BackupStorageLocation` does not automatically remove the `BackupRepository` custom resources that referenced it. These orphaned CRs cause repeated reconciliation errors in the Velero logs.
+
+Delete the orphaned BackupRepository objects by filtering on the BSL label:
+
+```sh
+oc delete backuprepository -n openshift-adp -l velero.io/storage-location=<bsl-name>
+```
+
+This removes only the cluster-side custom resources and does not affect data already stored in the object storage bucket.
+
+See [deleting a backup repository](https://docs.redhat.com/en/documentation/openshift_container_platform/4.18/html/backup_and_restore/oadp-application-backup-and-restore#oadp-deleting-backup-repository_deleting-backups).
 
 ### How do I collect OADP diagnostics with must-gather?
 
