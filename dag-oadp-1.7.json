@@ -233,14 +233,14 @@
       },
       "gomod_drifts": [
         {
-          "module": "google.golang.org/api",
-          "downstream": "v0.283.0",
-          "upstream": "v0.293.0"
-        },
-        {
           "module": "google.golang.org/grpc",
           "downstream": "v1.83.2",
           "upstream": "v1.85.0-dev.0.20260825072537-93e31b48545e"
+        },
+        {
+          "module": "google.golang.org/api",
+          "downstream": "v0.283.0",
+          "upstream": "v0.293.0"
         }
       ],
       "issues": [
@@ -416,6 +416,31 @@
           "upstream": "v0.43.0"
         },
         {
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "google.golang.org/protobuf",
+          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
+          "upstream": "v1.36.12"
+        },
+        {
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
           "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
           "downstream": "v8.4.0",
           "upstream": "v8.6.0"
@@ -426,44 +451,19 @@
           "upstream": "v0.49.0"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
-        },
-        {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
-        },
-        {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "google.golang.org/protobuf",
-          "downstream": "v1.36.12-0.20260120151049-f2248ac996af",
-          "upstream": "v1.36.12"
-        },
-        {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
         }
       ],
       "issues": [
@@ -1773,19 +1773,9 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
-        },
-        {
-          "module": "github.com/onsi/gomega",
-          "downstream": "v1.37.0",
-          "upstream": "v1.40.0"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.33.5",
-          "upstream": "v0.36.4"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/client-go",
@@ -1798,17 +1788,27 @@
           "upstream": "v2.140.0"
         },
         {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
+        },
+        {
           "module": "github.com/spf13/pflag",
           "downstream": "v1.0.5",
           "upstream": "v1.0.10"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.33.5",
+          "upstream": "v0.36.4"
         },
         {
-          "module": "k8s.io/api",
+          "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
         },
@@ -1828,14 +1828,14 @@
           "upstream": "v1.7.7"
         },
         {
+          "module": "github.com/onsi/gomega",
+          "downstream": "v1.37.0",
+          "upstream": "v1.40.0"
+        },
+        {
           "module": "github.com/sirupsen/logrus",
           "downstream": "v1.9.3",
           "upstream": "v1.9.4"
-        },
-        {
-          "module": "kubevirt.io/api",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
         }
       ],
       "issues": [
@@ -6744,17 +6744,17 @@
       ],
       "gomod_drifts": [
         {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
         },
         {
           "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         }
