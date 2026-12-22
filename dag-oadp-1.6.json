@@ -45,12 +45,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#79"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "3 pending"
         },
         "productized": {
           "status": "na",
@@ -69,6 +69,29 @@
           "summary": ""
         }
       },
+      "pr_checks": {
+        "pr": 79,
+        "total": 6,
+        "passing": 2,
+        "failing": [],
+        "pending": [
+          {
+            "name": "Lint (ubuntu-latest)",
+            "url": "https://github.com/migtools/kopia/actions/runs/51005106378/job/157467307112",
+            "e2e": false
+          },
+          {
+            "name": "Tests (ubuntu-latest)",
+            "url": "https://github.com/migtools/kopia/actions/runs/51005106262/job/157467306741",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/build",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kopia/79/pull-ci-migtools-kopia-oadp-1.6-build/2135283239630147584",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
@@ -77,19 +100,12 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-22T07:56:23Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -169,19 +185,12 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-22T07:56:23Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -236,12 +245,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#72"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -253,12 +262,31 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
           "summary": ""
         }
+      },
+      "pr_checks": {
+        "pr": 72,
+        "total": 8,
+        "passing": 5,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Ffilebrowser+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Ffilebrowser%2Foadp-1.6%2F20261222-1",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_filebrowser/72/pull-ci-migtools-filebrowser-oadp-1.6-images/2135282983131680768",
+            "e2e": false
+          }
+        ]
       },
       "branch_checks": {
         "total": 9,
@@ -268,19 +296,12 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-22T07:56:23Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -352,7 +373,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -367,19 +388,12 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-22T07:56:23Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -451,7 +465,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -589,7 +603,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -697,7 +711,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -825,7 +839,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "56m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1073,7 +1087,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1181,7 +1195,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1290,7 +1304,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1916,7 +1930,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -2024,7 +2038,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2729,7 +2743,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3476,7 +3490,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4105,7 +4119,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4720,7 +4734,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5329,48 +5343,6 @@
           ]
         },
         {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "47fc4a34751a",
-          "head": "edc0f1c343b1238c4ac30c0df150d93195207780",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "c698479f7fdaedcd0f884769bf1193e83bf1591d",
-              "message": "ci: disable quay binaries push workflow"
-            },
-            {
-              "sha": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-              "message": "Merge pull request #62 from migtools/ci/disable-quay-push-1.6"
-            },
-            {
-              "sha": "870faaef8bc059aeca12886e30c7b344a0a9b79e",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "9582f78fbeb0635925bad9b049a2c38e374cfc74",
-              "message": "Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "0b8155cc459453bebdc7c23783657c82204ee2f5",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "3e62d15b4ad99ff69dc013100344bb19a3e611be",
-              "message": "Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1"
-            },
-            {
-              "sha": "214a888b4d62d9e3f3235fe93532eb63fadaa334",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "edc0f1c343b1238c4ac30c0df150d93195207780",
-              "message": "Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1"
-            }
-          ]
-        },
-        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -5905,6 +5877,48 @@
               "message": "Merge pull request #84 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261211-1"
             }
           ]
+        },
+        {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "47fc4a34751a",
+          "head": "edc0f1c343b1238c4ac30c0df150d93195207780",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "c698479f7fdaedcd0f884769bf1193e83bf1591d",
+              "message": "ci: disable quay binaries push workflow"
+            },
+            {
+              "sha": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
+              "message": "Merge pull request #62 from migtools/ci/disable-quay-push-1.6"
+            },
+            {
+              "sha": "870faaef8bc059aeca12886e30c7b344a0a9b79e",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "9582f78fbeb0635925bad9b049a2c38e374cfc74",
+              "message": "Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "0b8155cc459453bebdc7c23783657c82204ee2f5",
+              "message": "Fix 3 CVEs"
+            },
+            {
+              "sha": "3e62d15b4ad99ff69dc013100344bb19a3e611be",
+              "message": "Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1"
+            },
+            {
+              "sha": "214a888b4d62d9e3f3235fe93532eb63fadaa334",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "edc0f1c343b1238c4ac30c0df150d93195207780",
+              "message": "Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1"
+            }
+          ]
         }
       ],
       "issues": [
@@ -6011,7 +6025,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6766,7 +6780,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "26m ago"
+          "summary": "55m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -7357,6 +7371,31 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [],
-  "cve_generated_at": "2026-12-22T07:02:42Z"
+  "cve_prs": [
+    {
+      "org": "migtools",
+      "repo": "kopia",
+      "number": 79,
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/kopia/pull/79",
+      "created": "2026-12-22"
+    },
+    {
+      "org": "openshift",
+      "repo": "restic",
+      "number": 88,
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/restic/pull/88",
+      "created": "2026-12-22"
+    },
+    {
+      "org": "migtools",
+      "repo": "filebrowser",
+      "number": 72,
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/migtools/filebrowser/pull/72",
+      "created": "2026-12-22"
+    }
+  ],
+  "cve_generated_at": "2026-12-22T07:56:23Z"
 }
