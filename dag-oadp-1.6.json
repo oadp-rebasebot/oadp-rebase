@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -381,7 +381,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -503,7 +503,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -627,7 +627,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -771,7 +771,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1045,7 +1045,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1169,7 +1169,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1294,7 +1294,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1928,7 +1928,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -2003,8 +2003,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "3 passing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -2052,7 +2052,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2669,9 +2669,15 @@
       ],
       "branch_checks": {
         "total": 3,
-        "passing": 3,
+        "passing": 2,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-migtools-oadp-non-admin-oadp-1.6-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-oadp-non-admin-oadp-1.6-images/2135404975646314496",
+            "e2e": false
+          }
+        ]
       },
       "cves": {
         "critical": 0,
@@ -2765,7 +2771,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3520,7 +3526,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4157,7 +4163,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4748,7 +4754,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/6"
+          "summary": "0/6"
         },
         "go_version": {
           "status": "ok",
@@ -4780,7 +4786,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4793,8 +4799,26 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "2367e0fd45af",
-          "head": "2367e0fd45af64340ae6ccf9178431f23c8cbec7",
-          "in_sync": true
+          "head": "d30394306faabf67251a38bd560691498c2ce053",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "0e6423ac9e226c05464393effded49843c82cb94",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "7fb7d33e604da60462e9994fb510dd0efba2eb2f",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "23a99a5d18be24408448fa8fcc932596fc103aaa",
+              "message": "Use vmware-tanzu velero module path on oadp-1.6"
+            },
+            {
+              "sha": "d30394306faabf67251a38bd560691498c2ce053",
+              "message": "Merge pull request #408 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.6"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/oadp-operator",
@@ -5397,56 +5421,6 @@
           ]
         },
         {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "47fc4a34751a",
-          "head": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "c698479f7fdaedcd0f884769bf1193e83bf1591d",
-              "message": "ci: disable quay binaries push workflow"
-            },
-            {
-              "sha": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
-              "message": "Merge pull request #62 from migtools/ci/disable-quay-push-1.6"
-            },
-            {
-              "sha": "870faaef8bc059aeca12886e30c7b344a0a9b79e",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "9582f78fbeb0635925bad9b049a2c38e374cfc74",
-              "message": "Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "0b8155cc459453bebdc7c23783657c82204ee2f5",
-              "message": "Fix 3 CVEs"
-            },
-            {
-              "sha": "3e62d15b4ad99ff69dc013100344bb19a3e611be",
-              "message": "Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1"
-            },
-            {
-              "sha": "214a888b4d62d9e3f3235fe93532eb63fadaa334",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "edc0f1c343b1238c4ac30c0df150d93195207780",
-              "message": "Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1"
-            },
-            {
-              "sha": "d3995c339ce3114540b56859049ed4c778e512e6",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
-              "message": "Merge pull request #79 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261222-1"
-            }
-          ]
-        },
-        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -5997,12 +5971,62 @@
               "message": "Merge pull request #88 from oadp-rebasebot/cve-fix/restic/oadp-1.6/20261222-1"
             }
           ]
+        },
+        {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "47fc4a34751a",
+          "head": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "c698479f7fdaedcd0f884769bf1193e83bf1591d",
+              "message": "ci: disable quay binaries push workflow"
+            },
+            {
+              "sha": "f83e62070a5dc7db7b75aa0f571f29bf369012dc",
+              "message": "Merge pull request #62 from migtools/ci/disable-quay-push-1.6"
+            },
+            {
+              "sha": "870faaef8bc059aeca12886e30c7b344a0a9b79e",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "9582f78fbeb0635925bad9b049a2c38e374cfc74",
+              "message": "Merge pull request #69 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "0b8155cc459453bebdc7c23783657c82204ee2f5",
+              "message": "Fix 3 CVEs"
+            },
+            {
+              "sha": "3e62d15b4ad99ff69dc013100344bb19a3e611be",
+              "message": "Merge pull request #71 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261210-1"
+            },
+            {
+              "sha": "214a888b4d62d9e3f3235fe93532eb63fadaa334",
+              "message": "Fix 1 CVEs"
+            },
+            {
+              "sha": "edc0f1c343b1238c4ac30c0df150d93195207780",
+              "message": "Merge pull request #72 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261211-1"
+            },
+            {
+              "sha": "d3995c339ce3114540b56859049ed4c778e512e6",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
+              "message": "Merge pull request #79 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261222-1"
+            }
+          ]
         }
       ],
       "issues": [
         {
           "severity": "error",
-          "message": "5 internal dep(s) out of sync"
+          "message": "6 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -6071,7 +6095,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/4"
+          "summary": "0/4"
         },
         "go_version": {
           "status": "ok",
@@ -6103,7 +6127,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6116,8 +6140,26 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "2367e0fd45af",
-          "head": "2367e0fd45af64340ae6ccf9178431f23c8cbec7",
-          "in_sync": true
+          "head": "d30394306faabf67251a38bd560691498c2ce053",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "0e6423ac9e226c05464393effded49843c82cb94",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "7fb7d33e604da60462e9994fb510dd0efba2eb2f",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "23a99a5d18be24408448fa8fcc932596fc103aaa",
+              "message": "Use vmware-tanzu velero module path on oadp-1.6"
+            },
+            {
+              "sha": "d30394306faabf67251a38bd560691498c2ce053",
+              "message": "Merge pull request #408 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.6"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/oadp-operator",
@@ -6773,7 +6815,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "3 internal dep(s) out of sync"
+          "message": "4 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -6874,7 +6916,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",

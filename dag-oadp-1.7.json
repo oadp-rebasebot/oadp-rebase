@@ -146,7 +146,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -224,7 +224,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -324,7 +324,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -411,19 +411,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
           "module": "google.golang.org/grpc",
           "downstream": "v1.82.1",
           "upstream": "v1.83.2"
-        },
-        {
-          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
-          "downstream": "v8.4.0",
-          "upstream": "v8.6.0"
         },
         {
           "module": "go.yaml.in/yaml/v3",
@@ -436,24 +431,19 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
-        },
-        {
-          "module": "k8s.io/client-go",
+          "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
         },
         {
-          "module": "golang.org/x/text",
-          "downstream": "v0.37.0",
-          "upstream": "v0.43.0"
+          "module": "github.com/kubernetes-csi/external-snapshotter/client/v8",
+          "downstream": "v8.4.0",
+          "upstream": "v8.6.0"
         },
         {
           "module": "google.golang.org/protobuf",
@@ -461,9 +451,19 @@
           "upstream": "v1.36.12"
         },
         {
-          "module": "k8s.io/api",
+          "module": "golang.org/x/text",
+          "downstream": "v0.37.0",
+          "upstream": "v0.43.0"
+        },
+        {
+          "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
         }
       ],
       "issues": [
@@ -752,7 +752,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1773,17 +1773,32 @@
       ],
       "gomod_drifts": [
         {
+          "module": "github.com/onsi/ginkgo/v2",
+          "downstream": "v2.23.4",
+          "upstream": "v2.28.3"
+        },
+        {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
         },
         {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/api",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
         },
@@ -1793,17 +1808,7 @@
           "upstream": "v0.36.4"
         },
         {
-          "module": "github.com/sirupsen/logrus",
-          "downstream": "v1.9.3",
-          "upstream": "v1.9.4"
-        },
-        {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
-        },
-        {
-          "module": "kubevirt.io/client-go",
+          "module": "kubevirt.io/api",
           "downstream": "v1.7.1",
           "upstream": "v1.10.0"
         },
@@ -1813,9 +1818,14 @@
           "upstream": "v1.7.7"
         },
         {
-          "module": "github.com/onsi/ginkgo/v2",
-          "downstream": "v2.23.4",
-          "upstream": "v2.28.3"
+          "module": "github.com/onsi/gomega",
+          "downstream": "v1.37.0",
+          "upstream": "v1.40.0"
+        },
+        {
+          "module": "github.com/sirupsen/logrus",
+          "downstream": "v1.9.3",
+          "upstream": "v1.9.4"
         },
         {
           "module": "k8s.io/klog/v2",
@@ -1823,19 +1833,9 @@
           "upstream": "v2.140.0"
         },
         {
-          "module": "kubevirt.io/api",
+          "module": "kubevirt.io/client-go",
           "downstream": "v1.7.1",
           "upstream": "v1.10.0"
-        },
-        {
-          "module": "github.com/onsi/gomega",
-          "downstream": "v1.37.0",
-          "upstream": "v1.40.0"
-        },
-        {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
         }
       ],
       "issues": [
@@ -2031,7 +2031,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2159,7 +2159,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3291,7 +3291,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4317,11 +4317,6 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
           "module": "k8s.io/client-go",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -4330,6 +4325,11 @@
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         }
       ],
       "issues": [
@@ -4511,7 +4511,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5723,7 +5723,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6744,11 +6744,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
@@ -6757,6 +6752,11 @@
           "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         }
       ],
       "issues": [
@@ -6946,7 +6946,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7967,14 +7967,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "k8s.io/api",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
           "module": "github.com/stretchr/testify",
           "downstream": "v1.11.1",
           "upstream": "v1.12.1"
+        },
+        {
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "k8s.io/apimachinery",
@@ -8119,8 +8119,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "fail",
-          "summary": "2 failing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -8168,7 +8168,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10208,21 +10208,16 @@
         }
       ],
       "branch_checks": {
-        "total": 15,
-        "passing": 13,
-        "failing": [
+        "total": 3,
+        "passing": 2,
+        "failing": [],
+        "pending": [
           {
-            "name": "project-check",
-            "url": "https://github.com/migtools/oadp-non-admin/actions/runs/43899188070/job/133410857629",
-            "e2e": false
-          },
-          {
-            "name": "oadp-compatibility-check",
-            "url": "https://github.com/migtools/oadp-non-admin/actions/runs/43899188070/job/133410857512",
+            "name": "branch-ci-migtools-oadp-non-admin-oadp-1.7-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-oadp-non-admin-oadp-1.7-images/2135404977324036096",
             "e2e": false
           }
-        ],
-        "pending": []
+        ]
       },
       "cves": {
         "critical": 0,
@@ -10372,7 +10367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11548,7 +11543,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11676,7 +11671,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12887,7 +12882,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12900,7 +12895,7 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "4e222296abc4",
-          "head": "aac2b3bbcc51352cf086d26dbec88e6a48393c93",
+          "head": "e3dde6a9e0347250846992464574b997a24c95b4",
           "in_sync": false,
           "commits": [
             {
@@ -13066,6 +13061,22 @@
             {
               "sha": "aac2b3bbcc51352cf086d26dbec88e6a48393c93",
               "message": "Merge pull request #397 from kaovilai/ci/fix-pre-existing-gha-oadp-dev"
+            },
+            {
+              "sha": "4b22fb987e6718b7955ccf3663af6be74c55d08d",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "7dfe161cc54038646c2d4e73f79152e7bad0bba2",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "9e6bad2ede5cb39be180d26599a5c245db6200f5",
+              "message": "Use vmware-tanzu velero module path on oadp-1.7"
+            },
+            {
+              "sha": "e3dde6a9e0347250846992464574b997a24c95b4",
+              "message": "Merge pull request #410 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.7"
             }
           ]
         },
@@ -17274,7 +17285,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -17287,7 +17298,7 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "ea5836d1776b",
-          "head": "aac2b3bbcc51352cf086d26dbec88e6a48393c93",
+          "head": "e3dde6a9e0347250846992464574b997a24c95b4",
           "in_sync": false,
           "commits": [
             {
@@ -17321,6 +17332,22 @@
             {
               "sha": "aac2b3bbcc51352cf086d26dbec88e6a48393c93",
               "message": "Merge pull request #397 from kaovilai/ci/fix-pre-existing-gha-oadp-dev"
+            },
+            {
+              "sha": "4b22fb987e6718b7955ccf3663af6be74c55d08d",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "7dfe161cc54038646c2d4e73f79152e7bad0bba2",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "9e6bad2ede5cb39be180d26599a5c245db6200f5",
+              "message": "Use vmware-tanzu velero module path on oadp-1.7"
+            },
+            {
+              "sha": "e3dde6a9e0347250846992464574b997a24c95b4",
+              "message": "Merge pull request #410 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.7"
             }
           ]
         },
@@ -20356,7 +20383,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "46m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
