@@ -45,12 +45,12 @@
           "summary": ""
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#78"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "na",
@@ -69,21 +69,45 @@
           "summary": ""
         }
       },
-      "cves": {
-        "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
-        "findings": [
+      "pr_checks": {
+        "pr": 78,
+        "total": 11,
+        "passing": 6,
+        "failing": [
           {
-            "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkopia+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fkopia%2Foadp-1.4%2F20261222-1",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "Compat Test",
+            "url": "https://github.com/migtools/kopia/actions/runs/50981829524/job/157391500718",
+            "e2e": false
           },
           {
-            "id": "CVE-2026-97047",
+            "name": "Tests",
+            "url": "https://github.com/migtools/kopia/actions/runs/50981829464/job/157391500428",
+            "e2e": false
+          }
+        ]
+      },
+      "cves": {
+        "critical": 1,
+        "high": 1,
+        "fixable": 2,
+        "scanned_at": "2026-12-22T05:32:26Z",
+        "findings": [
+          {
+            "id": "CVE-2026-37236",
+            "severity": "CRITICAL",
+            "package": "github.com/grpc-ecosystem/grpc-gateway/v2",
+            "installed_version": "v2.28.0",
+            "fixed_version": "2.29.0"
+          },
+          {
+            "id": "CVE-2026-97044",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -163,19 +187,12 @@
       },
       "cves": {
         "critical": 0,
-        "high": 2,
-        "fixable": 2,
-        "scanned_at": "2026-12-20T07:26:16Z",
+        "high": 1,
+        "fixable": 1,
+        "scanned_at": "2026-12-22T05:32:26Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
-          },
-          {
-            "id": "CVE-2026-97047",
             "severity": "HIGH",
             "package": "golang.org/x/net",
             "installed_version": "v0.62.0",
@@ -247,7 +264,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +381,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "32m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -451,7 +468,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -566,7 +583,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -653,7 +670,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "32m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -741,7 +758,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -829,7 +846,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -916,7 +933,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1047,7 +1064,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1174,7 +1191,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "33m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1209,6 +1226,23 @@
       "clean_scanned_at": "2026-12-22T05:02:55Z"
     }
   ],
-  "cve_prs": [],
-  "cve_generated_at": "2026-12-22T05:02:55Z"
+  "cve_prs": [
+    {
+      "org": "migtools",
+      "repo": "kopia",
+      "number": 78,
+      "title": "fix(deps): Fix CVE-2026-37236, CVE-2026-97044",
+      "url": "https://github.com/migtools/kopia/pull/78",
+      "created": "2026-12-22"
+    },
+    {
+      "org": "openshift",
+      "repo": "restic",
+      "number": 87,
+      "title": "fix(deps): Fix CVE-2026-97044",
+      "url": "https://github.com/openshift/restic/pull/87",
+      "created": "2026-12-22"
+    }
+  ],
+  "cve_generated_at": "2026-12-22T05:32:26Z"
 }
