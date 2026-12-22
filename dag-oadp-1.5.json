@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -364,7 +364,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -472,7 +472,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -573,8 +573,8 @@
           "summary": ""
         },
         "upstream_image": {
-          "status": "ok",
-          "summary": "2m ago"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_sync": {
           "status": "na",
@@ -589,6 +589,12 @@
           "have": "837d33b38add",
           "head": "837d33b38add7c0e06a48ef86ea2afb53d2895cb",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "no images found with tag oadp-1.5 on quay.io; push upstream images"
         }
       ],
       "branch_checks": {
@@ -738,7 +744,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -846,7 +852,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -955,7 +961,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1064,7 +1070,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1123,8 +1129,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "7 passing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -1172,7 +1178,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1199,9 +1205,15 @@
       ],
       "branch_checks": {
         "total": 7,
-        "passing": 7,
+        "passing": 6,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-migtools-oadp-non-admin-oadp-1.5-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-oadp-non-admin-oadp-1.5-images/2135436490082095104",
+            "e2e": false
+          }
+        ]
       },
       "cves": {
         "critical": 0,
@@ -1288,7 +1300,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1385,8 +1397,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "6/6"
+          "status": "fail",
+          "summary": "5/6"
         },
         "go_version": {
           "status": "ok",
@@ -1418,7 +1430,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1431,8 +1443,38 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "6da07e082634",
-          "head": "6da07e082634368e87810c7c8aedcc53f7565209",
-          "in_sync": true
+          "head": "531c5b9f2090d1f6d196101768d252d275106660",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "ecda1948db60f7f6c4f04c2f1d2b964fd289720d",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "d07023d73483d5a47523a23c3b3c5ad38f775648",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "6a7c62b52118966286ffafd1faf97f813faf0f22",
+              "message": "Use vmware-tanzu velero module path on oadp-1.5"
+            },
+            {
+              "sha": "86a8edb117f6ec8a96ab302cd3045a1bc03445f8",
+              "message": "Exclude the revive add-constant rule on oadp-1.5"
+            },
+            {
+              "sha": "de34e07598fafd7092926ced932bc4414a6da8a5",
+              "message": "Satisfy the oadp-1.5 lint rules for the credential validation files"
+            },
+            {
+              "sha": "bf33494e650f17d93866ae573a28e5cb4411597b",
+              "message": "Reuse the existing config-key constant in the azure validation tests"
+            },
+            {
+              "sha": "531c5b9f2090d1f6d196101768d252d275106660",
+              "message": "Merge pull request #409 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.5"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/oadp-operator",
@@ -1451,6 +1493,14 @@
           "in_sync": true
         },
         {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "90aa5a4dd84f",
+          "head": "90aa5a4dd84f8af4d9c6bc1849f412a7569eb153",
+          "in_sync": true
+        },
+        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -1465,14 +1515,12 @@
           "have": "c0a42975b9c7",
           "head": "c0a42975b9c787d587faea7e11f495dcb9628c62",
           "in_sync": true
-        },
+        }
+      ],
+      "issues": [
         {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "90aa5a4dd84f",
-          "head": "90aa5a4dd84f8af4d9c6bc1849f412a7569eb153",
-          "in_sync": true
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -1533,8 +1581,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "4/4"
+          "status": "fail",
+          "summary": "3/4"
         },
         "go_version": {
           "status": "ok",
@@ -1566,7 +1614,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "2m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1579,8 +1627,38 @@
           "org": "migtools",
           "repo": "oadp-non-admin",
           "have": "6da07e082634",
-          "head": "6da07e082634368e87810c7c8aedcc53f7565209",
-          "in_sync": true
+          "head": "531c5b9f2090d1f6d196101768d252d275106660",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "ecda1948db60f7f6c4f04c2f1d2b964fd289720d",
+              "message": "Validate NonAdminBackupStorageLocation credentials before syncing"
+            },
+            {
+              "sha": "d07023d73483d5a47523a23c3b3c5ad38f775648",
+              "message": "Address review: require static keys, effective spec, secret updates"
+            },
+            {
+              "sha": "6a7c62b52118966286ffafd1faf97f813faf0f22",
+              "message": "Use vmware-tanzu velero module path on oadp-1.5"
+            },
+            {
+              "sha": "86a8edb117f6ec8a96ab302cd3045a1bc03445f8",
+              "message": "Exclude the revive add-constant rule on oadp-1.5"
+            },
+            {
+              "sha": "de34e07598fafd7092926ced932bc4414a6da8a5",
+              "message": "Satisfy the oadp-1.5 lint rules for the credential validation files"
+            },
+            {
+              "sha": "bf33494e650f17d93866ae573a28e5cb4411597b",
+              "message": "Reuse the existing config-key constant in the azure validation tests"
+            },
+            {
+              "sha": "531c5b9f2090d1f6d196101768d252d275106660",
+              "message": "Merge pull request #409 from openshift-cherrypick-robot/cherry-pick-405-to-oadp-1.5"
+            }
+          ]
         },
         {
           "module": "github.com/openshift/oadp-operator",
@@ -1605,6 +1683,12 @@
           "have": "90aa5a4dd84f",
           "head": "90aa5a4dd84f8af4d9c6bc1849f412a7569eb153",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
