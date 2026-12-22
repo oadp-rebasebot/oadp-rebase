@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -367,7 +367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -446,12 +446,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#126"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -463,7 +463,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -508,6 +508,25 @@
           "message": "1 internal dep(s) out of sync"
         }
       ],
+      "pr_checks": {
+        "pr": 126,
+        "total": 4,
+        "passing": 1,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkubevirt-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-velero-plugin/126/pull-ci-migtools-kubevirt-velero-plugin-oadp-1.6-images/2135500583585452032",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 3,
         "passing": 3,
@@ -561,12 +580,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#352"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "1 pending"
         },
         "productized": {
           "status": "ok",
@@ -578,7 +597,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -623,6 +642,19 @@
           "message": "1 internal dep(s) out of sync"
         }
       ],
+      "pr_checks": {
+        "pr": 352,
+        "total": 7,
+        "passing": 5,
+        "failing": [],
+        "pending": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fhypershift-oadp-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
@@ -677,11 +709,11 @@
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#2585"
+          "summary": "#2586"
         },
         "pr_ci": {
           "status": "fail",
-          "summary": "1 e2e failing"
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -693,7 +725,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "27m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -757,20 +789,135 @@
         }
       ],
       "pr_checks": {
-        "pr": 2585,
+        "pr": 2586,
         "total": 29,
-        "passing": 26,
+        "passing": 3,
         "failing": [
           {
-            "name": "ci/prow/4.22-e2e-test-cli-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2585/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-cli-aws/2135464576425136128",
-            "e2e": true
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "e2e": false
           }
         ],
         "pending": [
           {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Foadp-operator%2Foadp-1.6%2F20261222-1",
+            "name": "ci/prow/4.18-ci-index",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.18-ci-index/2135501913632804864",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/4.22-ci-index",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-ci-index/2135501913775411200",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/4.22-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-aws/2135501913804771328",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.22-e2e-test-cli-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-cli-aws/2135501913859297280",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.22-e2e-test-hcp-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-hcp-aws/2135501913913823232",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.22-virt-kdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-kdm-e2e-test-aws/2135501914001903616",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.22-virt-nokdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-nokdm-e2e-test-aws/2135501914052235264",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.23-ci-index",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-ci-index/2135501914463277056",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/4.23-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-aws/2135501919509024768",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.23-e2e-test-cli-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-cli-aws/2135501924533800960",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.23-e2e-test-hcp-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-hcp-aws/2135501926211522560",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.23-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-images/2135501927901827072",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/4.23-virt-kdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-kdm-e2e-test-aws/2135501929587937280",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/4.23-virt-nokdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-nokdm-e2e-test-aws/2135501931248881664",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/5.0-ci-index",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-ci-index/2135501932922408960",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/5.0-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-aws/2135501934604324864",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/5.0-e2e-test-cli-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-cli-aws/2135501936282046464",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/5.0-e2e-test-hcp-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-hcp-aws/2135501937968156672",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/5.0-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-images/2135501939641683968",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/5.0-virt-kdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-kdm-e2e-test-aws/2135501941315211264",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/5.0-virt-nokdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-nokdm-e2e-test-aws/2135501943840182272",
+            "e2e": true
+          },
+          {
+            "name": "ci/prow/ci-bundle-oadp-operator-bundle",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-ci-bundle-oadp-operator-bundle/2135501945513709568",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-images/2135501948042874880",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/unit-test",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-unit-test/2135501949708013568",
             "e2e": false
           }
         ]
@@ -998,7 +1145,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1113,7 +1260,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1250,7 +1397,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1873,12 +2020,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#205"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "warn",
+          "summary": "2 pending"
         },
         "productized": {
           "status": "ok",
@@ -1890,7 +2037,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1935,6 +2082,24 @@
           "message": "1 internal dep(s) out of sync"
         }
       ],
+      "pr_checks": {
+        "pr": 205,
+        "total": 4,
+        "passing": 1,
+        "failing": [],
+        "pending": [
+          {
+            "name": "Run CI",
+            "url": "https://github.com/openshift/velero-plugin-for-gcp/actions/runs/51186408757/job/158094091245",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-gcp/205/pull-ci-openshift-velero-plugin-for-gcp-oadp-1.6-images/2135502688803098624",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 1,
         "passing": 1,
@@ -2005,7 +2170,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "5m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2744,7 +2909,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3519,7 +3684,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4168,7 +4333,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4803,7 +4968,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6176,7 +6341,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6985,7 +7150,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "26m ago"
         },
         "upstream_sync": {
           "status": "na",
