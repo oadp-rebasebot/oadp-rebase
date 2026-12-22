@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -332,8 +332,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "fail",
-          "summary": "4 e2e failing"
+          "status": "warn",
+          "summary": "40 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -364,12 +364,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#626"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -381,7 +381,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -432,67 +432,215 @@
           "message": "2 internal dep(s) out of sync"
         }
       ],
-      "pr_checks": {
-        "pr": 626,
-        "total": 70,
-        "passing": 58,
+      "branch_checks": {
+        "total": 56,
+        "passing": 16,
         "failing": [],
         "pending": [
           {
-            "name": "ci/prow/e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero/626/pull-ci-openshift-velero-oadp-1.6-e2e-test-aws/2135317278818832384",
+            "name": "run-e2e-test (1.37.0, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324545",
             "e2e": true
           },
           {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fvelero%2Foadp-1.6%2F20261222-1",
-            "e2e": false
-          }
-        ]
-      },
-      "branch_checks": {
-        "total": 56,
-        "passing": 52,
-        "failing": [
+            "name": "run-e2e-test (1.37.0, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324137",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.37.0, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324381",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324296",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324336",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.36.4, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324352",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324409",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedRe...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324392",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.35.8, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple && ...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324283",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324487",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324307",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.34.11, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324540",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324584",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324520",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.33.12, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324486",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324588",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324492",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.32.11, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324460",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324310",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324355",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.31.14, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324565",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324450",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324485",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.30.13, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324689",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.29.14, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324956",
+            "e2e": true
+          },
           {
             "name": "run-e2e-test (1.29.14, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/49937273363/job/153919980306",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324845",
             "e2e": true
           },
           {
-            "name": "run-e2e-test (1.28.15, Basic && (ClusterResource || NodePort || StorageClass))",
-            "url": "https://github.com/openshift/velero/actions/runs/49937273363/job/153919980256",
+            "name": "run-e2e-test (1.29.14, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324759",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324867",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324838",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.28.15, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324711",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324984",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653325288",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.27.16, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324847",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.26.15, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324798",
             "e2e": true
           },
           {
             "name": "run-e2e-test (1.26.15, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
-            "url": "https://github.com/openshift/velero/actions/runs/49937273363/job/153919980372",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324961",
             "e2e": true
           },
           {
             "name": "run-e2e-test (1.26.15, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
-            "url": "https://github.com/openshift/velero/actions/runs/49937273363/job/153919980397",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324914",
             "e2e": true
-          }
-        ],
-        "pending": []
-      },
-      "cves": {
-        "critical": 0,
-        "high": 1,
-        "fixable": 1,
-        "scanned_at": "2026-12-22T08:28:01Z",
-        "findings": [
+          },
           {
-            "id": "CVE-2026-97044",
-            "severity": "HIGH",
-            "package": "golang.org/x/net",
-            "installed_version": "v0.62.0",
-            "fixed_version": "0.64.0"
+            "name": "run-e2e-test (1.25.16, ResourceFiltering && !Restic)",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324938",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, ResourceModifier || (Backups && BackupsSync) || PrivilegesMgmt || OrderedR...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653324959",
+            "e2e": true
+          },
+          {
+            "name": "run-e2e-test (1.25.16, (NamespaceMapping && Single && Restic) || (NamespaceMapping && Multiple &&...",
+            "url": "https://github.com/openshift/velero/actions/runs/51058556128/job/157653325012",
+            "e2e": true
+          },
+          {
+            "name": "branch-ci-openshift-velero-oadp-1.6-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-velero-oadp-1.6-images/2135353110917287936",
+            "e2e": false
           }
         ]
       },
-      "clean_scanned_at": null
+      "cves": null,
+      "clean_scanned_at": "2026-12-22T12:47:18Z"
     },
     {
       "repo": "migtools/kubevirt-velero-plugin",
@@ -523,8 +671,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "go_version": {
           "status": "ok",
@@ -556,7 +704,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -569,8 +717,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -631,8 +795,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "go_version": {
           "status": "ok",
@@ -664,7 +828,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -677,8 +841,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -760,7 +940,7 @@
         },
         "dep_sync": {
           "status": "fail",
-          "summary": "1/2"
+          "summary": "0/2"
         },
         "go_version": {
           "status": "ok",
@@ -792,7 +972,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "10m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -805,8 +985,18 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
         },
         {
           "module": "github.com/migtools/kopia",
@@ -830,7 +1020,7 @@
       "issues": [
         {
           "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "message": "2 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -1023,8 +1213,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "go_version": {
           "status": "ok",
@@ -1056,7 +1246,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1069,8 +1259,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -1131,8 +1337,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "go_version": {
           "status": "ok",
@@ -1164,7 +1370,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1177,8 +1383,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -1273,7 +1495,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1286,7 +1508,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -1780,6 +2002,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -1866,8 +2096,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "ok",
-          "summary": "1/1"
+          "status": "fail",
+          "summary": "0/1"
         },
         "go_version": {
           "status": "ok",
@@ -1899,7 +2129,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1912,8 +2142,24 @@
           "org": "openshift",
           "repo": "velero",
           "have": "73b13c16347c",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
-          "in_sync": true
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+          "in_sync": false,
+          "commits": [
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
+            }
+          ]
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "1 internal dep(s) out of sync"
         }
       ],
       "branch_checks": {
@@ -2007,7 +2253,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2110,7 +2356,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -2604,6 +2850,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -2712,7 +2966,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2815,7 +3069,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -3309,6 +3563,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -3459,7 +3721,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3472,7 +3734,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -3966,6 +4228,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -4088,7 +4358,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4101,7 +4371,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -4595,6 +4865,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -4703,7 +4981,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4814,7 +5092,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -5308,6 +5586,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         },
@@ -5408,7 +5694,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -5902,6 +6188,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -6010,7 +6304,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6121,7 +6415,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -6615,6 +6909,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         },
@@ -6773,7 +7075,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "46m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6808,7 +7110,7 @@
           "org": "openshift",
           "repo": "velero",
           "have": "c15f70524d0e",
-          "head": "73b13c16347c63be6212485148f7478756e8447a",
+          "head": "3c04b105b6cbe275f7326325df8cd772a10961ee",
           "in_sync": false,
           "commits": [
             {
@@ -7302,6 +7604,14 @@
             {
               "sha": "73b13c16347c63be6212485148f7478756e8447a",
               "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
+            },
+            {
+              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
+              "message": "fix(deps): Fix 1 CVEs"
+            },
+            {
+              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
+              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
             }
           ]
         }
@@ -7364,15 +7674,6 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [
-    {
-      "org": "openshift",
-      "repo": "velero",
-      "number": 626,
-      "title": "fix(deps): Fix CVE-2026-97044",
-      "url": "https://github.com/openshift/velero/pull/626",
-      "created": "2026-12-22"
-    }
-  ],
-  "cve_generated_at": "2026-12-22T08:28:01Z"
+  "cve_prs": [],
+  "cve_generated_at": "2026-12-22T12:47:18Z"
 }
