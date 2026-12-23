@@ -592,8 +592,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "fail",
-          "summary": "1/16 failing"
+          "status": "warn",
+          "summary": "7/16 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -604,8 +604,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+          "status": "ok",
+          "summary": "2/2"
         },
         "go_version": {
           "status": "ok",
@@ -620,12 +620,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "ok",
-          "summary": "#2586"
+          "status": "na",
+          "summary": ""
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "5 pending"
+          "status": "na",
+          "summary": ""
         },
         "productized": {
           "status": "ok",
@@ -636,8 +636,8 @@
           "summary": ""
         },
         "upstream_image": {
-          "status": "ok",
-          "summary": "8m ago"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_sync": {
           "status": "na",
@@ -649,90 +649,25 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "73b13c16347c",
+          "have": "7bdf64a48197",
           "head": "7bdf64a4819724677abad59176ff2bfba65be655",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
-              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
-            },
-            {
-              "sha": "ce888b59740f3caf6fe1810e5b9fc869ae9ef92a",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "4f08067a12cb33b1a45c58d9bc83511d759c0590",
-              "message": "UPSTREAM: <drop>: update restic @ fcb3cad26 (branch oadp-1.6)"
-            },
-            {
-              "sha": "7bdf64a4819724677abad59176ff2bfba65be655",
-              "message": "Merge pull request #627 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            }
-          ]
+          "in_sync": true
         },
         {
           "module": "github.com/migtools/kopia",
           "org": "migtools",
           "repo": "kopia",
-          "have": "edc0f1c343b1",
+          "have": "3617826146f6",
           "head": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "d3995c339ce3114540b56859049ed4c778e512e6",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "3617826146f6e12d4312fdf54feaeb197e21a5c1",
-              "message": "Merge pull request #79 from oadp-rebasebot/cve-fix/kopia/oadp-1.6/20261222-1"
-            }
-          ]
+          "in_sync": true
         }
       ],
       "issues": [
         {
           "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "message": "no images found with tag oadp-1.6 on quay.io; push upstream images"
         }
       ],
-      "pr_checks": {
-        "pr": 2586,
-        "total": 29,
-        "passing": 23,
-        "failing": [],
-        "pending": [
-          {
-            "name": "ci/prow/4.22-virt-kdm-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-kdm-e2e-test-aws/2135540983671033856",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/4.22-virt-nokdm-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-nokdm-e2e-test-aws/2135540986204393472",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/4.23-virt-nokdm-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-nokdm-e2e-test-aws/2135541002952249344",
-            "e2e": true
-          },
-          {
-            "name": "ci/prow/5.0-virt-nokdm-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_oadp-operator/2586/pull-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-nokdm-e2e-test-aws/2135541052453425152",
-            "e2e": true
-          },
-          {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Foadp-operator+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
-            "e2e": false
-          }
-        ]
-      },
       "branch_checks": {
         "total": 2,
         "passing": 2,
@@ -741,8 +676,8 @@
       },
       "branch_e2e": {
         "total": 16,
-        "passing": 12,
-        "failing": 1,
+        "passing": 7,
+        "failing": 0,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.18-e2e-test-hcp-aws-periodic",
@@ -752,13 +687,13 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:20Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-aws-periodic/2135224114258907136"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:47Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-aws-periodic/2135586584035069952"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-23T02:01:28Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-e2e-test-cli-aws-periodic/2135556348316749824"
           },
@@ -770,25 +705,25 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-kdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:24Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-kdm-e2e-test-aws-periodic/2135224115928240128"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:54Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-kdm-e2e-test-aws-periodic/2135586586551652352"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-nokdm-e2e-test-aws-periodic",
-            "result": "FAILURE",
-            "started": "2026-12-22T04:01:22Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-nokdm-e2e-test-aws-periodic/2135224118444822528"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:51Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.22-virt-nokdm-e2e-test-aws-periodic/2135586589085011968"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:25Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-aws-periodic/2135224120969793536"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:55Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-aws-periodic/2135586591593205760"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-23T02:01:29Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-e2e-test-cli-aws-periodic/2135556350816555008"
           },
@@ -800,25 +735,25 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-kdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:24Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-kdm-e2e-test-aws-periodic/2135224122643320832"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:57Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-kdm-e2e-test-aws-periodic/2135586594109788160"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:25Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-nokdm-e2e-test-aws-periodic/2135224124316848128"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:55Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-4.23-virt-nokdm-e2e-test-aws-periodic/2135586595783315456"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:23Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-aws-periodic/2135224125998764032"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:58Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-aws-periodic/2135586598287314944"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-cli-aws-periodic",
-            "result": "PENDING",
+            "result": "SUCCESS",
             "started": "2026-12-23T02:01:28Z",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-e2e-test-cli-aws-periodic/2135556352515248128"
           },
@@ -830,15 +765,15 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-kdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:26Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-kdm-e2e-test-aws-periodic/2135224127680679936"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:57Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-kdm-e2e-test-aws-periodic/2135586599965036544"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T04:01:29Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-nokdm-e2e-test-aws-periodic/2135224130188873728"
+            "result": "PENDING",
+            "started": "2026-12-23T04:01:57Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.6-5.0-virt-nokdm-e2e-test-aws-periodic/2135586602490007552"
           }
         ]
       },
@@ -981,8 +916,8 @@
           "summary": "#148"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "fail",
+          "summary": "1 e2e failing"
         },
         "productized": {
           "status": "ok",
@@ -1043,13 +978,14 @@
         "pr": 148,
         "total": 7,
         "passing": 4,
-        "failing": [],
-        "pending": [
+        "failing": [
           {
             "name": "ci/prow/e2e-test-aws",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_velero-plugin-for-legacy-aws/148/pull-ci-openshift-velero-plugin-for-legacy-aws-oadp-1.6-e2e-test-aws/2135521771133079552",
             "e2e": true
-          },
+          }
+        ],
+        "pending": [
           {
             "name": "tide",
             "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fvelero-plugin-for-legacy-aws+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
@@ -1149,7 +1085,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "8m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1889,7 +1825,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "2d9a5c464972",
-          "head": "aa526be3166a975b90b12f535717a4730c82f5c7",
+          "head": "bd4b1972cc996de59606d1a4d01f316e4f158781",
           "in_sync": false,
           "commits": [
             {
@@ -1985,8 +1921,16 @@
               "message": "fix(deps): Fix 1 CVEs"
             },
             {
+              "sha": "09ca0b1471b97ee21f31830fef188127d3aa86ad",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
               "sha": "aa526be3166a975b90b12f535717a4730c82f5c7",
               "message": "Merge pull request #2585 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.6/20261222-1"
+            },
+            {
+              "sha": "bd4b1972cc996de59606d1a4d01f316e4f158781",
+              "message": "Merge pull request #2586 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -2636,7 +2580,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "2d9a5c464972",
-          "head": "aa526be3166a975b90b12f535717a4730c82f5c7",
+          "head": "bd4b1972cc996de59606d1a4d01f316e4f158781",
           "in_sync": false,
           "commits": [
             {
@@ -2732,8 +2676,16 @@
               "message": "fix(deps): Fix 1 CVEs"
             },
             {
+              "sha": "09ca0b1471b97ee21f31830fef188127d3aa86ad",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
               "sha": "aa526be3166a975b90b12f535717a4730c82f5c7",
               "message": "Merge pull request #2585 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.6/20261222-1"
+            },
+            {
+              "sha": "bd4b1972cc996de59606d1a4d01f316e4f158781",
+              "message": "Merge pull request #2586 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -4729,7 +4681,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "2d9a5c464972",
-          "head": "aa526be3166a975b90b12f535717a4730c82f5c7",
+          "head": "bd4b1972cc996de59606d1a4d01f316e4f158781",
           "in_sync": false,
           "commits": [
             {
@@ -4825,8 +4777,16 @@
               "message": "fix(deps): Fix 1 CVEs"
             },
             {
+              "sha": "09ca0b1471b97ee21f31830fef188127d3aa86ad",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
               "sha": "aa526be3166a975b90b12f535717a4730c82f5c7",
               "message": "Merge pull request #2585 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.6/20261222-1"
+            },
+            {
+              "sha": "bd4b1972cc996de59606d1a4d01f316e4f158781",
+              "message": "Merge pull request #2586 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -6110,7 +6070,7 @@
           "org": "openshift",
           "repo": "oadp-operator",
           "have": "2d9a5c464972",
-          "head": "aa526be3166a975b90b12f535717a4730c82f5c7",
+          "head": "bd4b1972cc996de59606d1a4d01f316e4f158781",
           "in_sync": false,
           "commits": [
             {
@@ -6206,8 +6166,16 @@
               "message": "fix(deps): Fix 1 CVEs"
             },
             {
+              "sha": "09ca0b1471b97ee21f31830fef188127d3aa86ad",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
               "sha": "aa526be3166a975b90b12f535717a4730c82f5c7",
               "message": "Merge pull request #2585 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.6/20261222-1"
+            },
+            {
+              "sha": "bd4b1972cc996de59606d1a4d01f316e4f158781",
+              "message": "Merge pull request #2586 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
