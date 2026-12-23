@@ -211,7 +211,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -289,7 +289,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -367,7 +367,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -463,7 +463,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -550,7 +550,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -637,7 +637,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "9m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -836,7 +836,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -923,7 +923,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1011,7 +1011,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1623,7 +1623,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1661,8 +1661,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "warn",
-          "summary": "1 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "branch_e2e": {
           "status": "na",
@@ -1710,7 +1710,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1738,14 +1738,14 @@
       "branch_checks": {
         "total": 3,
         "passing": 2,
-        "failing": [],
-        "pending": [
+        "failing": [
           {
             "name": "branch-ci-migtools-oadp-non-admin-oadp-1.6-images",
             "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-migtools-oadp-non-admin-oadp-1.6-images/2135644994919206912",
             "e2e": false
           }
-        ]
+        ],
+        "pending": []
       },
       "cves": {
         "critical": 0,
@@ -1783,8 +1783,8 @@
           "summary": "konflux.Dockerfile"
         },
         "branch_ci": {
-          "status": "ok",
-          "summary": "1 passing"
+          "status": "warn",
+          "summary": "1 pending"
         },
         "branch_e2e": {
           "status": "na",
@@ -1799,8 +1799,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/2"
+          "status": "ok",
+          "summary": "2/2"
         },
         "go_version": {
           "status": "ok",
@@ -1812,15 +1812,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#526"
+          "summary": "#527"
         },
         "pr_ci": {
-          "status": "warn",
-          "summary": "2 pending"
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -1832,7 +1832,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1844,668 +1844,59 @@
           "module": "github.com/openshift/oadp-operator",
           "org": "openshift",
           "repo": "oadp-operator",
-          "have": "2d9a5c464972",
+          "have": "bd4b1972cc99",
           "head": "bd4b1972cc996de59606d1a4d01f316e4f158781",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "af03780db438efc2f3c0fb472d2f1628813b3a11",
-              "message": "Add akarol to OWNERS"
-            },
-            {
-              "sha": "483de5e05055352af7500c46bf40f5b9b447ddb8",
-              "message": "Merge pull request #2507 from redhat-chai-bot/add-akarol-owners-oadp-1.6"
-            },
-            {
-              "sha": "73ba48cbe4e9ad397e7ceb26f97a468427d0f32a",
-              "message": "Fall back to pinned HCO release on clusters too old for nightly"
-            },
-            {
-              "sha": "a60ab5c312f983d67f7777f599357a569609f336",
-              "message": "fix: retry AWS bucket region discovery on transient S3 errors"
-            },
-            {
-              "sha": "b67bfef0008c4e00460296ced413c6911aa925b0",
-              "message": "fix: bound each AWS bucket region lookup attempt with a timeout"
-            },
-            {
-              "sha": "e4f370a5249221fcc8a58f32b66a8aca9d63e63f",
-              "message": "fix(virt-kdm-e2e): detect event-only kubevirt flake in VMB backup-type polls"
-            },
-            {
-              "sha": "1e77c8061b46fc7c4f639a4d8657a7e9fb7194c5",
-              "message": "fix(e2e): read VMB backup type from status.includedVolumes[].type"
-            },
-            {
-              "sha": "492ca2b2fee1618c8b56ac743ddc024a6114a752",
-              "message": "test(virt-kdm-e2e): pend max-limit fallback spec on oadp-1.6 until KDM #256"
-            },
-            {
-              "sha": "80486a9860cc3fea5e1582a907dfcec83301514f",
-              "message": "Merge pull request #2547 from kaovilai/t3/flake-detection-events-1.6"
-            },
-            {
-              "sha": "cdde9ffc744bed2874f385dbf5d5adef8b0d4d3f",
-              "message": "Merge pull request #2542 from kaovilai/hco-nightly-min-kube-fallback-1.6"
-            },
-            {
-              "sha": "4ea44ff5c2383b76343c3e9d68efbe89e1d35d5e",
-              "message": "revert(e2e): read VMB backup type from status.type, not status.includedVolumes"
-            },
-            {
-              "sha": "760768182fc93c04f9c79b2208393cc6e9b9e00b",
-              "message": "tests/e2e: increase VeleroPodIsRunning timeout in BSL CA cert test"
-            },
-            {
-              "sha": "cbf45e0d89e5a833ee0aaa81d61946bf38039bb9",
-              "message": "Merge pull request #2552 from redhat-chai-bot/oadp-operator-revert-includedvolumes-1.6"
-            },
-            {
-              "sha": "e72af83c135e58b5a41af28964bda1be5c5dc9ef",
-              "message": "Merge pull request #2553 from openshift-cherrypick-robot/cherry-pick-2550-to-oadp-1.6"
-            },
-            {
-              "sha": "6e285898ccac281c1b211e960d59c626fb2f1add",
-              "message": "Merge pull request #2545 from kaovilai/cherry-pick-2515-to-oadp-1.6"
-            },
-            {
-              "sha": "db91a206c4e372aa787eb78b3fdf25ec62a6ab47",
-              "message": "Bump CSV metadata to v1.6.3"
-            },
-            {
-              "sha": "cee15b85b0cff251c2688c953a0e6e87c7d51dcf",
-              "message": "Merge pull request #2561 from redhat-chai-bot/oadp-operator-bump-csv-1.6.3"
-            },
-            {
-              "sha": "40658b2e51200441a1ff29b8288a27b4b96ded12",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "4be15207b8af413b0e23b8b3c19ed02fddd14a26",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "b88665785446b60a8eab69ccb49d4fd1329cc922",
-              "message": "Merge pull request #2578 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "6497fc53524ee3a0d6f37a342bb70ee2b18798c2",
-              "message": "Only reconcile OADP CRs in the operator namespace"
-            },
-            {
-              "sha": "564712dd024444ca3e9eb3c0e30d7ededb5fd69c",
-              "message": "Merge pull request #2582 from redhat-chai-bot/oadp-operator-cherrypick-2569-oadp-1.6"
-            },
-            {
-              "sha": "d05640bb6d9ab2ceb26c9086fbe56150f59e4b9b",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "09ca0b1471b97ee21f31830fef188127d3aa86ad",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "aa526be3166a975b90b12f535717a4730c82f5c7",
-              "message": "Merge pull request #2585 from oadp-rebasebot/cve-fix/oadp-operator/oadp-1.6/20261222-1"
-            },
-            {
-              "sha": "bd4b1972cc996de59606d1a4d01f316e4f158781",
-              "message": "Merge pull request #2586 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            }
-          ]
+          "in_sync": true
         },
         {
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "c15f70524d0e",
+          "have": "7bdf64a48197",
           "head": "7bdf64a4819724677abad59176ff2bfba65be655",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "0bb356af76ef89d10248a7bff0528792728e97eb",
-              "message": "Add akarol to OWNERS"
-            },
-            {
-              "sha": "063f21d581fe71ed5cfdb769f5684d41a1fd4298",
-              "message": "Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6"
-            },
-            {
-              "sha": "1627530ab1caa9e64699bd6aab5cea44e3d80cbb",
-              "message": "Bump Golang to 1.26.10 and golang.org/x/net to v0.61.0"
-            },
-            {
-              "sha": "65f25b4d1b237d997f459833a1d8805ae54e3ff8",
-              "message": "Reject restores from backups not in a completed or partially failed phase (#9792)"
-            },
-            {
-              "sha": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-              "message": "Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6"
-            },
-            {
-              "sha": "b46d9b3cbba43b74fe66363008a5832b5a04f81e",
-              "message": "Merge pull request #10682 from carole-lavillonniere/fix-cves-1.18-go-xnet"
-            },
-            {
-              "sha": "377ed0a63331e14e49bc86fea8885fb5bcb8437d",
-              "message": "Bump paketobuildpacks/run-jammy-tiny to 0.2.190"
-            },
-            {
-              "sha": "a3f850045fb0261c4a9416d10ebeebf70addb5aa",
-              "message": "Merge pull request #10690 from kaovilai/bump-jammy-tiny-1.18"
-            },
-            {
-              "sha": "f977ec9d34f586a88af583a3b04ae0a42a6c1296",
-              "message": "ignore incomplete PVB for backup sync"
-            },
-            {
-              "sha": "b4d856ae7188d893af023fd3105d1a13a3ee0b0f",
-              "message": "Merge pull request #10772 from Lyndon-Li/release-1.18"
-            },
-            {
-              "sha": "b8fedad41d8470f3cc7f7dd6462600547cfbceea",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10790)"
-            },
-            {
-              "sha": "b7b991283262d209115cc613d7e7c2e7d7b1b0b1",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10802)"
-            },
-            {
-              "sha": "d9b317189ab8c5dc9ba157d1cbfca2c6b5173016",
-              "message": "[release-1.18] Skip upstream-only workflows on forks (cherry-pick #10001) (#10426)"
-            },
-            {
-              "sha": "39d4a7018afa4e6e2da3599f6478409adce749a4",
-              "message": "Detect VolumeGroupSnapshot API version at runtime (v1/v1beta2/v1beta1) (#10601) (#10792)"
-            },
-            {
-              "sha": "bf1194bb1461146a19a85dd59775ce81fd3524e0",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10830)"
-            },
-            {
-              "sha": "78d34ee8c0114a233b99247ea3825cc68dd6c652",
-              "message": "fix: defer VGS cleanup until backup finalization (#10612)"
-            },
-            {
-              "sha": "007e5a44458142626ecbaa1711c7b0badd00bffb",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10868)"
-            },
-            {
-              "sha": "5a029f42a5686d27349a95c097c8e5b2e7803b35",
-              "message": "Merge branch 'release-1.18' into backport-10612-to-release-1.18"
-            },
-            {
-              "sha": "953138c270995b090f1c2265a1ddc683895ec39a",
-              "message": "Merge pull request #10793 from shubham-pampattiwar/backport-10612-to-release-1.18"
-            },
-            {
-              "sha": "0597b8b8965aba8c2d91dfbf34507c9016250bb1",
-              "message": "[release-1.18] Fix Trivy CVEs in Velero and bundled Restic (#10903)"
-            },
-            {
-              "sha": "dd4c1e10ccb97edf7f86b335e0e4c442807259eb",
-              "message": "changelog for 1.18.5"
-            },
-            {
-              "sha": "54e8218e0bef9cc8795e848689a4c6468b8264a0",
-              "message": "Merge pull request #10909 from Lyndon-Li/release-1.18"
-            },
-            {
-              "sha": "6962606d14b457eac534872bf0be17a01dae1917",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
-              "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
-            },
-            {
-              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
-              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
-            },
-            {
-              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
-              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "c8915612030074f106efab35b3c327584281ee95",
-              "message": "merge upstream/v1.18.5 into oadp-1.6"
-            },
-            {
-              "sha": "8460665b861d0901898e20a85a1df93e42849f28",
-              "message": "skip subresource in resource discovery (#6688)"
-            },
-            {
-              "sha": "33993c41f8b3545643f291c6d241000c476918cd",
-              "message": "fix issue 6753"
-            },
-            {
-              "sha": "414cf302e116dec509d4b92dded8e96a96e2b583",
-              "message": "Update restore controller logic for restore deletion (#6761)"
-            },
-            {
-              "sha": "45dfadeaa7f177c5faa511cdb1edaa402c8a22ba",
-              "message": "Fix #6752: add namespace exclude check."
-            },
-            {
-              "sha": "e2cf99df327d5958db84bf0ecea158356109248d",
-              "message": "add csi snapshot data movement doc"
-            },
-            {
-              "sha": "e2d9c920b1efa861e0abcbfbe6729674b831088c",
-              "message": "Modify changelogs for v1.12"
-            },
-            {
-              "sha": "a6165be46b84ec09d7cfee826619b66f9a766a3a",
-              "message": "issue 6786:always delete VSC regardless of the deletion policy"
-            },
-            {
-              "sha": "d3f8e2085d74dbd0bd077dc13fe31bf28f47857a",
-              "message": "issue: move plugin depdending podvolume functions to util pkg"
-            },
-            {
-              "sha": "1c767b1d424b1e8d0bfdc4b07a6d44371b4a9aef",
-              "message": "issue 6880: set ParallelUploadAboveSize as MaxInt64"
-            },
-            {
-              "sha": "a2f5a230b7a737930a54d11d0677e8a802406850",
-              "message": "changelog"
-            },
-            {
-              "sha": "b4dc23c6c311bb3aee17bfeae1b986c19733970f",
-              "message": "Add support for block volumes (#6680) (#6897)"
-            },
-            {
-              "sha": "2c15108d613122c70d43b6a371b66ea4c8d9df1d",
-              "message": "Replace the base image with paketobuildpacks image"
-            },
-            {
-              "sha": "c4d5ffeb3e7d0427518fdd5eaaaca70e2ed06524",
-              "message": "issue 6734: spread backup pod evenly"
-            },
-            {
-              "sha": "c59ce746b76ae32364c229b6b7486a20d27c9b36",
-              "message": "Add doc links for new features to release note"
-            },
-            {
-              "sha": "65ee0bfe6b368f6a5e72d4167ddbb42d1258f535",
-              "message": "fix issue 6647"
-            },
-            {
-              "sha": "a8b5c98dac086e59ca6f313a7abc5eeea90fa117",
-              "message": "Perf improvements for existing resource restore"
-            },
-            {
-              "sha": "0626ba92ab3c8f54de7df1b5bb8992f9fa9e62c3",
-              "message": "issue #6807: Retry failed create when using generateName"
-            },
-            {
-              "sha": "8ec76a12ef0a0a6ca809c5642f094f433e41cd95",
-              "message": "Import auth provider plugins"
-            },
-            {
-              "sha": "2abc913430c01abcde0dda7c84829c9984d55ce2",
-              "message": "Add v1.12.1 changelog"
-            },
-            {
-              "sha": "11b5860cbc2a49b3a0bfd13e7fddcbc1ecc5eeb2",
-              "message": "Make Windows build skip BlockMode code."
-            },
-            {
-              "sha": "439e8a76274953c19abce95ee3c2631cfbebd235",
-              "message": "udmrepo use region specified in BSL when s3URL is empty"
-            },
-            {
-              "sha": "cc3029e5769521e01247b05652d5a485789d4458",
-              "message": "Change v1.12.1 changelog"
-            },
-            {
-              "sha": "ca65837a2b1b3d264340b300b7d1a1d48b883be9",
-              "message": "Dockerfile.ubi/travis local files"
-            },
-            {
-              "sha": "41c6f5bb589ca523812e408d4e10544cd182dceb",
-              "message": "Add BZ + Publish automation to repo (#82)"
-            },
-            {
-              "sha": "15b2d2c68d205dc53f0c5ac229206c399c55e8c3",
-              "message": "remove dependabot config from fork"
-            },
-            {
-              "sha": "71910c24d95f11c62e0bcf029df003b80e746709",
-              "message": "Create Makefile.prow"
-            },
-            {
-              "sha": "89b61d266c5fa746d7e46e52260a7b9f9e878732",
-              "message": "set HOME in velero image for kopia, update controller-gen for CI (#280)"
-            },
-            {
-              "sha": "69d81cee142ec2224431af0cd88ab362ef439f47",
-              "message": "build velero-helper binary for datamover pod"
-            },
-            {
-              "sha": "f8a8be6b3e9eaa15d7aebffc858e64af85a0e7d7",
-              "message": "restore: Use warning when Create IsAlreadyExist and Get error"
-            },
-            {
-              "sha": "dc6ad1c4644c776548ed6347e75fa06635538924",
-              "message": "kopia/repository/config/aws.go: Set session.Options profile from config"
-            },
-            {
-              "sha": "65425e54ffb2038141fd700fdcefc4e945396755",
-              "message": "use ubi9-latest to build"
-            },
-            {
-              "sha": "154aaf821b903a375fac436dd4e454f24e3cbfe8",
-              "message": "OADP-4225: add tzdata to Dockerfile.ubi"
-            },
-            {
-              "sha": "cad79851d063686b721b1fdcb7ea41f173445459",
-              "message": "fix: CI (#316)"
-            },
-            {
-              "sha": "e27dc4ea652652fbf37533659874de012b47ea00",
-              "message": "fix: ARM images (#332)"
-            },
-            {
-              "sha": "6a05b9009e6da386efaf6cd8ba92d0365397b09c",
-              "message": "ubi: BUILDPLATFORM to build stage to enable cross compile. (#336)"
-            },
-            {
-              "sha": "e4121180ff6083ac49b8526072a2c2b264e2197a",
-              "message": "OADP-4640: Downstream only to allow override kopia default algorithms (#334) (#338)"
-            },
-            {
-              "sha": "4491c60f6a3fe71411bd2fb1c02cf4b739b93bb4",
-              "message": "Downstream only: Rework of Makefile and incusion of lint"
-            },
-            {
-              "sha": "8ae184c4d79434e402318af738f4db5d3e15f9a2",
-              "message": "Downstream only - fix lint error in downtream change (#343)"
-            },
-            {
-              "sha": "10a2922fe3cca4db85796a6bcb0018f87fc91c95",
-              "message": "run oadp-operator e2e test from the velero repo (#353)"
-            },
-            {
-              "sha": "867392b28a2eb2b8305fce94bf9a9652d5c83aa2",
-              "message": "DS Owners"
-            },
-            {
-              "sha": "0ea48d8f444112467b489fef7177ac2ea4b8de72",
-              "message": "updated controller-gen version"
-            },
-            {
-              "sha": "8cd0cb5ada765a12d1c1f59ae5a1e5ec4be59c01",
-              "message": "Include velero-restore-helper binary in velero image (#374)"
-            },
-            {
-              "sha": "e5d60376112b8b39bc62362bcb613343ff7b1db6",
-              "message": "Fix restic checkout in Dockerfile.ubi to get default branch (#436)"
-            },
-            {
-              "sha": "22b7fac83904cfb814aa49ed89752272142c8604",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "f92102c4f185660cefadc46899009b1b72ee50ab",
-              "message": "UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-dev)"
-            },
-            {
-              "sha": "398bb66610e6a21b86633b4447bde549be149ed3",
-              "message": "UPSTREAM: <carry> Use context from test for the kopia algorithms"
-            },
-            {
-              "sha": "176e6e8780d4389bda774de59d428981d701c68c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "52c8be8b0c6ec822cf1a2dafcd96e2dea0eb42a6",
-              "message": "UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-1.6)"
-            },
-            {
-              "sha": "15908b848255539b3b0ef643f5a0125371c68330",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint configuration for v2.x"
-            },
-            {
-              "sha": "ee7d74e5892caf34e1b2eeca69a06e956f9d016f",
-              "message": "add konflux.Dockerfile to oadp-1.6"
-            },
-            {
-              "sha": "eaf8364d3592f90f33318cc5be4eab97c39a22ce",
-              "message": "update velero version to 1.18.0"
-            },
-            {
-              "sha": "8263fbbfd8f72f84a56b012c0d94aead6c63f9d9",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "20084d6933693fb098d75fb17deb6632fa58dee2",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "7087e16cbaff3f74ab979aa2d90200f8d509d3e7",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "421b60c457d8c47cdca9e61f34057be5487c0fb5",
-              "message": "UPSTREAM: <carry>: update velero version to v1.18.1-rc.1"
-            },
-            {
-              "sha": "6cc5a01959e27f41cb2b076e3723523cc5482b23",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "44f1ee25fe4d8fd4a9e977c76a5607c43a6f4135",
-              "message": "UPSTREAM: <carry>: update velero version to v1.18.1"
-            },
-            {
-              "sha": "aec2f44a3f6678972153e3b2ec1cb864c607a7a5",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9e82bc312a7aaf116807da31f52a5aaeba5f6901",
-              "message": "Fix CSI snapshot rate limiter context deadline errors"
-            },
-            {
-              "sha": "984bbb58f6e626559127d3e26e9cd8aac0cc4f2a",
-              "message": "Fix backup performance regression with includedNamespaces [\"*\"]"
-            },
-            {
-              "sha": "6a052324b78342483aa26b32ec3b93a981143beb",
-              "message": "UPSTREAM: <drop>: update restic @ 6accd0985 (branch oadp-1.6)"
-            },
-            {
-              "sha": "c0f6f11f8d777334e3950d1813b2b5173881ffac",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "234cd4440036af20b0f8fee03e650be189c8ef0f",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint version extraction for go install format"
-            },
-            {
-              "sha": "18251c8e260cdb84cedcc32b29c56437e95c1bec",
-              "message": "Fail fast when golangci-lint version extraction returns empty"
-            },
-            {
-              "sha": "575c390cd6f78570b617081ab081887b311b9402",
-              "message": "Add joeavaikath to OWNERS"
-            },
-            {
-              "sha": "776cb4e7dc293640388b6ad4bf73537d4b764fb6",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9d6b0bcf1b897211eafec453c1d8e2d6ca6aa1f7",
-              "message": "Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile"
-            },
-            {
-              "sha": "2a9298ac6b4fe59bdd79445e87a23c882ff2a458",
-              "message": "Remove inactive users from OWNERS"
-            },
-            {
-              "sha": "e8580a5217d22a3fe41f5a882ed83bf7f5da0951",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "fdd5fbc2d878d85dfe308cf14a39ae0b4dafef12",
-              "message": "UPSTREAM: <drop>: update restic @ 990719ca5 (branch oadp-1.6)"
-            },
-            {
-              "sha": "934429be6e1543342d1977085fe22d269af313fc",
-              "message": "ci: gate upstream-only workflows to velero-io/velero on oadp-1.6"
-            },
-            {
-              "sha": "7913aa2db93262525830320164361893d7ec7843",
-              "message": "ci: gate pr-ci-check to upstream main on oadp-1.6"
-            },
-            {
-              "sha": "f90475e7a5940922093fbcd0277d17730da6ca29",
-              "message": "Add PrasadJoshi12 as approver and reviewer"
-            },
-            {
-              "sha": "220643ae039d0d4f2798588db0eff9d35af827bf",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "7ee1e0fe061105aa6bef9cd39e18a12d19e69a78",
-              "message": "UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits"
-            },
-            {
-              "sha": "1a6e757813bcc860f25df70f9ded5c6a7fb31290",
-              "message": "UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility"
-            },
-            {
-              "sha": "f41378913db98708540dc9ad44ecc27e1a939990",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "599bd6287a0c0e6c926db298e37efa3b9a7824dd",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "f5dd0c5eedbd64531e64ec78d889bcb743a896f4",
-              "message": "UPSTREAM: <drop>: update restic @ 32bd46f3e (branch oadp-1.6)"
-            },
-            {
-              "sha": "78b924ecd0fefb1130456c889c36c14d8f55c4cd",
-              "message": "Fix backup queue permanently stuck when a dequeued backup completes during the patch (#10521)"
-            },
-            {
-              "sha": "5dd46d35be983bbf90c501833e040d5804278f66",
-              "message": "Detect VolumeGroupSnapshot API version at runtime (v1/v1beta2/v1beta1) (#10601)"
-            },
-            {
-              "sha": "7982be45c184e6dc938e7b7ef076134172d0b421",
-              "message": "UPSTREAM: <carry>: Use v1beta2 VGS structs to stay on external-snapshotter v8.4.0"
-            },
-            {
-              "sha": "d8a1bb03f9d914cb636e5578ff7cf689d689938b",
-              "message": "fix: defer VGS cleanup until backup finalization (#10612)"
-            },
-            {
-              "sha": "2befd2145b1dacc132ab58bba6e7daa4f7dd7d15",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "3767038ab61496c46814272e4447a1f575664a93",
-              "message": "UPSTREAM: <drop>: update restic @ 616512f2d (branch oadp-1.6)"
-            },
-            {
-              "sha": "b2733b90faaa60546c28bf85eda0ef635c7076f2",
-              "message": "Add akarol to OWNERS"
-            },
-            {
-              "sha": "873c1625cfa541f9c00baf0893643149bb9cc5ea",
-              "message": "Reject restores from backups not in a completed or partially failed phase (#9792)"
-            },
-            {
-              "sha": "92b575c9d5d871f6875b5f74b3e029d8eab8de5e",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "19bc153ef1809675ded1cd91dc800da02097b9bf",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "ee3fb0d64796a50cfa2d4b188ce141c900d163c6",
-              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
-            },
-            {
-              "sha": "91c3043af28bdcf3b45d65a43aa11187b5e6d1a0",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "2d20c595f054737bd401510c529f904800b1550d",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "172c77df2f72f1e39ad9b1c36c2f209a5839e608",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "73b13c16347c63be6212485148f7478756e8447a",
-              "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
-              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
-            },
-            {
-              "sha": "ce888b59740f3caf6fe1810e5b9fc869ae9ef92a",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "4f08067a12cb33b1a45c58d9bc83511d759c0590",
-              "message": "UPSTREAM: <drop>: update restic @ fcb3cad26 (branch oadp-1.6)"
-            },
-            {
-              "sha": "7bdf64a4819724677abad59176ff2bfba65be655",
-              "message": "Merge pull request #627 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            }
-          ]
-        }
-      ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "2 internal dep(s) out of sync"
+          "in_sync": true
         }
       ],
       "pr_checks": {
-        "pr": 526,
+        "pr": 527,
         "total": 5,
-        "passing": 2,
-        "failing": [],
+        "passing": 0,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fopenshift-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Fopenshift-velero-plugin%2Foadp-1.6%2F20261223-1",
+            "e2e": false
+          }
+        ],
         "pending": [
           {
             "name": "ci/prow/e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/openshift_openshift-velero-plugin/526/pull-ci-openshift-openshift-velero-plugin-oadp-1.6-e2e-test-aws/2135640321571164160",
+            "url": "",
             "e2e": true
           },
           {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Aopenshift%2Fopenshift-velero-plugin+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "name": "ci/prow/images",
+            "url": "",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/unit-test",
+            "url": "",
             "e2e": false
           }
         ]
       },
       "branch_checks": {
         "total": 1,
-        "passing": 1,
+        "passing": 0,
         "failing": [],
-        "pending": []
+        "pending": [
+          {
+            "name": "branch-ci-openshift-openshift-velero-plugin-oadp-1.6-images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/logs/branch-ci-openshift-openshift-velero-plugin-oadp-1.6-images/2135660665833000960",
+            "e2e": false
+          }
+        ]
       },
       "cves": {
         "critical": 0,
@@ -2608,8 +1999,8 @@
           "summary": ""
         },
         "dep_sync": {
-          "status": "fail",
-          "summary": "0/1"
+          "status": "ok",
+          "summary": "1/1"
         },
         "go_version": {
           "status": "ok",
@@ -2621,15 +2012,15 @@
         },
         "konflux": {
           "status": "ok",
-          "summary": "rhel_9_golang_1.25"
+          "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
           "status": "ok",
-          "summary": "#279"
+          "summary": "#280"
         },
         "pr_ci": {
           "status": "warn",
-          "summary": "2 pending"
+          "summary": "5 pending"
         },
         "productized": {
           "status": "ok",
@@ -2641,7 +2032,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2653,546 +2044,41 @@
           "module": "github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
-          "have": "c15f70524d0e",
+          "have": "7bdf64a48197",
           "head": "7bdf64a4819724677abad59176ff2bfba65be655",
-          "in_sync": false,
-          "commits": [
-            {
-              "sha": "0bb356af76ef89d10248a7bff0528792728e97eb",
-              "message": "Add akarol to OWNERS"
-            },
-            {
-              "sha": "063f21d581fe71ed5cfdb769f5684d41a1fd4298",
-              "message": "Merge pull request #597 from redhat-chai-bot/add-akarol-owners-oadp-1.6"
-            },
-            {
-              "sha": "1627530ab1caa9e64699bd6aab5cea44e3d80cbb",
-              "message": "Bump Golang to 1.26.10 and golang.org/x/net to v0.61.0"
-            },
-            {
-              "sha": "65f25b4d1b237d997f459833a1d8805ae54e3ff8",
-              "message": "Reject restores from backups not in a completed or partially failed phase (#9792)"
-            },
-            {
-              "sha": "6ec33ac9e956d7b0c40d31e8b0f488e3d8f195ed",
-              "message": "Merge pull request #600 from kaovilai/OADP-8895-9792-oadp-1.6"
-            },
-            {
-              "sha": "b46d9b3cbba43b74fe66363008a5832b5a04f81e",
-              "message": "Merge pull request #10682 from carole-lavillonniere/fix-cves-1.18-go-xnet"
-            },
-            {
-              "sha": "377ed0a63331e14e49bc86fea8885fb5bcb8437d",
-              "message": "Bump paketobuildpacks/run-jammy-tiny to 0.2.190"
-            },
-            {
-              "sha": "a3f850045fb0261c4a9416d10ebeebf70addb5aa",
-              "message": "Merge pull request #10690 from kaovilai/bump-jammy-tiny-1.18"
-            },
-            {
-              "sha": "f977ec9d34f586a88af583a3b04ae0a42a6c1296",
-              "message": "ignore incomplete PVB for backup sync"
-            },
-            {
-              "sha": "b4d856ae7188d893af023fd3105d1a13a3ee0b0f",
-              "message": "Merge pull request #10772 from Lyndon-Li/release-1.18"
-            },
-            {
-              "sha": "b8fedad41d8470f3cc7f7dd6462600547cfbceea",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10790)"
-            },
-            {
-              "sha": "b7b991283262d209115cc613d7e7c2e7d7b1b0b1",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10802)"
-            },
-            {
-              "sha": "d9b317189ab8c5dc9ba157d1cbfca2c6b5173016",
-              "message": "[release-1.18] Skip upstream-only workflows on forks (cherry-pick #10001) (#10426)"
-            },
-            {
-              "sha": "39d4a7018afa4e6e2da3599f6478409adce749a4",
-              "message": "Detect VolumeGroupSnapshot API version at runtime (v1/v1beta2/v1beta1) (#10601) (#10792)"
-            },
-            {
-              "sha": "bf1194bb1461146a19a85dd59775ce81fd3524e0",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10830)"
-            },
-            {
-              "sha": "78d34ee8c0114a233b99247ea3825cc68dd6c652",
-              "message": "fix: defer VGS cleanup until backup finalization (#10612)"
-            },
-            {
-              "sha": "007e5a44458142626ecbaa1711c7b0badd00bffb",
-              "message": "[release-1.18]: bump paketobuildpacks/run-jammy-tiny (#10868)"
-            },
-            {
-              "sha": "5a029f42a5686d27349a95c097c8e5b2e7803b35",
-              "message": "Merge branch 'release-1.18' into backport-10612-to-release-1.18"
-            },
-            {
-              "sha": "953138c270995b090f1c2265a1ddc683895ec39a",
-              "message": "Merge pull request #10793 from shubham-pampattiwar/backport-10612-to-release-1.18"
-            },
-            {
-              "sha": "0597b8b8965aba8c2d91dfbf34507c9016250bb1",
-              "message": "[release-1.18] Fix Trivy CVEs in Velero and bundled Restic (#10903)"
-            },
-            {
-              "sha": "dd4c1e10ccb97edf7f86b335e0e4c442807259eb",
-              "message": "changelog for 1.18.5"
-            },
-            {
-              "sha": "54e8218e0bef9cc8795e848689a4c6468b8264a0",
-              "message": "Merge pull request #10909 from Lyndon-Li/release-1.18"
-            },
-            {
-              "sha": "6962606d14b457eac534872bf0be17a01dae1917",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "e4866c4b7981ad9671633ec57e458af49a10c1c6",
-              "message": "Merge pull request #614 from openshift-cherrypick-robot/cherry-pick-611-to-oadp-1.6"
-            },
-            {
-              "sha": "b5f3a4152df0c7dfd4f752dbbd827ae0c594f472",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9201212de5271ea8be2cab168486de3900ae4911",
-              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
-            },
-            {
-              "sha": "83ba8f1c2996f56fcb65e5abea1f8d63ed5ec5db",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "ae4c1d24fc99f23c176c9d70c7e773178776624e",
-              "message": "Merge pull request #622 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "c8915612030074f106efab35b3c327584281ee95",
-              "message": "merge upstream/v1.18.5 into oadp-1.6"
-            },
-            {
-              "sha": "8460665b861d0901898e20a85a1df93e42849f28",
-              "message": "skip subresource in resource discovery (#6688)"
-            },
-            {
-              "sha": "33993c41f8b3545643f291c6d241000c476918cd",
-              "message": "fix issue 6753"
-            },
-            {
-              "sha": "414cf302e116dec509d4b92dded8e96a96e2b583",
-              "message": "Update restore controller logic for restore deletion (#6761)"
-            },
-            {
-              "sha": "45dfadeaa7f177c5faa511cdb1edaa402c8a22ba",
-              "message": "Fix #6752: add namespace exclude check."
-            },
-            {
-              "sha": "e2cf99df327d5958db84bf0ecea158356109248d",
-              "message": "add csi snapshot data movement doc"
-            },
-            {
-              "sha": "e2d9c920b1efa861e0abcbfbe6729674b831088c",
-              "message": "Modify changelogs for v1.12"
-            },
-            {
-              "sha": "a6165be46b84ec09d7cfee826619b66f9a766a3a",
-              "message": "issue 6786:always delete VSC regardless of the deletion policy"
-            },
-            {
-              "sha": "d3f8e2085d74dbd0bd077dc13fe31bf28f47857a",
-              "message": "issue: move plugin depdending podvolume functions to util pkg"
-            },
-            {
-              "sha": "1c767b1d424b1e8d0bfdc4b07a6d44371b4a9aef",
-              "message": "issue 6880: set ParallelUploadAboveSize as MaxInt64"
-            },
-            {
-              "sha": "a2f5a230b7a737930a54d11d0677e8a802406850",
-              "message": "changelog"
-            },
-            {
-              "sha": "b4dc23c6c311bb3aee17bfeae1b986c19733970f",
-              "message": "Add support for block volumes (#6680) (#6897)"
-            },
-            {
-              "sha": "2c15108d613122c70d43b6a371b66ea4c8d9df1d",
-              "message": "Replace the base image with paketobuildpacks image"
-            },
-            {
-              "sha": "c4d5ffeb3e7d0427518fdd5eaaaca70e2ed06524",
-              "message": "issue 6734: spread backup pod evenly"
-            },
-            {
-              "sha": "c59ce746b76ae32364c229b6b7486a20d27c9b36",
-              "message": "Add doc links for new features to release note"
-            },
-            {
-              "sha": "65ee0bfe6b368f6a5e72d4167ddbb42d1258f535",
-              "message": "fix issue 6647"
-            },
-            {
-              "sha": "a8b5c98dac086e59ca6f313a7abc5eeea90fa117",
-              "message": "Perf improvements for existing resource restore"
-            },
-            {
-              "sha": "0626ba92ab3c8f54de7df1b5bb8992f9fa9e62c3",
-              "message": "issue #6807: Retry failed create when using generateName"
-            },
-            {
-              "sha": "8ec76a12ef0a0a6ca809c5642f094f433e41cd95",
-              "message": "Import auth provider plugins"
-            },
-            {
-              "sha": "2abc913430c01abcde0dda7c84829c9984d55ce2",
-              "message": "Add v1.12.1 changelog"
-            },
-            {
-              "sha": "11b5860cbc2a49b3a0bfd13e7fddcbc1ecc5eeb2",
-              "message": "Make Windows build skip BlockMode code."
-            },
-            {
-              "sha": "439e8a76274953c19abce95ee3c2631cfbebd235",
-              "message": "udmrepo use region specified in BSL when s3URL is empty"
-            },
-            {
-              "sha": "cc3029e5769521e01247b05652d5a485789d4458",
-              "message": "Change v1.12.1 changelog"
-            },
-            {
-              "sha": "ca65837a2b1b3d264340b300b7d1a1d48b883be9",
-              "message": "Dockerfile.ubi/travis local files"
-            },
-            {
-              "sha": "41c6f5bb589ca523812e408d4e10544cd182dceb",
-              "message": "Add BZ + Publish automation to repo (#82)"
-            },
-            {
-              "sha": "15b2d2c68d205dc53f0c5ac229206c399c55e8c3",
-              "message": "remove dependabot config from fork"
-            },
-            {
-              "sha": "71910c24d95f11c62e0bcf029df003b80e746709",
-              "message": "Create Makefile.prow"
-            },
-            {
-              "sha": "89b61d266c5fa746d7e46e52260a7b9f9e878732",
-              "message": "set HOME in velero image for kopia, update controller-gen for CI (#280)"
-            },
-            {
-              "sha": "69d81cee142ec2224431af0cd88ab362ef439f47",
-              "message": "build velero-helper binary for datamover pod"
-            },
-            {
-              "sha": "f8a8be6b3e9eaa15d7aebffc858e64af85a0e7d7",
-              "message": "restore: Use warning when Create IsAlreadyExist and Get error"
-            },
-            {
-              "sha": "dc6ad1c4644c776548ed6347e75fa06635538924",
-              "message": "kopia/repository/config/aws.go: Set session.Options profile from config"
-            },
-            {
-              "sha": "65425e54ffb2038141fd700fdcefc4e945396755",
-              "message": "use ubi9-latest to build"
-            },
-            {
-              "sha": "154aaf821b903a375fac436dd4e454f24e3cbfe8",
-              "message": "OADP-4225: add tzdata to Dockerfile.ubi"
-            },
-            {
-              "sha": "cad79851d063686b721b1fdcb7ea41f173445459",
-              "message": "fix: CI (#316)"
-            },
-            {
-              "sha": "e27dc4ea652652fbf37533659874de012b47ea00",
-              "message": "fix: ARM images (#332)"
-            },
-            {
-              "sha": "6a05b9009e6da386efaf6cd8ba92d0365397b09c",
-              "message": "ubi: BUILDPLATFORM to build stage to enable cross compile. (#336)"
-            },
-            {
-              "sha": "e4121180ff6083ac49b8526072a2c2b264e2197a",
-              "message": "OADP-4640: Downstream only to allow override kopia default algorithms (#334) (#338)"
-            },
-            {
-              "sha": "4491c60f6a3fe71411bd2fb1c02cf4b739b93bb4",
-              "message": "Downstream only: Rework of Makefile and incusion of lint"
-            },
-            {
-              "sha": "8ae184c4d79434e402318af738f4db5d3e15f9a2",
-              "message": "Downstream only - fix lint error in downtream change (#343)"
-            },
-            {
-              "sha": "10a2922fe3cca4db85796a6bcb0018f87fc91c95",
-              "message": "run oadp-operator e2e test from the velero repo (#353)"
-            },
-            {
-              "sha": "867392b28a2eb2b8305fce94bf9a9652d5c83aa2",
-              "message": "DS Owners"
-            },
-            {
-              "sha": "0ea48d8f444112467b489fef7177ac2ea4b8de72",
-              "message": "updated controller-gen version"
-            },
-            {
-              "sha": "8cd0cb5ada765a12d1c1f59ae5a1e5ec4be59c01",
-              "message": "Include velero-restore-helper binary in velero image (#374)"
-            },
-            {
-              "sha": "e5d60376112b8b39bc62362bcb613343ff7b1db6",
-              "message": "Fix restic checkout in Dockerfile.ubi to get default branch (#436)"
-            },
-            {
-              "sha": "22b7fac83904cfb814aa49ed89752272142c8604",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "f92102c4f185660cefadc46899009b1b72ee50ab",
-              "message": "UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-dev)"
-            },
-            {
-              "sha": "398bb66610e6a21b86633b4447bde549be149ed3",
-              "message": "UPSTREAM: <carry> Use context from test for the kopia algorithms"
-            },
-            {
-              "sha": "176e6e8780d4389bda774de59d428981d701c68c",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "52c8be8b0c6ec822cf1a2dafcd96e2dea0eb42a6",
-              "message": "UPSTREAM: <drop>: update restic @ 8c4c3fbfe (branch oadp-1.6)"
-            },
-            {
-              "sha": "15908b848255539b3b0ef643f5a0125371c68330",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint configuration for v2.x"
-            },
-            {
-              "sha": "ee7d74e5892caf34e1b2eeca69a06e956f9d016f",
-              "message": "add konflux.Dockerfile to oadp-1.6"
-            },
-            {
-              "sha": "eaf8364d3592f90f33318cc5be4eab97c39a22ce",
-              "message": "update velero version to 1.18.0"
-            },
-            {
-              "sha": "8263fbbfd8f72f84a56b012c0d94aead6c63f9d9",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "20084d6933693fb098d75fb17deb6632fa58dee2",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "7087e16cbaff3f74ab979aa2d90200f8d509d3e7",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "421b60c457d8c47cdca9e61f34057be5487c0fb5",
-              "message": "UPSTREAM: <carry>: update velero version to v1.18.1-rc.1"
-            },
-            {
-              "sha": "6cc5a01959e27f41cb2b076e3723523cc5482b23",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "44f1ee25fe4d8fd4a9e977c76a5607c43a6f4135",
-              "message": "UPSTREAM: <carry>: update velero version to v1.18.1"
-            },
-            {
-              "sha": "aec2f44a3f6678972153e3b2ec1cb864c607a7a5",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9e82bc312a7aaf116807da31f52a5aaeba5f6901",
-              "message": "Fix CSI snapshot rate limiter context deadline errors"
-            },
-            {
-              "sha": "984bbb58f6e626559127d3e26e9cd8aac0cc4f2a",
-              "message": "Fix backup performance regression with includedNamespaces [\"*\"]"
-            },
-            {
-              "sha": "6a052324b78342483aa26b32ec3b93a981143beb",
-              "message": "UPSTREAM: <drop>: update restic @ 6accd0985 (branch oadp-1.6)"
-            },
-            {
-              "sha": "c0f6f11f8d777334e3950d1813b2b5173881ffac",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "234cd4440036af20b0f8fee03e650be189c8ef0f",
-              "message": "UPSTREAM: <carry>: Fix golangci-lint version extraction for go install format"
-            },
-            {
-              "sha": "18251c8e260cdb84cedcc32b29c56437e95c1bec",
-              "message": "Fail fast when golangci-lint version extraction returns empty"
-            },
-            {
-              "sha": "575c390cd6f78570b617081ab081887b311b9402",
-              "message": "Add joeavaikath to OWNERS"
-            },
-            {
-              "sha": "776cb4e7dc293640388b6ad4bf73537d4b764fb6",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "9d6b0bcf1b897211eafec453c1d8e2d6ca6aa1f7",
-              "message": "Bump velero version to v1.18.2-rc.2-OADP in konflux.Dockerfile"
-            },
-            {
-              "sha": "2a9298ac6b4fe59bdd79445e87a23c882ff2a458",
-              "message": "Remove inactive users from OWNERS"
-            },
-            {
-              "sha": "e8580a5217d22a3fe41f5a882ed83bf7f5da0951",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "fdd5fbc2d878d85dfe308cf14a39ae0b4dafef12",
-              "message": "UPSTREAM: <drop>: update restic @ 990719ca5 (branch oadp-1.6)"
-            },
-            {
-              "sha": "934429be6e1543342d1977085fe22d269af313fc",
-              "message": "ci: gate upstream-only workflows to velero-io/velero on oadp-1.6"
-            },
-            {
-              "sha": "7913aa2db93262525830320164361893d7ec7843",
-              "message": "ci: gate pr-ci-check to upstream main on oadp-1.6"
-            },
-            {
-              "sha": "f90475e7a5940922093fbcd0277d17730da6ca29",
-              "message": "Add PrasadJoshi12 as approver and reviewer"
-            },
-            {
-              "sha": "220643ae039d0d4f2798588db0eff9d35af827bf",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "7ee1e0fe061105aa6bef9cd39e18a12d19e69a78",
-              "message": "UPSTREAM: <carry>: Pin e2e third-party clones to reviewed commits"
-            },
-            {
-              "sha": "1a6e757813bcc860f25df70f9ded5c6a7fb31290",
-              "message": "UPSTREAM: <carry>: Bump Go builder image to 1.26 for go.mod compatibility"
-            },
-            {
-              "sha": "f41378913db98708540dc9ad44ecc27e1a939990",
-              "message": "Fix 1 CVEs"
-            },
-            {
-              "sha": "599bd6287a0c0e6c926db298e37efa3b9a7824dd",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "f5dd0c5eedbd64531e64ec78d889bcb743a896f4",
-              "message": "UPSTREAM: <drop>: update restic @ 32bd46f3e (branch oadp-1.6)"
-            },
-            {
-              "sha": "78b924ecd0fefb1130456c889c36c14d8f55c4cd",
-              "message": "Fix backup queue permanently stuck when a dequeued backup completes during the patch (#10521)"
-            },
-            {
-              "sha": "5dd46d35be983bbf90c501833e040d5804278f66",
-              "message": "Detect VolumeGroupSnapshot API version at runtime (v1/v1beta2/v1beta1) (#10601)"
-            },
-            {
-              "sha": "7982be45c184e6dc938e7b7ef076134172d0b421",
-              "message": "UPSTREAM: <carry>: Use v1beta2 VGS structs to stay on external-snapshotter v8.4.0"
-            },
-            {
-              "sha": "d8a1bb03f9d914cb636e5578ff7cf689d689938b",
-              "message": "fix: defer VGS cleanup until backup finalization (#10612)"
-            },
-            {
-              "sha": "2befd2145b1dacc132ab58bba6e7daa4f7dd7d15",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "3767038ab61496c46814272e4447a1f575664a93",
-              "message": "UPSTREAM: <drop>: update restic @ 616512f2d (branch oadp-1.6)"
-            },
-            {
-              "sha": "b2733b90faaa60546c28bf85eda0ef635c7076f2",
-              "message": "Add akarol to OWNERS"
-            },
-            {
-              "sha": "873c1625cfa541f9c00baf0893643149bb9cc5ea",
-              "message": "Reject restores from backups not in a completed or partially failed phase (#9792)"
-            },
-            {
-              "sha": "92b575c9d5d871f6875b5f74b3e029d8eab8de5e",
-              "message": "dnf install/reinstall on one line"
-            },
-            {
-              "sha": "19bc153ef1809675ded1cd91dc800da02097b9bf",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "ee3fb0d64796a50cfa2d4b188ce141c900d163c6",
-              "message": "UPSTREAM: <drop>: update restic @ ad8af5afc (branch oadp-1.6)"
-            },
-            {
-              "sha": "91c3043af28bdcf3b45d65a43aa11187b5e6d1a0",
-              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
-            },
-            {
-              "sha": "2d20c595f054737bd401510c529f904800b1550d",
-              "message": "UPSTREAM: <drop>: reconcile go.mod versions with upstream"
-            },
-            {
-              "sha": "172c77df2f72f1e39ad9b1c36c2f209a5839e608",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "73b13c16347c63be6212485148f7478756e8447a",
-              "message": "Merge pull request #623 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            },
-            {
-              "sha": "3524a59dfccfd608d84a627246f94498a1387038",
-              "message": "fix(deps): Fix 1 CVEs"
-            },
-            {
-              "sha": "3c04b105b6cbe275f7326325df8cd772a10961ee",
-              "message": "Merge pull request #626 from oadp-rebasebot/cve-fix/velero/oadp-1.6/20261222-1"
-            },
-            {
-              "sha": "ce888b59740f3caf6fe1810e5b9fc869ae9ef92a",
-              "message": "UPSTREAM: <drop>: Updating go modules"
-            },
-            {
-              "sha": "4f08067a12cb33b1a45c58d9bc83511d759c0590",
-              "message": "UPSTREAM: <drop>: update restic @ fcb3cad26 (branch oadp-1.6)"
-            },
-            {
-              "sha": "7bdf64a4819724677abad59176ff2bfba65be655",
-              "message": "Merge pull request #627 from oadp-rebasebot/rebase-bot-oadp-1.6"
-            }
-          ]
-        }
-      ],
-      "issues": [
-        {
-          "severity": "error",
-          "message": "1 internal dep(s) out of sync"
+          "in_sync": true
         }
       ],
       "pr_checks": {
-        "pr": 279,
-        "total": 7,
-        "passing": 4,
+        "pr": 280,
+        "total": 6,
+        "passing": 0,
         "failing": [],
         "pending": [
           {
-            "name": "ci/prow/virt-kdm-e2e-test-aws",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-datamover-controller/279/pull-ci-migtools-kubevirt-datamover-controller-oadp-1.6-virt-kdm-e2e-test-aws/2135639469754159104",
-            "e2e": true
+            "name": "Run on Ubuntu",
+            "url": "https://github.com/migtools/kubevirt-datamover-controller/actions/runs/51294215778/job/158452791706",
+            "e2e": false
           },
           {
-            "name": "tide",
-            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Fkubevirt-datamover-controller+author%3Aapp%2Foadp-rebasebot-app+head%3Arebase-bot-oadp-1.6",
+            "name": "Run on Ubuntu",
+            "url": "https://github.com/migtools/kubevirt-datamover-controller/actions/runs/51294215699/job/158452788833",
             "e2e": false
+          },
+          {
+            "name": "Run on Ubuntu",
+            "url": "https://github.com/migtools/kubevirt-datamover-controller/actions/runs/51294215938/job/158452789379",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-datamover-controller/280/pull-ci-migtools-kubevirt-datamover-controller-oadp-1.6-images/2135663854607142912",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/virt-kdm-e2e-test-aws",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_kubevirt-datamover-controller/280/pull-ci-migtools-kubevirt-datamover-controller-oadp-1.6-virt-kdm-e2e-test-aws/2135663854653280256",
+            "e2e": true
           }
         ]
       },
@@ -3291,12 +2177,12 @@
           "summary": "rhel_9_golang_1.26"
         },
         "open_pr": {
-          "status": "na",
-          "summary": ""
+          "status": "ok",
+          "summary": "#131"
         },
         "pr_ci": {
-          "status": "na",
-          "summary": ""
+          "status": "fail",
+          "summary": "1 failing"
         },
         "productized": {
           "status": "ok",
@@ -3308,7 +2194,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3325,6 +2211,35 @@
           "in_sync": true
         }
       ],
+      "pr_checks": {
+        "pr": 131,
+        "total": 6,
+        "passing": 1,
+        "failing": [
+          {
+            "name": "tide",
+            "url": "https://prow.ci.openshift.org/pr?query=is%3Apr+repo%3Amigtools%2Foadp-vm-file-restore+author%3Aapp%2Foadp-rebasebot-app+head%3Acve-fix%2Foadp-vm-file-restore%2Foadp-1.6%2F20261223-1",
+            "e2e": false
+          }
+        ],
+        "pending": [
+          {
+            "name": "Run on Ubuntu",
+            "url": "https://github.com/migtools/oadp-vm-file-restore/actions/runs/51293894507/job/158451723185",
+            "e2e": false
+          },
+          {
+            "name": "Run on Ubuntu",
+            "url": "https://github.com/migtools/oadp-vm-file-restore/actions/runs/51293894516/job/158451723275",
+            "e2e": false
+          },
+          {
+            "name": "ci/prow/images",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results-public/pr-logs/pull/migtools_oadp-vm-file-restore/131/pull-ci-migtools-oadp-vm-file-restore-oadp-1.6-images/2135663441484976128",
+            "e2e": false
+          }
+        ]
+      },
       "branch_checks": {
         "total": 6,
         "passing": 6,
@@ -3423,7 +2338,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -4817,7 +3732,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5647,7 +4562,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "8m ago"
+          "summary": "7m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5660,7 +4575,7 @@
           "org": "migtools",
           "repo": "kubevirt-datamover-controller",
           "have": "80e27eca886d",
-          "head": "f56b93b2b262cc6455c2ca31db0401ae4efb0130",
+          "head": "9926c6b9755e923f5380d9eb63bb9d3b33d28d1a",
           "in_sync": false,
           "commits": [
             {
@@ -5674,6 +4589,18 @@
             {
               "sha": "f56b93b2b262cc6455c2ca31db0401ae4efb0130",
               "message": "Merge pull request #277 from shubham-pampattiwar/backport/oadp-1.6-scope-du-dd"
+            },
+            {
+              "sha": "518d2fbefcdaa636cb6f1fcd652e1320dfe4aad7",
+              "message": "UPSTREAM: <drop>: Updating go modules"
+            },
+            {
+              "sha": "41143306f1666fb9e0c3f80ef9faa4affccc4077",
+              "message": "UPSTREAM: <drop>: Normalize Go version in Dockerfiles"
+            },
+            {
+              "sha": "9926c6b9755e923f5380d9eb63bb9d3b33d28d1a",
+              "message": "Merge pull request #279 from oadp-rebasebot/rebase-bot-oadp-1.6"
             }
           ]
         },
@@ -6251,6 +5178,31 @@
       "clean_scanned_at": null
     }
   ],
-  "cve_prs": [],
+  "cve_prs": [
+    {
+      "org": "openshift",
+      "repo": "openshift-velero-plugin",
+      "number": 527,
+      "title": "fix(deps): Fix CVE-2026-85280",
+      "url": "https://github.com/openshift/openshift-velero-plugin/pull/527",
+      "created": "2026-12-23"
+    },
+    {
+      "org": "migtools",
+      "repo": "kubevirt-datamover-controller",
+      "number": 280,
+      "title": "fix(deps): Fix CVE-2026-85280, CVE-2026-37236",
+      "url": "https://github.com/migtools/kubevirt-datamover-controller/pull/280",
+      "created": "2026-12-23"
+    },
+    {
+      "org": "migtools",
+      "repo": "oadp-vm-file-restore",
+      "number": 131,
+      "title": "fix(deps): Fix CVE-2026-37236",
+      "url": "https://github.com/migtools/oadp-vm-file-restore/pull/131",
+      "created": "2026-12-23"
+    }
+  ],
   "cve_generated_at": "2026-12-23T07:27:15Z"
 }
