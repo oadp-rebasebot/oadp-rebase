@@ -247,7 +247,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -363,8 +363,8 @@
           "summary": ""
         },
         "upstream_image": {
-          "status": "ok",
-          "summary": "7m ago"
+          "status": "fail",
+          "summary": "0/1"
         },
         "upstream_sync": {
           "status": "ok",
@@ -379,6 +379,12 @@
           "have": "837d33b38add",
           "head": "837d33b38add7c0e06a48ef86ea2afb53d2895cb",
           "in_sync": true
+        }
+      ],
+      "issues": [
+        {
+          "severity": "error",
+          "message": "no images found with tag oadp-1.5 on quay.io; push upstream images"
         }
       ],
       "branch_checks": {
@@ -472,7 +478,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -529,8 +535,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "ok",
-          "summary": "8/8 passing"
+          "status": "warn",
+          "summary": "6/8 passing"
         },
         "ci_config": {
           "status": "ok",
@@ -574,7 +580,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -599,7 +605,7 @@
       },
       "branch_e2e": {
         "total": 8,
-        "passing": 8,
+        "passing": 6,
         "failing": 0,
         "jobs": [
           {
@@ -610,9 +616,9 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.5-4.19-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T02:01:20Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.5-4.19-e2e-test-cli-aws-periodic/2135193926460510208"
+            "result": "PENDING",
+            "started": "2026-12-23T02:01:27Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.5-4.19-e2e-test-cli-aws-periodic/2135556343266807808"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.5-4.19-e2e-test-hcp-aws-periodic",
@@ -634,9 +640,9 @@
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.5-4.20-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2026-12-22T02:01:19Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.5-4.20-e2e-test-cli-aws-periodic/2135193928142426112"
+            "result": "PENDING",
+            "started": "2026-12-23T02:01:27Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-1.5-4.20-e2e-test-cli-aws-periodic/2135556344957112320"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-1.5-4.20-e2e-test-hcp-aws-periodic",
@@ -738,7 +744,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -846,7 +852,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -955,7 +961,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1064,7 +1070,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "9m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -1172,7 +1178,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1304,7 +1310,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1450,7 +1456,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1523,6 +1529,14 @@
           "in_sync": true
         },
         {
+          "module": "https://github.com/migtools/kopia",
+          "org": "migtools",
+          "repo": "kopia",
+          "have": "90aa5a4dd84f",
+          "head": "90aa5a4dd84f8af4d9c6bc1849f412a7569eb153",
+          "in_sync": true
+        },
+        {
           "module": "https://github.com/openshift/velero",
           "org": "openshift",
           "repo": "velero",
@@ -1536,14 +1550,6 @@
           "repo": "restic",
           "have": "c0a42975b9c7",
           "head": "c0a42975b9c787d587faea7e11f495dcb9628c62",
-          "in_sync": true
-        },
-        {
-          "module": "https://github.com/migtools/kopia",
-          "org": "migtools",
-          "repo": "kopia",
-          "have": "90aa5a4dd84f",
-          "head": "90aa5a4dd84f8af4d9c6bc1849f412a7569eb153",
           "in_sync": true
         }
       ],
@@ -1644,7 +1650,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "7m ago"
+          "summary": "10m ago"
         },
         "upstream_sync": {
           "status": "na",
