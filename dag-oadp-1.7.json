@@ -82,7 +82,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-23T07:27:15Z"
+      "clean_scanned_at": "2026-12-25T07:26:55Z"
     },
     {
       "repo": "migtools/filebrowser",
@@ -146,7 +146,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -160,7 +160,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-23T07:27:15Z"
+      "clean_scanned_at": "2026-12-25T07:26:55Z"
     },
     {
       "repo": "migtools/oadp-vmdp",
@@ -224,7 +224,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -260,7 +260,7 @@
         "pending": []
       },
       "cves": null,
-      "clean_scanned_at": "2026-12-23T07:27:15Z"
+      "clean_scanned_at": "2026-12-25T07:26:55Z"
     },
     {
       "repo": "openshift/velero",
@@ -324,7 +324,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -411,9 +411,14 @@
       ],
       "gomod_drifts": [
         {
-          "module": "golang.org/x/sys",
-          "downstream": "v0.46.0",
-          "upstream": "v0.49.0"
+          "module": "k8s.io/apimachinery",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
+        },
+        {
+          "module": "k8s.io/client-go",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         },
         {
           "module": "github.com/stretchr/testify",
@@ -421,29 +426,9 @@
           "upstream": "v1.12.1"
         },
         {
-          "module": "go.yaml.in/yaml/v3",
-          "downstream": "v3.0.4",
-          "upstream": "v3.0.5"
-        },
-        {
-          "module": "google.golang.org/grpc",
-          "downstream": "v1.82.1",
-          "upstream": "v1.83.2"
-        },
-        {
           "module": "k8s.io/api",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
-        },
-        {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
-        },
-        {
-          "module": "golang.org/x/mod",
-          "downstream": "v0.36.0",
-          "upstream": "v0.41.0"
         },
         {
           "module": "google.golang.org/protobuf",
@@ -456,14 +441,29 @@
           "upstream": "v8.6.0"
         },
         {
+          "module": "golang.org/x/mod",
+          "downstream": "v0.36.0",
+          "upstream": "v0.41.0"
+        },
+        {
+          "module": "google.golang.org/grpc",
+          "downstream": "v1.82.1",
+          "upstream": "v1.83.2"
+        },
+        {
           "module": "golang.org/x/text",
           "downstream": "v0.37.0",
           "upstream": "v0.43.0"
         },
         {
-          "module": "k8s.io/client-go",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "go.yaml.in/yaml/v3",
+          "downstream": "v3.0.4",
+          "upstream": "v3.0.5"
+        },
+        {
+          "module": "golang.org/x/sys",
+          "downstream": "v0.46.0",
+          "upstream": "v0.49.0"
         }
       ],
       "issues": [
@@ -509,7 +509,7 @@
         "critical": 0,
         "high": 23,
         "fixable": 23,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -738,7 +738,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1764,7 +1764,32 @@
           "upstream": "v1.7.7"
         },
         {
+          "module": "github.com/sirupsen/logrus",
+          "downstream": "v1.9.3",
+          "upstream": "v1.9.4"
+        },
+        {
+          "module": "github.com/spf13/pflag",
+          "downstream": "v1.0.5",
+          "upstream": "v1.0.10"
+        },
+        {
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
+        },
+        {
           "module": "kubevirt.io/api",
+          "downstream": "v1.7.1",
+          "upstream": "v1.10.0"
+        },
+        {
+          "module": "k8s.io/utils",
+          "downstream": "v0.0.0-20241210054802-24370beab758",
+          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
+        },
+        {
+          "module": "kubevirt.io/client-go",
           "downstream": "v1.7.1",
           "upstream": "v1.10.0"
         },
@@ -1779,17 +1804,7 @@
           "upstream": "v1.40.0"
         },
         {
-          "module": "github.com/spf13/pflag",
-          "downstream": "v1.0.5",
-          "upstream": "v1.0.10"
-        },
-        {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
-        },
-        {
-          "module": "k8s.io/apimachinery",
+          "module": "k8s.io/api",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
         },
@@ -1799,29 +1814,14 @@
           "upstream": "v2.140.0"
         },
         {
-          "module": "github.com/sirupsen/logrus",
-          "downstream": "v1.9.3",
-          "upstream": "v1.9.4"
-        },
-        {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
-        },
-        {
-          "module": "k8s.io/utils",
-          "downstream": "v0.0.0-20241210054802-24370beab758",
-          "upstream": "v0.0.0-20260319190234-28399d86e0b5"
         },
         {
           "module": "k8s.io/client-go",
           "downstream": "v0.33.5",
           "upstream": "v0.36.4"
-        },
-        {
-          "module": "kubevirt.io/client-go",
-          "downstream": "v1.7.1",
-          "upstream": "v1.10.0"
         }
       ],
       "issues": [
@@ -1852,7 +1852,7 @@
         "critical": 0,
         "high": 13,
         "fixable": 13,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-25681",
@@ -2010,7 +2010,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2057,7 +2057,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -2131,7 +2131,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -3111,7 +3111,7 @@
         "critical": 0,
         "high": 11,
         "fixable": 11,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -3256,7 +3256,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -4277,12 +4277,12 @@
       ],
       "gomod_drifts": [
         {
-          "module": "k8s.io/apimachinery",
-          "downstream": "v0.36.0",
-          "upstream": "v0.36.1"
+          "module": "github.com/stretchr/testify",
+          "downstream": "v1.11.1",
+          "upstream": "v1.12.1"
         },
         {
-          "module": "k8s.io/api",
+          "module": "k8s.io/apimachinery",
           "downstream": "v0.36.0",
           "upstream": "v0.36.1"
         },
@@ -4292,9 +4292,9 @@
           "upstream": "v0.36.1"
         },
         {
-          "module": "github.com/stretchr/testify",
-          "downstream": "v1.11.1",
-          "upstream": "v1.12.1"
+          "module": "k8s.io/api",
+          "downstream": "v0.36.0",
+          "upstream": "v0.36.1"
         }
       ],
       "issues": [
@@ -4325,7 +4325,7 @@
         "critical": 0,
         "high": 11,
         "fixable": 11,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -4469,7 +4469,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5508,7 +5508,7 @@
         "critical": 1,
         "high": 13,
         "fixable": 14,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-25681",
@@ -5674,7 +5674,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -6738,7 +6738,7 @@
         "critical": 0,
         "high": 12,
         "fixable": 12,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -6890,7 +6890,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -7954,7 +7954,7 @@
         "critical": 0,
         "high": 12,
         "fixable": 12,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -8105,7 +8105,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -10154,7 +10154,7 @@
         "critical": 0,
         "high": 10,
         "fixable": 10,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -10291,7 +10291,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11330,7 +11330,7 @@
         "critical": 0,
         "high": 10,
         "fixable": 7,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -11467,7 +11467,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -11514,7 +11514,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -11588,7 +11588,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -12627,7 +12627,7 @@
         "critical": 1,
         "high": 14,
         "fixable": 15,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -12799,7 +12799,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -17058,7 +17058,7 @@
         "critical": 0,
         "high": 10,
         "fixable": 10,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-25681",
@@ -17195,7 +17195,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -20128,7 +20128,7 @@
         "critical": 0,
         "high": 13,
         "fixable": 13,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -20286,7 +20286,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "6m ago"
+          "summary": "25m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -21527,7 +21527,7 @@
         "critical": 0,
         "high": 5,
         "fixable": 5,
-        "scanned_at": "2026-12-23T07:27:15Z",
+        "scanned_at": "2026-12-25T07:26:55Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -21570,5 +21570,5 @@
     }
   ],
   "cve_prs": [],
-  "cve_generated_at": "2026-12-23T12:41:29Z"
+  "cve_generated_at": "2026-12-25T07:26:55Z"
 }
