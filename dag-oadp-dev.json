@@ -78,7 +78,7 @@
         "critical": 0,
         "high": 16,
         "fixable": 16,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -268,7 +268,7 @@
         "critical": 0,
         "high": 14,
         "fixable": 14,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -434,7 +434,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -442,16 +442,6 @@
         }
       },
       "gomod_drifts": [
-        {
-          "module": "golang.org/x/text",
-          "downstream": "v0.38.0",
-          "upstream": "v0.40.0"
-        },
-        {
-          "module": "github.com/asticode/go-astisub",
-          "downstream": "v0.41.0",
-          "upstream": "v0.42.0"
-        },
         {
           "module": "golang.org/x/crypto",
           "downstream": "v0.53.0",
@@ -461,6 +451,16 @@
           "module": "golang.org/x/image",
           "downstream": "v0.43.0",
           "upstream": "v0.44.0"
+        },
+        {
+          "module": "github.com/asticode/go-astisub",
+          "downstream": "v0.41.0",
+          "upstream": "v0.42.0"
+        },
+        {
+          "module": "golang.org/x/text",
+          "downstream": "v0.38.0",
+          "upstream": "v0.40.0"
         }
       ],
       "issues": [
@@ -483,7 +483,7 @@
         "critical": 0,
         "high": 10,
         "fixable": 10,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-85280",
@@ -704,7 +704,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "ok",
@@ -721,7 +721,7 @@
         "critical": 0,
         "high": 4,
         "fixable": 4,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116587",
@@ -817,7 +817,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -875,7 +875,7 @@
         "critical": 0,
         "high": 2,
         "fixable": 2,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116591",
@@ -957,7 +957,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1148,7 +1148,7 @@
         "critical": 2,
         "high": 33,
         "fixable": 35,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2025-30204",
@@ -1415,8 +1415,8 @@
           "summary": "2 passing"
         },
         "branch_e2e": {
-          "status": "ok",
-          "summary": "10/10 passing"
+          "status": "fail",
+          "summary": "10/10 failing"
         },
         "ci_config": {
           "status": "ok",
@@ -1460,7 +1460,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1493,68 +1493,68 @@
       },
       "branch_e2e": {
         "total": 10,
-        "passing": 10,
-        "failing": 0,
+        "passing": 0,
+        "failing": 10,
         "jobs": [
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:36Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic/2138848040151158784"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:33Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-aws-periodic/2139210407955402752"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T02:01:02Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic/2138817730529202176"
+            "result": "FAILURE",
+            "started": "2027-01-02T02:01:04Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-cli-aws-periodic/2139180124812087296"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-hcp-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T05:00:56Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-hcp-aws-periodic/2138863004547026944"
+            "result": "FAILURE",
+            "started": "2027-01-02T05:00:50Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-e2e-test-hcp-aws-periodic/2139225363438374912"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:35Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic/2138848042663546880"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:34Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-kdm-e2e-test-aws-periodic/2139210411289874432"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:39Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic/2138848045184323584"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:33Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.1-virt-nokdm-e2e-test-aws-periodic/2139210414649511936"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:38Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic/2138848046870433792"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-aws-periodic/2139210417178677248"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T02:01:08Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic/2138817733880451072"
+            "result": "FAILURE",
+            "started": "2027-01-02T02:01:04Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-cli-aws-periodic/2139180127219617792"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-hcp-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T05:00:57Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-hcp-aws-periodic/2138863007885692928"
+            "result": "FAILURE",
+            "started": "2027-01-02T05:00:52Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-e2e-test-hcp-aws-periodic/2139225366793818112"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:41Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic/2138848050217488384"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:34Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-kdm-e2e-test-aws-periodic/2139210419682676736"
           },
           {
             "name": "periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic",
-            "result": "SUCCESS",
-            "started": "2027-01-01T04:01:40Z",
-            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic/2138848052729876480"
+            "result": "FAILURE",
+            "started": "2027-01-02T04:01:35Z",
+            "url": "https://prow.ci.openshift.org/view/gs/test-platform-results/logs/periodic-ci-openshift-oadp-operator-oadp-dev-5.2-virt-nokdm-e2e-test-aws-periodic/2139210422199259136"
           }
         ]
       },
@@ -1562,7 +1562,7 @@
         "critical": 0,
         "high": 2,
         "fixable": 2,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116591",
@@ -1644,7 +1644,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1663,16 +1663,6 @@
       ],
       "gomod_drifts": [
         {
-          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
-          "downstream": "v1.101.0",
-          "upstream": "v1.116.0"
-        },
-        {
-          "module": "github.com/aws/aws-sdk-go-v2",
-          "downstream": "v1.41.12",
-          "upstream": "v1.48.0"
-        },
-        {
           "module": "github.com/aws/smithy-go",
           "downstream": "v1.27.1",
           "upstream": "v1.28.9"
@@ -1681,6 +1671,16 @@
           "module": "github.com/aws/aws-sdk-go-v2/config",
           "downstream": "v1.32.17",
           "upstream": "v1.33.21"
+        },
+        {
+          "module": "github.com/aws/aws-sdk-go-v2",
+          "downstream": "v1.41.12",
+          "upstream": "v1.48.0"
+        },
+        {
+          "module": "github.com/aws/aws-sdk-go-v2/service/s3",
+          "downstream": "v1.101.0",
+          "upstream": "v1.116.0"
         }
       ],
       "issues": [
@@ -1709,7 +1709,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -1783,7 +1783,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -1810,7 +1810,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -1885,7 +1885,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -1918,7 +1918,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -1993,7 +1993,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "fail",
@@ -2026,7 +2026,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -2100,7 +2100,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2395,7 +2395,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -2469,7 +2469,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2760,7 +2760,7 @@
         "critical": 0,
         "high": 5,
         "fixable": 2,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-41567",
@@ -2862,7 +2862,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2889,7 +2889,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -2963,7 +2963,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -2990,7 +2990,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -3064,7 +3064,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5483,7 +5483,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -5557,7 +5557,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -5914,7 +5914,7 @@
         "critical": 0,
         "high": 2,
         "fixable": 2,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-116591",
@@ -5995,7 +5995,7 @@
         },
         "upstream_image": {
           "status": "ok",
-          "summary": "1h ago"
+          "summary": "23m ago"
         },
         "upstream_sync": {
           "status": "na",
@@ -6074,7 +6074,7 @@
         "critical": 0,
         "high": 1,
         "fixable": 1,
-        "scanned_at": "2027-01-01T07:25:50Z",
+        "scanned_at": "2027-01-02T07:24:29Z",
         "findings": [
           {
             "id": "CVE-2026-97044",
@@ -6114,5 +6114,5 @@
       "created": "2026-11-05"
     }
   ],
-  "cve_generated_at": "2027-01-01T07:25:50Z"
+  "cve_generated_at": "2027-01-02T07:24:29Z"
 }
